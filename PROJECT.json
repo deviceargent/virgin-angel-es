@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "project_id": "virgin-angel-es",
+  "goal": {
+    "language": "es",
+    "runtime_target": "pc98",
+    "preserve_original_behavior": true
+  },
+  "porting_constraints": {
+    "remake_forbidden": true,
+    "preserve_original_engine": true,
+    "minimum_necessary_changes": true,
+    "deliverable_order": [
+      "run_original_in_pc98",
+      "game_text_exporter",
+      "game_text_importer"
+    ],
+    "deviation_note": "Handbook default G0 targets an IBM DOS port. Per user direction this project stays on native PC-98 (DOSBox-X PC-98 mode); no port, no engine rewrite, original M.EXE preserved."
+  },
+  "rights": {
+    "source": "user-supplied copy of the 1995 Crystal Soft release (HDI + 3 HDM disks)",
+    "allowed_local_work": "private study and local localization work only",
+    "public_release_authorized": false,
+    "notes": [
+      "Do not redistribute the image, the extracted data, or a patched build.",
+      "ANNOUNCE.TXT in the image states the work is protected and illegal copies are prosecuted; treat that as a redistribution restriction.",
+      "DOSBox-X itself and its bundled FREECG98.BMP font are freely redistributable; no PC-98 BIOS ROM files are used."
+    ]
+  },
+  "inputs": [
+    {
+      "source_id": "v8718_Virgin_Angel.hdi",
+      "path": "C:\\Users\\inmul\\Downloads\\Virgin-Angel_PC-98_JA_HDI-Version\\v8718_Virgin_Angel.hdi",
+      "bytes": 10479616,
+      "sha256": "3FA3320DE1A6E73E37FD3BD3E4F12403602BA9ADFDD7D9EED7C310ED3C97ECE2",
+      "container": "HDI: 0x1000-byte header, PC-98 IPL1 MBR, FAT12 volume with BPB at 0x9400",
+      "evidence": [
+        "work/extract/MANIFEST.json"
+      ]
+    },
+    {
+      "source_id": "Crystal Soft (Virgin Angel) (Disk A).hdm",
+      "bytes": 1261568,
+      "sha256": "68AFE7B54BD6DBBC37C5E0544797ECF7BD9206A9A9CFF47346975C266B479258",
+      "container": "HDM (raw 2HD floppy)",
+      "evidence": []
+    },
+    {
+      "source_id": "Crystal Soft (Virgin Angel) (Disk B).hdm",
+      "bytes": 1261568,
+      "sha256": "151EA5BC3F02A2E727D2F73DF41DEC9BC4DB4CD12712DE74E886087A9230170E",
+      "container": "HDM (raw 2HD floppy)",
+      "evidence": []
+    },
+    {
+      "source_id": "Crystal Soft (Virgin Angel) (Master disk).hdm",
+      "bytes": 1261568,
+      "sha256": "D2C1A5727F6DDB8A1B6F0D6024018A238136F6216241BA8926456EF6CA015384",
+      "container": "HDM (raw 2HD floppy)",
+      "evidence": []
+    }
+  ],
+  "inventory_schema": {
+    "source_id": "string",
+    "bytes": "integer",
+    "sha256": "hex",
+    "container": "hdi|hdm|unknown",
+    "evidence": [
+      "work/extract/MANIFEST.json (89 files, 3 dirs, problems [])"
+    ]
+  },
+  "engine": {
+    "identity": "M.EXE, Microsoft EXEPACK packed, 54,504 bytes; PC-9801 target",
+    "version": "Virgin Angel, Crystal Soft, 1995",
+    "text_encoding": "CMD00.TXB: CRTX magic + XOR 0xFF, NUL-separated records; 2-byte Shift-JIS drawn from the PC-98 kanji ROM (INT 18h AH=14h); 1-byte codes are slots into a 90-entry frequency-ordered table at engine offset 0xB850 (0xA0-0xDF -> 0..63, 0x41-0x5A -> 64..89); 0x13 speaker, 0x12 page break, 5C 65 end marker (in a rewritten record this can draw a half-width `¥e`; the 1-byte `」` slot is 0xBF and is what the importer emits by default). Spanish accents use Shift-JIS pairs EB40-EB4F (JIS ku 85 ten 1-16), which are blank in the stock font and supplied by a patched FREECG98.BMP. A second text block (prologue narration) is stored as plain SJIS inside M.EXE in two verbatim blocks (dump 0xAC19, 16 lines; 0xBD51, 6 lines) and is patched in place with tools/inject_prologue.py.",
+    "evidence": [
+      "evidence/ENCODING.md",
+      "work/M_unpacked.bin",
+      "tools/txb_codec.py (byte-exact round-trip)",
+      "tools/unpack_stub.py"
+    ]
+  },
+  "runtime": {
+    "emulator": "DOSBox-X 2026.10.01 (Visual Studio SDL1 64-bit portable build)",
+    "install_path": "runtime\\dosbox-x\\bin\\x64\\Release\\dosbox-x.exe",
+    "download": "https://github.com/joncampbell123/dosbox-x/releases/download/dosbox-x-v2026.10.01/dosbox-x-vsbuild-win64-2026.10.01-portable.zip",
+    "config": "work\\run\\va.conf",
+    "machine": "pc98",
+    "memsize_mb": 16,
+    "rom_sources": "none external: DOSBox-X internal PC-98 BIOS plus a patched copy of the bundled FREECG98.BMP (output/font/FREECG98_ES.BMP) selected with 'pc-98 anex86 font'",
+    "boot_sequence": "BIOS fixed-disk menu (1:MS-DOS 6.20) -> sound check '2' (86 board, PCM) -> mouse 'Y' -> title menu Enter -> prologue (M.EXE text) -> logo -> TXB records 0/1",
+    "automation": [
+      "tools/boot_to_scene.ps1",
+      "tools/shot.ps1 (PrintWindow capture)",
+      "tools/key.ps1 (focus + SendKeys)"
+    ],
+    "image_writeback": "none observed: work/run/va_original.hdi stayed byte-identical to the source after a full session"
+  },
+  "font": {
+    "file": "output/font/FREECG98_ES.BMP",
+    "bytes": 524350,
+    "sha256": "A234034E936D2689767E1407561F274C1C5F366A095D6D92D84A2E73FC2B7032",
+    "base": "DOSBox-X bundled FREECG98.BMP (sha256 91D75314AC4F940AB13B3C33FB260EF1713865D025A94F09F6814A72E47DFA87)",
+    "changed_bytes": 335,
+    "cells": "JIS ku 85, ten 1-16 = Shift-JIS EB40-EB4F: a e i o u n u-umlaut + capitals + inverted question/exclamation",
+    "evidence": [
+      "evidence/ACCENT-FONT.md",
+      "output/font/accent_font_report.json",
+      "evidence/shot_accent_font.png"
+    ],
+    "limitation": "Emulator-side only: real PC-98 kanji glyphs are in mask ROM, so a hardware build would need an engine that draws its own glyphs (out of scope)."
+  },
+  "page_model": {
+    "evidence": [
+      "evidence/PAGE-MODEL.md"
+    ],
+    "cells_per_line": 34,
+    "cell_pitch_px": 16,
+    "engine_wrap": "none: a record longer than 34 cells keeps drawing past the frame, so lines must be split by the importer",
+    "lines_per_page": 4,
+    "page_break_record": "0x12 (`salto`) flushes the page immediately",
+    "line_advance": {
+      "texto": 1,
+      "vacio": 1,
+      "nombre": "draws NAME「 on the current line and does not advance",
+      "salto": "flushes the page, not a line"
+    },
+    "record_order": "records are consumed sequentially; extra records can be inserted without touching CMD00.SCB (VA_insert.hdi, VA_insert2.hdi)",
+    "salto_on_full_page": "a 0x12 arriving when the page already holds 4 lines closes that page and does not add a blank one: 152 such saltos in the shipped script and block 1 confirmed it on screen, so they are kept",
+    "speech_close": {
+      "shipped": "5C 65",
+      "rewritten": "a rewritten record ending 5C 65 can draw half-width ¥e",
+      "reliable": "1-byte slot 0xBF (JIS 「) renders `」` on the same page and line length; importer default (`--closer bf`)",
+      "evidence": [
+        "VA_probe565d.hdi",
+        "VA_probe565e.hdi",
+        "output/captures/pbD_page3.png",
+        "output/captures/pbE_page3.png"
+      ]
+    },
+    "name_line": {
+      "status": "unknown (measured, not explained)",
+      "measurement": "with a 16-byte name the engine merged 12 full-width cells but pushed 7 and 13 to the next line, so the merge is not purely length driven",
+      "importer_rule": "only the first line after the name is budgeted as 34 - (nombre_es + 1); later lines use the full 34 cells. If the engine does not merge, the name keeps its own line and no text is lost (verified: b2f_page12.png)",
+      "evidence": [
+        "VA_probe_name.hdi",
+        "VA_probe_name2.hdi",
+        "output/captures/pbN2_page2.png",
+        "output/captures/pbN2_page3.png",
+        "output/captures/b2f_page12.png"
+      ]
+    },
+    "short_record_quirk": "probe records of 3-6 cells can be drawn with compressed horizontal pitch; realistic lengths (20+ cells) render normally"
+  },
+  "translation_workflow": {
+    "decided": "2026-11-22",
+    "previous_unit": "blocks of ~25 records: 3 blocks, 75 records, 27 pages verified",
+    "unit": "one scene per batch, 100-150 source records, file work/es_blockNN.json",
+    "single_source": "per-batch JSON files merged with 'python tools/merge_blocks.py' into work/es_blocks_all.json; the merger reads only es_block<number>.json and refuses conflicting texts for the same id; the Excel workbook is a regenerated view, not the editing source",
+    "regression": "building from work/es_blocks_all.json (52 strings, ids 0-73) reproduces output/test/VA_es_block3.hdi byte for byte (sha256 68E885DA26A502F0CCD5E54D44D04A9A9AA1F958159FC4AEF16BDF5405EECD01)",
+    "build": [
+      "python tools/import_txb.py --json work/es_blocks_all.json --out output/test/VA_es_loteNN.hdi",
+      "python tools/inject_prologue.py --base output/test/VA_es_loteNN.hdi --out output/test/VA_es_loteNN_prologo.hdi"
+    ],
+    "verification": "use --dry-run to list the affected pages, then capture only those pages plus one page per name line; accept only if read-back is identical, 0 bytes changed outside the TXB, no ¥e, no 34-cell overflow and no orphan word at a page break",
+    "remaining": "0 translatable records remaining; visual QA pending on VA_es_full_prologo.hdi",
+    "status": "complete-mechanical",
+    "full_build": {
+      "date": "2026-12-01",
+      "image": "output/test/VA_es_full.hdi",
+      "image_prologo": "output/test/VA_es_full_prologo.hdi",
+      "sha256": "BBFF1DF827D6D0F06DF36F918146F942C0BBC0FE11EC5B4EFF01389B6BEB49CB",
+      "sha256_prologo": "6C2D4C4D3F89905938E7841720F1596F7D0AA8BA7D9FA23F40CF6F6AF00E4959",
+      "translated": 3845,
+      "remaining": 0,
+      "records": "5520->9242",
+      "txb": "106376->337983",
+      "pages": "1676->2494",
+      "checks": "audit_all ok, preflight ok, merge check ok, read-back identical, 0 bytes outside TXB+size, 0 outside M.EXE clusters, no other files changed"
+    }
+  },
+  "reference": {
+    "kind": "original Japanese build, unmodified image copy",
+    "machine": "PC-9801 (DOSBox-X PC-98 mode)",
+    "emulator_version": "DOSBox-X 2026.10.01",
+    "settings_file": "work/run/va.conf",
+    "scenes": [
+      "evidence/shot_original_first_scene.png (title -> first scene, records 0 and 1)"
+    ]
+  },
+  "gate_status": {
+    "G0": "passed",
+    "G1": "passed",
+    "G2": "passed",
+    "G3": "passed",
+    "G4": "passed",
+    "G5": "not-applicable",
+    "G6": "passed-mechanical (full ES corpus built 2026-12-01; visual QA pending)",
+    "G7": "in-progress (full build exists, not visually QA'd)"
+  },
+  "audio_profiles": [],
+  "tested_builds": [
+    {
+      "build": "output/test/VA_test_es.hdi",
+      "sha256": "A19D3618539853A74C665662829F365936671709FCF6BB3CE68B81EC58F23B9E",
+      "change": "record 0 of /V_ANGEL/CMD00   TXB replaced with 'PRUEBA 0:50 OK.' (42 bytes, same length)",
+      "verified": "39 image bytes changed, all inside the TXB clusters; no other file changed; read-back identical; displayed in DOSBox-X with record 1 intact",
+      "evidence": "evidence/shot_patched_fixedlen.png"
+    },
+    {
+      "build": "output/test/VA_var_es.hdi",
+      "sha256": "2DED10E6B22D0443806D3C54305DDD2633C83A5D4D394DDD194AD5EA67C42057",
+      "change": "record 0 grown from 42 to 115 bytes ('SON LAS 0:50. VOY HACIA LA AUTOPISTA POR EL ACCESO DE SHINKIBA.'); CMD00.TXB 106376 -> 106449 bytes; directory-entry size updated at 0x10B880+28; still 26 clusters",
+      "verified": "record 1 moved from 0x2B to 0x74 and still decodes; record count 5520 preserved; 104912 image bytes changed, all inside TXB clusters plus the 4 size bytes; displayed in DOSBox-X with record 1 intact",
+      "evidence": "evidence/shot_patched_varlen.png"
+    },
+    {
+      "build": "output/test/VA_font_es.hdi",
+      "sha256": "84EF2A228F174410CBCA8F2346879688543C4FDB422D9317CB7128CF4FE08BF1",
+      "change": "record 0 replaced with 'áéíóú ñü ÁÉÍÓÚ ÑÜ ¿¡ 2080' (45 bytes) using the injected ku 85 glyph pairs; used together with output/font/FREECG98_ES.BMP (pc-98 anex86 font)",
+      "verified": "record 1 byte-identical; 104419 image bytes changed, none outside the TXB clusters plus the 4 size bytes; on screen all 16 accent glyphs render and the Japanese line below is unchanged",
+      "evidence": "evidence/shot_accent_font.png"
+    },
+    {
+      "build": "output/test/VA_es_block1_v2.hdi",
+      "sha256": "A9FFD76ABBC4E7459DEE5E088A86C06DEDD05A41079FA01E2BB5E8E86D43362B",
+      "change": "block 1 (records 0-18) translated to Spanish with tools/import_txb.py: wrap to 34 cells, speech closed with slot 0xBF, extra records inserted for long lines; CMD00.TXB 106376 -> 107053 bytes, 26 -> 27 clusters (one allocated in both FAT copies), 5520 -> 5530 records",
+      "verified": "read-back identical; all 88 other files unchanged; 105569 image bytes changed, none outside the TXB clusters plus the 4 size bytes; on screen pages 2-4 render full-size Spanish, text continues across page breaks and page 3 ends 'Vaya forma de avisarme. 」' with no ¥e; report in the .report.json next to the image",
+      "evidence": "output/captures/es1v2_page2.png, output/captures/es1v2_page3.png, output/captures/es1v2_page4.png"
+    },
+    {
+      "build": "output/test/VA_prologo_es.hdi",
+      "sha256": "F19DB9256BC7E401758965E0E6EF9E75209ECAC32DF4A6CACC79A222716C11BE",
+      "change": "M.EXE prologue translated in place: two verbatim SJIS blocks (dump 0xAC19, 16 lines; dump 0xBD51, 6 lines) replaced with Spanish, each line padded to its original byte length (no offsets move); controlled through tools/inject_prologue.py",
+      "verified": "the original EXEPACK stub unpacks the patched M.EXE and the unpacked diff is confined to the two text blocks (788 bytes); 88 files unchanged; read-back identical; on screen the prologue renders in Spanish with accents (Año, Biodroga, Cirugía, Uróboros, élite, '“Toan”, policía.', 'Y así nació.') and the game continues into the first scene",
+      "evidence": "output/captures/pv_07.png, output/captures/pv_16.png, output/captures/pv_18.png"
+    },
+    {
+      "build": "output/test/VA_es_block1_xlsx.hdi",
+      "sha256": "A9FFD76ABBC4E7459DEE5E088A86C06DEDD05A41079FA01E2BB5E8E86D43362B",
+      "change": "same block 1 import, driven from the workbook `espanol` column (tools/import_txb.py --xlsx) instead of JSON; workbook output/test/CMD00_TXB_block1.xlsx",
+      "verified": "image byte-identical to VA_es_block1_v2.hdi (same SHA-256), so the Excel round trip is verified through the already-tested build",
+      "evidence": "output/test/VA_es_block1_xlsx.hdi.report.json"
+    },
+    {
+      "build": "output/test/VA_es_block2.hdi",
+      "sha256": "F6E30650BFE81F68C24014AEEAE1E1620B446C86F89F4DDAB6834224189C8C1D",
+      "change": "blocks 1-2 (records 0-51) in Spanish: text in work/es_block1.json + work/es_block2.json, merged to work/es_blocks_1_2.json. TXB 106376 -> 108108 bytes, 5520 -> 5546 records, one new cluster, both FAT copies; record 12 now carries its own `」` (source ends in slot 0xBF, not 5C 65)",
+      "verified": "read-back identical; no other file changed; 0 bytes changed outside the TXB clusters + size field; on screen b2f_page02..18.png: accents, ¿ ¡ “ ” ☆, `」` closer, name lines, full 34-cell lines; two awkward cuts (Capital., identidad,) fixed and re-checked",
+      "evidence": "output/test/VA_es_block2.hdi.report.json, output/captures/b2f_page02.png .. b2f_page18.png"
+    },
+    {
+      "build": "output/test/VA_es_block2_prologo.hdi",
+      "sha256": "D9F293B9CF4DBD5F9E4C50F5E1C1F4F4409378418E71199B3CE4D892BC497039",
+      "change": "VA_es_block2.hdi plus the translated M.EXE prologue, applied with tools/inject_prologue.py --base ... --out ...",
+      "verified": "read-back identical; 0 bytes changed outside the M.EXE clusters; on screen plg2_06.png/plg2_08.png/plg2_10.png show the Spanish prologue with accents, b2f_page02..18.png show Spanish blocks 1-2, and record 52 onward is still Japanese",
+      "evidence": "output/captures/plg2_06.png, output/captures/plg2_08.png, output/captures/plg2_10.png, output/captures/b2f_page05.png, output/captures/b2f_page18.png"
+    },
+    {
+      "build": "output/test/VA_es_block3.hdi",
+      "sha256": "68E885DA26A502F0CCD5E54D44D04A9A9AA1F958159FC4AEF16BDF5405EECD01",
+      "change": "blocks 1-3 (records 0-74) in Spanish: text in work/es_block3.json merged to work/es_blocks_1_3.json. TXB 106376 -> 108951 bytes, 5520 -> 5558 records, 26 -> 27 clusters, pages 1676 -> 1686",
+      "verified": "read-back identical; no other file changed; 0 bytes changed outside the TXB clusters + size field; on screen b3_page18..27.png: names, accents, `「」`, the blank line from the `vacio` record (b3_page20.png), 34-cell lines; record 75 onward still Japanese",
+      "evidence": "output/test/VA_es_block3.hdi.report.json, output/captures/b3_page18.png .. b3_page27.png"
+    },
+    {
+      "build": "output/test/VA_es_block3_prologo.hdi",
+      "sha256": "570F02F7D0EFA50DB70D6EA5598E1BE393067EA8307A86450AEAE4DA5ABEC6DD",
+      "change": "VA_es_block3.hdi plus the translated M.EXE prologue",
+      "verified": "read-back identical; 0 bytes changed outside the M.EXE clusters; same Spanish prologue as the previously verified build",
+      "evidence": "output/captures/plg2_06.png, output/captures/plg2_08.png, output/captures/plg2_10.png"
+    },
+    {
+      "build": "output/test/VA_es_full_prologo.hdi",
+      "sha256": "6C2D4C4D3F89905938E7841720F1596F7D0AA8BA7D9FA23F40CF6F6AF00E4959",
+      "base_txb_build": "output/test/VA_es_full.hdi (sha256 BBFF1DF827D6D0F06DF36F918146F942C0BBC0FE11EC5B4EFF01389B6BEB49CB)",
+      "change": "Full corpus: 3845/3845 translatable records translated (23 batches, ids 0-5519). TXB 106376->337983, 5520->9242 records, 1676->2494 pages, 57 clusters allocated. Prologue injected on top.",
+      "verified": "build_full.py exit 0; audit_all 3845/3845 remaining 0; preflight CP932 OK; merge --check OK; read-back identical; 0 bytes outside TXB+size field; 0 outside M.EXE clusters; no other files changed. Visual QA pending.",
+      "evidence": "output/test/VA_es_full.hdi.report.json, output/test/VA_es_full.build.log, work/run/va_full.conf"
+    }
+  ],
+  "unresolved": [
+    "A Japanese scene label flashes during a scene change (b3_page22.png: 'とにかくササメ局長の所へ行く' / 'どこかへ ササメ局長の所へ行く'); it is outside CMD00.TXB and was not found verbatim in the extracted files, so its source (CMD00.SCB, VEM486, GDATA.LIB) and whether it appears in the original build are still unknown.",
+    "Name/first-line merge rule: with a 16-byte speaker name the engine merged 12 full-width cells but pushed 7 and 13 to the next line; the importer budgets only the first line (34 - (nombre_es + 1)) and uses 34 for the rest, which always fits.",
+    "Why some rewritten records ending 5C 65 still draw `」` while others draw half-width `¥e`; not blocking, the importer emits the 0xBF slot.",
+    "Inline 0x12 inside a text record: never present in the shipped data, untested.",
+    "Record 29 carries inline 0x21 0x22 between the name and the sentence (the only such record); the translation drops them and reads naturally, but their effect is still unknown.",
+    "tools/export_txb.py still computes the first-line budget from the Japanese speaker length, so with the longer Spanish names the workbook overstates the room; the importer's 34 - (nombre_es + 1) is the real rule.",
+    "CMD00.SCB command stream not yet mapped to record indices (not needed so far: records are consumed sequentially and insertions were verified twice).",
+    "Prologue block B lines 0-1 ('警察上層部と犯罪組織との癒着、', '『フリー・セックスゾーン』') do not appear in the standard prologue path; they are translated but their trigger is unknown.",
+    "Grammar/meaning of control bytes 0x1A (213 records) and 0x23 24..25 (20 records).",
+    "Spanish accents are supplied by a patched FREECG98.BMP, which only exists inside the emulator: a real PC-98 cannot change its kanji mask ROM, so hardware compatibility of the accents remains an open product decision.",
+    "Only 16 accent characters are defined (ku 85 ten 1-16); any further Latin-1 mark needed by the translation needs new cells and a regenerated BMP."
+  ],
+  "next_experiment": "Visual QA of output/test/VA_es_full_prologo.hdi via work/run/va_full.conf. Spot-check prologue, first scene, name-line merges, page breaks, scene-change label, and endings. Reproduce Japanese scene-change label on original to locate its source."
+}

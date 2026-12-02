@@ -1,0 +1,1701 @@
+{
+ "block": 5,
+ "output": "work/es_block5.json",
+ "ids": [
+  346,
+  347,
+  349,
+  350,
+  352,
+  354,
+  356,
+  358,
+  359,
+  360,
+  361,
+  363,
+  364,
+  365,
+  367,
+  369,
+  370,
+  371,
+  373,
+  374,
+  376,
+  378,
+  379,
+  380,
+  382,
+  383,
+  384,
+  385,
+  386,
+  388,
+  390,
+  392,
+  393,
+  395,
+  397,
+  398,
+  399,
+  400,
+  401,
+  403,
+  405,
+  406,
+  407,
+  409,
+  410,
+  411,
+  413,
+  414,
+  415,
+  416,
+  418,
+  420,
+  422,
+  424,
+  426,
+  428,
+  430,
+  431,
+  432,
+  434,
+  435,
+  437,
+  438,
+  440,
+  442,
+  443,
+  444,
+  446,
+  448,
+  449,
+  451,
+  453,
+  455,
+  456,
+  457,
+  459,
+  461,
+  463,
+  464,
+  465,
+  466,
+  468,
+  469,
+  470,
+  471,
+  473,
+  475,
+  476,
+  477,
+  478,
+  479,
+  481,
+  482,
+  484,
+  485,
+  486,
+  488,
+  490,
+  492,
+  494,
+  496,
+  498,
+  500,
+  501,
+  502,
+  504,
+  506,
+  508,
+  509,
+  510,
+  511,
+  512,
+  514,
+  516,
+  517,
+  519,
+  520,
+  522,
+  524,
+  525,
+  526,
+  528,
+  530,
+  531,
+  533,
+  535,
+  536,
+  538,
+  539,
+  540,
+  541,
+  542,
+  544,
+  545,
+  546,
+  548,
+  549,
+  551,
+  552,
+  554,
+  556,
+  558,
+  560,
+  562,
+  564,
+  565,
+  567,
+  569,
+  571,
+  572,
+  573,
+  574,
+  576,
+  578,
+  579,
+  580,
+  582,
+  584,
+  585,
+  586,
+  588,
+  590,
+  591,
+  592,
+  593,
+  594,
+  595,
+  596,
+  597,
+  598,
+  600,
+  601,
+  602,
+  603,
+  605,
+  607,
+  608,
+  609,
+  610,
+  611,
+  613,
+  615,
+  616,
+  617,
+  618,
+  619,
+  621,
+  623,
+  624,
+  625
+ ],
+ "count": 190,
+ "context_before": [
+  {
+   "id": 343,
+   "kind": "texto",
+   "ja": "警察や軍隊にいれなくなった者や、ボクのように元々終身刑の"
+  },
+  {
+   "id": 344,
+   "kind": "texto",
+   "ja": "犯罪者を局長の権限で訓練してメンバーに加える例もある。"
+  },
+  {
+   "id": 345,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ],
+ "records": [
+  {
+   "id": 346,
+   "kind": "texto",
+   "ja": "警視庁に言わせればササメ・ジョウセツ氏による、よせ集め私設組織。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 347,
+   "kind": "texto",
+   "ja": "…………という事になる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 349,
+   "kind": "texto",
+   "ja": "そんな連中の集まりで、首都圏におけるテロやボディ・ドラッグに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 350,
+   "kind": "texto",
+   "ja": "関する組織犯罪に対し立ち向かおうてんだから我ながらご苦労な話だ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 352,
+   "kind": "texto",
+   "ja": "ムラクモ「えっへん！　局長ぉ～、ボク以外みんな遅刻ですか？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 354,
+   "kind": "texto",
+   "ja": "ササメ　「……キミが遅刻しているんだよ。すでに全員捜査に入っている」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 356,
+   "kind": "texto",
+   "ja": "ムラクモ「じゃっ、じゃあ、ボクはマフィアの線で洗いますよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 358,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 359,
+   "kind": "texto",
+   "ja": "その件は、カンドリ君達に任せてある。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 360,
+   "kind": "texto",
+   "ja": "現場検証とタクシー運転手は、ケンゾウが仕切っているから、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 361,
+   "kind": "texto",
+   "ja": "さしあたり君には、被害者の身元を洗ってもらおうか",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 363,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 364,
+   "kind": "texto",
+   "ja": "そんな～ぁ、ガキの使いじゃないんですよ！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 365,
+   "kind": "texto",
+   "ja": "情報課の奴に、売春婦の線で洗わせればすむでしょおぉぉぉ！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 367,
+   "kind": "texto",
+   "ja": "局長は、ボクの話に全く耳を貸さずに続ける。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 369,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 370,
+   "kind": "texto",
+   "ja": "情報課のパートナは、新人のヤサカ・ユキ君",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 371,
+   "kind": "texto",
+   "ja": "鑑識の方は、シノブ先生に頼んであるので、後で行くように",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 373,
+   "kind": "texto",
+   "ja": "え？ヤサカ・ユキ……？確かボクの謹慎中に、都安に志願したってウワサの",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 374,
+   "kind": "texto",
+   "ja": "女の子だ。ムフフフけっこう可愛いって聞いてるぞ　（☆☆☆）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 376,
+   "kind": "texto",
+   "ja": "…………ボクは、真剣な顔になって。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 378,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 379,
+   "kind": "texto",
+   "ja": "局長！　命令とあらば仕方ありません。新人教育をかねて私めが",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 380,
+   "kind": "texto",
+   "ja": "担当致しましょう",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 382,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 383,
+   "kind": "texto",
+   "ja": "よろしく頼むよ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 384,
+   "kind": "texto",
+   "ja": "それから自分のデスクのパーソナルデッキに定期的に報告を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 385,
+   "kind": "texto",
+   "ja": "入れるように…………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 386,
+   "kind": "texto",
+   "ja": "君は、ときどき忘れる事があるからね。",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 388,
+   "kind": "texto",
+   "ja": "ちぇぇぇ、めんどくさぁ～。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 390,
+   "kind": "texto",
+   "ja": "ササメ「ケンゾウやカンドリ君からの報告も読むように」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 392,
+   "kind": "texto",
+   "ja": "子供じゃあないんだから、デスクのパーソナルデッキで情報交換を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 393,
+   "kind": "texto",
+   "ja": "する事ぐらい、判ってらい！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 395,
+   "kind": "texto",
+   "ja": "ササメ　「それから…………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 397,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 398,
+   "kind": "texto",
+   "ja": "それから、検死結果がでたら、情報課へ行って",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 399,
+   "kind": "texto",
+   "ja": "検索するんでしょう。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 400,
+   "kind": "texto",
+   "ja": "くどいよ、局長！　んじゃ、いきますよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 401,
+   "kind": "texto",
+   "ja": "{1A}ササメ　「ムラクモ。まだこんな所にいたのかね」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 403,
+   "kind": "texto",
+   "ja": "ムラクモ「えっ？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 405,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 406,
+   "kind": "texto",
+   "ja": "もう検死の結果もでている頃だろう。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 407,
+   "kind": "texto",
+   "ja": "ここで油を売っている時間は、労働時間に入らないのだよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 409,
+   "kind": "texto",
+   "ja": "局長が（ほら、さぼっていると刑務所に逆戻りだよ）と言わんとばかりに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 410,
+   "kind": "texto",
+   "ja": "薄笑いを浮かべる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 411,
+   "kind": "texto",
+   "ja": "なんだか腹が立ってきた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 413,
+   "kind": "texto",
+   "ja": "ムラクモ「ハイハイ、契約どおり捜査に入りますよ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 414,
+   "kind": "texto",
+   "ja": "{1A}車で現場に行って見ると、だいぶ片付けられ、タクシーも運ばれ、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 415,
+   "kind": "texto",
+   "ja": "血も洗い流されていた。ホームレス達や他の目撃者達に、ケンゾウが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 416,
+   "kind": "texto",
+   "ja": "細かい事情聴取を取っているのが見える。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 418,
+   "kind": "texto",
+   "ja": "ムラクモ「おおーい、ケンちゃん☆」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 420,
+   "kind": "texto",
+   "ja": "ケンゾウ「貴様、いったい何しにここへ来た！また邪魔しに来たのか？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ケンゾウ",
+   "embedded_speaker_es": "KENZO"
+  },
+  {
+   "id": 422,
+   "kind": "texto",
+   "ja": "ムラクモ「邪魔はないだろう～、現場百回！手伝いにきたのさ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 424,
+   "kind": "texto",
+   "ja": "ケンゾウ「貴様は、ガイシャの身元調査だろ。とっとと局へ帰れ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ケンゾウ",
+   "embedded_speaker_es": "KENZO"
+  },
+  {
+   "id": 426,
+   "kind": "texto",
+   "ja": "あわれボクは巨漢のケンゾウに、猫首を捕まれ車の所へ運ばれた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 428,
+   "kind": "texto",
+   "ja": "ムラクモ「ボクは猫じゃないぞ！！」（もがもが）",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 430,
+   "kind": "nombre",
+   "ja": "ケンゾウ",
+   "name_es": "KENZO"
+  },
+  {
+   "id": 431,
+   "kind": "texto",
+   "ja": "後で報告書を見ればいいだろ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ケンゾウ",
+   "after_name_es": "KENZO"
+  },
+  {
+   "id": 432,
+   "kind": "texto",
+   "ja": "それから、ケンちゃんはやめろ！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 434,
+   "kind": "texto",
+   "ja": "仕方なくボクは、局へ戻ることにした……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 435,
+   "kind": "texto",
+   "ja": "{1A}ヒナムラ「あ！ムラクモさん、あれ？シノブ先生に会いませんでした？」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ヒナムラ",
+   "embedded_speaker_es": "HINAMURA"
+  },
+  {
+   "id": 437,
+   "kind": "texto",
+   "ja": "鑑識課へ来ると、検死医のシノブ先生は席を外していて助手のヒナムラ君",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 438,
+   "kind": "texto",
+   "ja": "がいた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 440,
+   "kind": "texto",
+   "ja": "ムラクモ「せっかくデートの誘いにきたのに……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 442,
+   "kind": "nombre",
+   "ja": "ヒナムラ",
+   "name_es": "HINAMURA"
+  },
+  {
+   "id": 443,
+   "kind": "texto",
+   "ja": "何を言っているんですか。被害者のＤＮＡナンバーが",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ヒナムラ",
+   "after_name_es": "HINAMURA"
+  },
+  {
+   "id": 444,
+   "kind": "texto",
+   "ja": "判明したからムラクモさんを捜しに行ったんですよ。",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 446,
+   "kind": "texto",
+   "ja": "ムラクモ「人権課かな？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 448,
+   "kind": "texto",
+   "ja": "ヒナムラ「もしかしたら、情報課のユキさんの所かも。",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ヒナムラ",
+   "embedded_speaker_es": "HINAMURA"
+  },
+  {
+   "id": 449,
+   "kind": "texto",
+   "ja": "　　　    先生、最近あの娘の事、妹みたいに可愛がっていたから。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 451,
+   "kind": "texto",
+   "ja": "ムラクモ「危険だ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 453,
+   "kind": "texto",
+   "ja": "ヒナムラ「何が危険なんですか？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ヒナムラ",
+   "embedded_speaker_es": "HINAMURA"
+  },
+  {
+   "id": 455,
+   "kind": "texto",
+   "ja": "ムラクモ「あの淫乱女医に、変な道に引きずり込まれる前にボクが、正しい",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 456,
+   "kind": "texto",
+   "ja": "　　　　　男女交際の道に導いてやらねば！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 457,
+   "kind": "texto",
+   "ja": "　　　　　こうしちゃいられないゼ",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 459,
+   "kind": "texto",
+   "ja": "{09}　それゆけ！！！」",
+   "closer": "bf",
+   "controls": [
+    "{09}"
+   ]
+  },
+  {
+   "id": 461,
+   "kind": "texto",
+   "ja": "ヒナムラ「あぁ、ムラクモさん………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ヒナムラ",
+   "embedded_speaker_es": "HINAMURA"
+  },
+  {
+   "id": 463,
+   "kind": "texto",
+   "ja": "ボクは、まだ見ぬユキちゃんを正しい男女交際に導くべく、情報課へと",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 464,
+   "kind": "texto",
+   "ja": "急いだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 465,
+   "kind": "texto",
+   "ja": "{1A}情報課のオペレーター・ルームへ入る。そこはモニターとキーボードが",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 466,
+   "kind": "texto",
+   "ja": "並ぶ部屋だ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 468,
+   "kind": "texto",
+   "ja": "ここは都安の中枢部と言える所で、各セクションの同行を管理し、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 469,
+   "kind": "texto",
+   "ja": "様々な、データバンクにリンクして、スムーズに捜査を展開する",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 470,
+   "kind": "texto",
+   "ja": "セクションだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 471,
+   "kind": "texto",
+   "ja": "また、非公式に様々なデータバンクに潜入することもある。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 473,
+   "kind": "texto",
+   "ja": "（余談だが、この課には写真審査があると噂がたつぐらい美人が多い）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 475,
+   "kind": "texto",
+   "ja": "一番奥でポツンとコーヒーを飲んでいた見慣れない娘が、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 476,
+   "kind": "texto",
+   "ja": "ボクを見つけると、声を掛けてきた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 477,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 478,
+   "kind": "texto",
+   "ja": "アマノ先輩！　始めまして。今度一緒に捜査をすることになった",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 479,
+   "kind": "texto",
+   "ja": "パートナーの『ヤサカ・ユキ』です",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 481,
+   "kind": "texto",
+   "ja": "えへへ……イイ感じの娘じゃ～ん。緊張している所が、またいいね☆",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 482,
+   "kind": "texto",
+   "ja": "今時、珍しく清純そうね。そのぶんガードが固そうだけど。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 484,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 485,
+   "kind": "texto",
+   "ja": "そんなに緊張しないでいいよ。ボクの事もムラクモでいいって。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 486,
+   "kind": "texto",
+   "ja": "ユキちゃん☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 488,
+   "kind": "texto",
+   "ja": "ユキ　　「！？ユッ、ユキちゃん？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 490,
+   "kind": "texto",
+   "ja": "『ちゃん』付けで呼ばれた事にクリッとした瞳を一層丸くして驚いている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 492,
+   "kind": "texto",
+   "ja": "ムラクモ「それよか、今夜ディナーでも一緒にどう？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 494,
+   "kind": "texto",
+   "ja": "ユキ　　「……いっ、いえ、お断りします……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 496,
+   "kind": "texto",
+   "ja": "ムラクモ「え～っ、何でさあ？せっかくパートナーになったのにぃ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 498,
+   "kind": "texto",
+   "ja": "ちょっと困った顔も、なかなか可愛い。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 500,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 501,
+   "kind": "texto",
+   "ja": "その……シノブ先生やタナカ先輩がムラクモさんは女の人に手が",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 502,
+   "kind": "texto",
+   "ja": "早いから……気を付けた方がいいって……言うから……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 504,
+   "kind": "texto",
+   "ja": "ムッキィィィィィ！！！あいつらめ～（怒）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 506,
+   "kind": "texto",
+   "ja": "ユキ　　「あのぉ　ムラクモさんて、男性ですよね？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 508,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 509,
+   "kind": "texto",
+   "ja": "ああ、この胸？　女性ホルモンを射っているからさぁ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 510,
+   "kind": "texto",
+   "ja": "前にエッチした女の子が『レズりながら犯されてるみたい』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 511,
+   "kind": "texto",
+   "ja": "って言って燃えてたから、そうしているだけなんだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 512,
+   "kind": "texto",
+   "ja": "深い意味はないよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 514,
+   "kind": "texto",
+   "ja": "ユキ　　「ムッ、ムラクモさんって、そういう人だったんですか！？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 516,
+   "kind": "texto",
+   "ja": "ユキは真っ赤になっている。なんか怒っているみたいだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 517,
+   "kind": "texto",
+   "ja": "……嫌われちまったかナ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 519,
+   "kind": "texto",
+   "ja": "シノブ　「おい！ムラクモ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シノブ",
+   "embedded_speaker_es": "SHINOBU"
+  },
+  {
+   "id": 520,
+   "kind": "texto",
+   "ja": "{1A}振り向くと、そこにはヤタ・シノブお姉様が立っていた。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 522,
+   "kind": "texto",
+   "ja": "ムラクモ「あっ、あら、シノブ先生……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 524,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 525,
+   "kind": "texto",
+   "ja": "あらじゃないわ。私はね、君の来るのが遅いから局内中捜し",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 526,
+   "kind": "texto",
+   "ja": "回っていたのよ！　さっさとこっちに来なさいよ。",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 528,
+   "kind": "texto",
+   "ja": "ボクは、耳を引っ張られながら鑑識に連れて行かれた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 530,
+   "kind": "texto",
+   "ja": "ムラクモ「いっ、いたいよ………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 531,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ「シノブさん、耳！耳！！、痛！痛！痛！痛！痛いよ！！」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 533,
+   "kind": "texto",
+   "ja": "鑑識課には、たまたま誰もいなかった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 535,
+   "kind": "texto",
+   "ja": "耳を引っ張られながら連れてこられると、シノブは僕をベットの上に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 536,
+   "kind": "texto",
+   "ja": "仰向けに寝かせた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 538,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 539,
+   "kind": "texto",
+   "ja": "ちょっとシノブさん、このベットって死体を乗せるやつじゃあ～",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 540,
+   "kind": "texto",
+   "ja": "シッ、シノブさん！　何をするんですか？！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 541,
+   "kind": "texto",
+   "ja": "{1A}ベットの上でもがくボクにシノブさんは馬乗りで跨いでから、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 542,
+   "kind": "texto",
+   "ja": "ボクの頬を軽くつねる。 ",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 544,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 545,
+   "kind": "texto",
+   "ja": "なぁに浮気していたの～？　ムラクモぉ～、久しぶりだから",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 546,
+   "kind": "texto",
+   "ja": "いつもより　は・げ・し・くぅ　エッチしましょ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 548,
+   "kind": "texto",
+   "ja": "甘えるようにそう言うと、腰をグラインドさせてボクの体に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 549,
+   "kind": "texto",
+   "ja": "擦り付けてくる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 551,
+   "kind": "texto",
+   "ja": "スキャンティ越しに恥部の柔らかさと、ヒダのよじれ具合いが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 552,
+   "kind": "texto",
+   "ja": "伝わってくる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 554,
+   "kind": "texto",
+   "ja": "ムラクモ「あのさ……今日は気分じゃないのよねぇ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 556,
+   "kind": "texto",
+   "ja": "シノブ　「ユキちゃんが気になるのね」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シノブ",
+   "embedded_speaker_es": "SHINOBU"
+  },
+  {
+   "id": 558,
+   "kind": "texto",
+   "ja": "と、いたずらっぽくボクを睨む。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 560,
+   "kind": "texto",
+   "ja": "シノブ　「あの娘はダメヨ。ムラクモ君とは住む世界が違うんだから」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シノブ",
+   "embedded_speaker_es": "SHINOBU"
+  },
+  {
+   "id": 562,
+   "kind": "texto",
+   "ja": "豊かなチチを擦り付けるように身体を倒してくると、胸の谷間が見える。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 564,
+   "kind": "texto",
+   "ja": "あそこに、ボクの『暴れん坊将軍』をはさんで、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 565,
+   "kind": "texto",
+   "ja": "唇にくわえ込まれるとこれが　た・ま・ら・ん　のですわ☆",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 567,
+   "kind": "texto",
+   "ja": "その　たまらん　唇が、僕の首筋に近づく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 569,
+   "kind": "texto",
+   "ja": "ヒナムラ「あっあひゃあ～っ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ヒナムラ",
+   "embedded_speaker_es": "HINAMURA"
+  },
+  {
+   "id": 571,
+   "kind": "texto",
+   "ja": "突然、助手のヒナムラ君が、部屋に入ってきて素っ頓狂な声を上げた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 572,
+   "kind": "texto",
+   "ja": "シノブさんは、慌ててボクの上から飛び降り椅子に腰掛け、手ぐしで",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 573,
+   "kind": "texto",
+   "ja": "ほつれかけた髪を直す。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 574,
+   "kind": "texto",
+   "ja": "{1A}ヒナムラ「あのあのあのあのあのあのあのあのあのあのあのあのあのあの」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ヒナムラ",
+   "embedded_speaker_es": "HINAMURA"
+  },
+  {
+   "id": 576,
+   "kind": "texto",
+   "ja": "シノブ　「ヒナムラ！何も見てないな！おまえ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シノブ",
+   "embedded_speaker_es": "SHINOBU"
+  },
+  {
+   "id": 578,
+   "kind": "nombre",
+   "ja": "ヒナムラ",
+   "name_es": "HINAMURA"
+  },
+  {
+   "id": 579,
+   "kind": "texto",
+   "ja": "はっはい。なにもみてません。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ヒナムラ",
+   "after_name_es": "HINAMURA"
+  },
+  {
+   "id": 580,
+   "kind": "texto",
+   "ja": "ああぁ、キョウハ、イイテンキダナ{23}{24}{24}{24}{24}{25}",
+   "closer": "5c65",
+   "controls": [
+    "{23}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{25}"
+   ]
+  },
+  {
+   "id": 582,
+   "kind": "texto",
+   "ja": "………凄い、ちゃんと飼い慣らされている………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 584,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 585,
+   "kind": "texto",
+   "ja": "コホン。ムラクモ君！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 586,
+   "kind": "texto",
+   "ja": "さっきの続きで、検死の結果だけど",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 588,
+   "kind": "texto",
+   "ja": "ムラクモ「……あっ、はい？続きネ……」（おいおい）",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 590,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 591,
+   "kind": "texto",
+   "ja": "やっぱり局長の考え通り被害者はボディ・ドラッグだったわ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 592,
+   "kind": "texto",
+   "ja": "オペをした奴は相当の腕前ね。抜糸は芸術的だわ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 593,
+   "kind": "texto",
+   "ja": "それに、麻薬の種類は……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 594,
+   "kind": "texto",
+   "ja": "{1A}　　　　『バージン・エンジェル』",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 595,
+   "kind": "texto",
+   "ja": "{14}",
+   "closer": "none",
+   "controls": [
+    "{14}"
+   ]
+  },
+  {
+   "id": 596,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 597,
+   "kind": "texto",
+   "ja": "バージン・エンジェルか、だいぶ高価なドラッグだナ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 598,
+   "kind": "texto",
+   "ja": "人身奴隷市場のレートだとかなり高額な取引になりますね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 600,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 601,
+   "kind": "texto",
+   "ja": "おまけに、バージン・エンジェルは粘膜に付着すると",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 602,
+   "kind": "texto",
+   "ja": "媚薬の効果もあるからセックスに使うと",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 603,
+   "kind": "texto",
+   "ja": "一二を争う、相性の良さね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 605,
+   "kind": "texto",
+   "ja": "ムラクモ「なるほど、天にも昇る天使な気分って訳だ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 607,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 608,
+   "kind": "texto",
+   "ja": "それから、被害者のＤＮＡナンバーは、このディスクに",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 609,
+   "kind": "texto",
+   "ja": "納めてるわ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 610,
+   "kind": "texto",
+   "ja": "情報課で、検索してみてね……それから、顔の復元ＣＧの方は",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 611,
+   "kind": "texto",
+   "ja": "もう少し待って。損傷が激しいから、時間をちょうだい",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 613,
+   "kind": "texto",
+   "ja": "ムラクモ「へいへい」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 615,
+   "kind": "texto",
+   "ja": "シノブ　「あと被害者の体内に犯人の唾液が残っていたから、そこから",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "シノブ",
+   "embedded_speaker_es": "SHINOBU"
+  },
+  {
+   "id": 616,
+   "kind": "texto",
+   "ja": "　　　　　犯人のＤＮＡナンバーを割り出してみるわ」",
+   "closer": "bf",
+   "controls": []
+  },
+  {
+   "id": 617,
+   "kind": "texto",
+   "ja": "{1A}情報課へ行く前に人権課へ行くことにした。部屋に入ると",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 618,
+   "kind": "texto",
+   "ja": "局長は、一週間後にあるウロボロス計画会議の中のプリズンプランの",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 619,
+   "kind": "texto",
+   "ja": "書類に目を通している。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 621,
+   "kind": "texto",
+   "ja": "ムラクモ「局長？何でそんな書類を見ているんです？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 623,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 624,
+   "kind": "texto",
+   "ja": "浦和の国際ホテルで行われる、ウロボロス計画の重要会議の",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 625,
+   "kind": "texto",
+   "ja": "警備に、首都公安局の防テロ課も加わる事にしたのだよ",
+   "closer": "5c65",
+   "controls": []
+  }
+ ],
+ "context_after": [
+  {
+   "id": 626,
+   "kind": "salto",
+   "ja": "\n"
+  },
+  {
+   "id": 627,
+   "kind": "texto",
+   "ja": "ムラクモ「ああ、ＮＡＳＡのスタッフを招く会議の事ですね」"
+  },
+  {
+   "id": 628,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ]
+}

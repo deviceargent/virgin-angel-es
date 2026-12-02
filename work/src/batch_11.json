@@ -1,0 +1,1674 @@
+{
+ "block": 14,
+ "output": "work/es_block14.json",
+ "ids": [
+  2882,
+  2884,
+  2885,
+  2886,
+  2888,
+  2890,
+  2891,
+  2892,
+  2893,
+  2895,
+  2896,
+  2897,
+  2898,
+  2900,
+  2901,
+  2902,
+  2904,
+  2905,
+  2906,
+  2908,
+  2909,
+  2911,
+  2913,
+  2914,
+  2916,
+  2917,
+  2918,
+  2920,
+  2921,
+  2922,
+  2923,
+  2925,
+  2927,
+  2928,
+  2929,
+  2931,
+  2932,
+  2933,
+  2934,
+  2936,
+  2938,
+  2940,
+  2941,
+  2942,
+  2943,
+  2944,
+  2946,
+  2947,
+  2948,
+  2950,
+  2951,
+  2952,
+  2954,
+  2955,
+  2956,
+  2958,
+  2959,
+  2961,
+  2962,
+  2963,
+  2965,
+  2966,
+  2967,
+  2968,
+  2970,
+  2971,
+  2973,
+  2974,
+  2976,
+  2977,
+  2978,
+  2980,
+  2981,
+  2983,
+  2984,
+  2985,
+  2987,
+  2988,
+  2989,
+  2990,
+  2992,
+  2993,
+  2994,
+  2995,
+  2997,
+  2998,
+  2999,
+  3001,
+  3002,
+  3003,
+  3005,
+  3007,
+  3008,
+  3009,
+  3010,
+  3012,
+  3014,
+  3015,
+  3017,
+  3018,
+  3019,
+  3020,
+  3021,
+  3023,
+  3024,
+  3025,
+  3027,
+  3028,
+  3029,
+  3030,
+  3032,
+  3033,
+  3034,
+  3036,
+  3037,
+  3038,
+  3040,
+  3042,
+  3043,
+  3045,
+  3047,
+  3048,
+  3049,
+  3050,
+  3052,
+  3054,
+  3055,
+  3057,
+  3059,
+  3060,
+  3061,
+  3063,
+  3064,
+  3066,
+  3067,
+  3068,
+  3069,
+  3071,
+  3073,
+  3074,
+  3075,
+  3077,
+  3079,
+  3080,
+  3081,
+  3083,
+  3085,
+  3086,
+  3087,
+  3088,
+  3090,
+  3091,
+  3093,
+  3094,
+  3095,
+  3096,
+  3097,
+  3099,
+  3100,
+  3101,
+  3103,
+  3104,
+  3106,
+  3108,
+  3109,
+  3110,
+  3111,
+  3112,
+  3113,
+  3114,
+  3115,
+  3116,
+  3117,
+  3118,
+  3120,
+  3122,
+  3123,
+  3124,
+  3125,
+  3126,
+  3128,
+  3129,
+  3130,
+  3132,
+  3134,
+  3135,
+  3137,
+  3138,
+  3139,
+  3140,
+  3141
+ ],
+ "count": 191,
+ "context_before": [
+  {
+   "id": 2879,
+   "kind": "texto",
+   "ja": "こいつら３人も、脳をコンバット・ドールに移植されてい"
+  },
+  {
+   "id": 2880,
+   "kind": "texto",
+   "ja": "るんだろうナ"
+  },
+  {
+   "id": 2881,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ],
+ "records": [
+  {
+   "id": 2882,
+   "kind": "texto",
+   "ja": "目の前のパートナーがコクリとうなずいた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2884,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2885,
+   "kind": "texto",
+   "ja": "それからユキ、コンバット・ドールタイプ『スタチュウ２Ｈ』の",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2886,
+   "kind": "texto",
+   "ja": "データくれる？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2888,
+   "kind": "texto",
+   "ja": "ユキが、軍のデータバンクにアクセスする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2890,
+   "kind": "texto",
+   "ja": "【検索結果】",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2891,
+   "kind": "texto",
+   "ja": "コンバット・ドール　スタチュウ２Ｈタイプ",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2892,
+   "kind": "texto",
+   "ja": "●エンジン形式・ＣＬ２電磁誘導式●最大出力・５８ＰＳ／１１０００",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2893,
+   "kind": "texto",
+   "ja": "●最大トルク・３．７ｋｇ／１００００●乾燥重量・９８ｋｇ",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2895,
+   "kind": "texto",
+   "ja": "●内骨格フレーム　複合強化プラスチック",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2896,
+   "kind": "texto",
+   "ja": "●外部装甲　　　　軽チタン合金　対光学兵器用コーティング",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2897,
+   "kind": "texto",
+   "ja": "●内納兵器　　　　対人捕獲用スタンガン",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2898,
+   "kind": "texto",
+   "ja": "……………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2900,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2901,
+   "kind": "texto",
+   "ja": "普通の弾丸やレーザーでは、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2902,
+   "kind": "texto",
+   "ja": "この装甲を打ち抜けないんじゃないですか？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2904,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2905,
+   "kind": "texto",
+   "ja": "ああ、こんな物に、一流のテロリストの脳が乗っかっている",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2906,
+   "kind": "texto",
+   "ja": "思うとゾッとするね～",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2908,
+   "kind": "texto",
+   "ja": "　　　　「とにかく、この事を局長に報告して来るよ」",
+   "closer": "bf",
+   "controls": []
+  },
+  {
+   "id": 2909,
+   "kind": "texto",
+   "ja": "{1A}『バン！！』",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2911,
+   "kind": "texto",
+   "ja": "ムラクモ「ちょっと！ササメ局長、もう一度言って下さいよ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2913,
+   "kind": "texto",
+   "ja": "ササメ　「ムラクモ君、私の机を壊す気かね。",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 2914,
+   "kind": "texto",
+   "ja": "　　　　　それでは、もう一度だけ繰り返すから良く聞きたまえ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2916,
+   "kind": "texto",
+   "ja": "　　　　　本日２０時００分をもって草薙病院への捜査は打ち切りとなる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2917,
+   "kind": "texto",
+   "ja": "　　　　　以後、我々首都公安局の人間が草薙病院より２ｋｍ圏内に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2918,
+   "kind": "texto",
+   "ja": "　　　　　近づく事を禁ずる」",
+   "closer": "bf",
+   "controls": []
+  },
+  {
+   "id": 2920,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2921,
+   "kind": "texto",
+   "ja": "何ですか！被害者も、犯人も、ＵＩＡだって、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2922,
+   "kind": "texto",
+   "ja": "コンバット・ドールについても、みんな草薙病院に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2923,
+   "kind": "texto",
+   "ja": "ぶち当たるんですよ！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2925,
+   "kind": "texto",
+   "ja": "ササメ　「すべて、状況証拠ばかりだ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 2927,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2928,
+   "kind": "texto",
+   "ja": "さては、草薙病院のバックの企業か政治屋から圧力が掛かった",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2929,
+   "kind": "texto",
+   "ja": "んですね！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2931,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 2932,
+   "kind": "texto",
+   "ja": "トカゲの尻尾を捕まえたぐらいで、いい気になるな。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 2933,
+   "kind": "texto",
+   "ja": "本件は明日より別方面より捜査を行う。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2934,
+   "kind": "texto",
+   "ja": "いいな、ムラクモ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2936,
+   "kind": "texto",
+   "ja": "良くない、良くない、絶対良くない！納得行くか！！（怒々々々）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2938,
+   "kind": "texto",
+   "ja": "ササメ　「今夜は遅いから、もう帰りたまえ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 2940,
+   "kind": "texto",
+   "ja": "能面顔の局長は、デスクに置かれたパーソナルデッキの電源を落とし、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2941,
+   "kind": "texto",
+   "ja": "書類を最上段の引出しにしまうと、部屋を出て行く。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2942,
+   "kind": "texto",
+   "ja": "{1A}冗談じゃない！　今から草薙病院の旧病棟に乗り込んでやる！！",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2943,
+   "kind": "texto",
+   "ja": "あそこには必ず、何かあるハズだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2944,
+   "kind": "texto",
+   "ja": "{1A}ポケットの中で、チャリンという音がする………。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2946,
+   "kind": "texto",
+   "ja": "そういえば火器管理室のキーがあったナ！　こいつも使ったろか。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2947,
+   "kind": "texto",
+   "ja": "{1A}ん！？そういえば局長のデスクには、火器管理室のキーがあったはずだ。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2948,
+   "kind": "texto",
+   "ja": "一番上の引出しを開けると………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2950,
+   "kind": "texto",
+   "ja": "ムラクモ「あるじゃないの、あるじゃないの、火器管理室のキーがさぁ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2951,
+   "kind": "texto",
+   "ja": "{1A}火器管理室にカギを使って入ると、こざっぱりした部屋の中には",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2952,
+   "kind": "texto",
+   "ja": "鉄の格子に区切られた棚の中に特殊弾丸や個人装甲がある。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2954,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2955,
+   "kind": "texto",
+   "ja": "散弾、鉄鋼弾、ビーム粒子弾、冷凍弾もある……。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2956,
+   "kind": "texto",
+   "ja": "冷凍弾はプロトタイプか……１発しかないみたい",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2958,
+   "kind": "texto",
+   "ja": "個人装甲の棚にも鉄格子がはめられいる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2959,
+   "kind": "texto",
+   "ja": "どのタイプの物も捜査員用に軽量で上着を着るだけで偽装できる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2961,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2962,
+   "kind": "texto",
+   "ja": "多分相手は人間離れしたパワーとスタンガンを",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2963,
+   "kind": "texto",
+   "ja": "装備したコンバット・ドールだからナ。個人装甲が必要ね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2965,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2966,
+   "kind": "texto",
+   "ja": "防弾用、格闘用、対ビーム粒子用、どれも専門だから使い分けが",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2967,
+   "kind": "texto",
+   "ja": "面倒そうだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2968,
+   "kind": "texto",
+   "ja": "それにケーブル工事用の絶縁スーツだ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2970,
+   "kind": "texto",
+   "ja": "防弾用個人装甲は、文字通り弾丸を止めるように出来ている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2971,
+   "kind": "texto",
+   "ja": "格闘用個人装甲は、相手の打撃力を吸収する素材で出来ている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2973,
+   "kind": "texto",
+   "ja": "対ビーム粒子用個人装甲は、レーザーやビーム粒子を反射する。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2974,
+   "kind": "texto",
+   "ja": "絶縁スーツは、本来ケーブル工事に使われる電気を通さないスーツ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2976,
+   "kind": "texto",
+   "ja": "取り敢えず、ボクが着られそうなのはこの４つだけど、相手の",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2977,
+   "kind": "texto",
+   "ja": "コンバット・ドールのことを良く考えて選ばないとな………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2978,
+   "kind": "texto",
+   "ja": "{1A}ボクは、アーマーを選び終えると特殊弾に目を向けた",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2980,
+   "kind": "texto",
+   "ja": "散弾は、無数にベアリングの粒を飛ばし相手をミンチにする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2981,
+   "kind": "texto",
+   "ja": "徹甲弾は、軽装甲車や装甲バイクに使われる軽チタン装甲をも打ち抜く。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2983,
+   "kind": "texto",
+   "ja": "ビーム粒子弾、ビーム粒子を打ち出す簡易光学兵器。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2984,
+   "kind": "texto",
+   "ja": "冷凍弾は、ターゲットに命中すると高圧液体窒素の入ったカプセルが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2985,
+   "kind": "texto",
+   "ja": "破裂して、相手を凍結させるみたいだ………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2987,
+   "kind": "texto",
+   "ja": "ムラクモ「てえぇぇぇぇぇぇい！　面倒だ！全部もって行け！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2988,
+   "kind": "texto",
+   "ja": "{1A}腕時計を見ると、２３時を過ぎている。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2989,
+   "kind": "texto",
+   "ja": "今夜は珍しく、星が４～５個見える。草薙病院は電気も消え、夜の病院",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2990,
+   "kind": "texto",
+   "ja": "独特の雰囲気を醸し出している。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2992,
+   "kind": "texto",
+   "ja": "星明りを頼りに、身を潜めながら中庭を抜けると、コンクリートや古い型の",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2993,
+   "kind": "texto",
+   "ja": "空調機が剥き出しになった灰色の建物が見えてきた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2994,
+   "kind": "texto",
+   "ja": "窓は内側からシャッターでふさがれ、鉄の扉には例によって、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2995,
+   "kind": "texto",
+   "ja": "立ち入り禁止の立て札が掛けられている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2997,
+   "kind": "texto",
+   "ja": "ムラクモ「ん？確か昼間は締め切っていたはずなのに……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2998,
+   "kind": "texto",
+   "ja": "{1A}鉄の扉が、わずかに開いている。建物の影に隠れるように移動し、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2999,
+   "kind": "texto",
+   "ja": "扉の隙間に身体を滑り込ませる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3001,
+   "kind": "texto",
+   "ja": "扉の中は、少し広めの玄関ホールになっていて、ビスで防音壁が固定して",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3002,
+   "kind": "texto",
+   "ja": "ある。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3003,
+   "kind": "texto",
+   "ja": "殺風景な薄暗さが不気味だ……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3005,
+   "kind": "texto",
+   "ja": "ムラクモ「まさに秘密基地って感じだね☆」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3007,
+   "kind": "texto",
+   "ja": "………ボクの背後で、人の気配がする。『ガチ』っと音がした。誰かが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3008,
+   "kind": "texto",
+   "ja": "鉄扉に手を掛けた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3009,
+   "kind": "texto",
+   "ja": "{1A}扉の影に、身を隠していると、誰かが入って来る………。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3010,
+   "kind": "texto",
+   "ja": "小柄な女性のようだ………？",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3012,
+   "kind": "texto",
+   "ja": "？？？　「ムラクモさ～ん、何処ですか？ムラクモさ～ん」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "？？？",
+   "embedded_speaker_es": "???"
+  },
+  {
+   "id": 3014,
+   "kind": "texto",
+   "ja": "ん！！聞き覚えのある声だ………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3015,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「ムラクモさん居るんでしょう？」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3017,
+   "kind": "texto",
+   "ja": "いったい何故ユキがここに居るんだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3018,
+   "kind": "texto",
+   "ja": "ボクはユキを、驚かさないようにゆっくりと姿を見せる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3019,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 3020,
+   "kind": "texto",
+   "ja": "ああ～よかった、声を掛けようと思ったら、ムラクモさんたら",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 3021,
+   "kind": "texto",
+   "ja": "どんどん行っちゃうんですもの",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3023,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 3024,
+   "kind": "texto",
+   "ja": "一体何しにこんな処に来たんだ？",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 3025,
+   "kind": "texto",
+   "ja": "第一ここに来るのは、命令違反じゃないか",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3027,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 3028,
+   "kind": "texto",
+   "ja": "じゃあムラクモさんはどういう事ですか？！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 3029,
+   "kind": "texto",
+   "ja": "私は、この病院に必ず、今回の事件を解く鍵があると確信して",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3030,
+   "kind": "texto",
+   "ja": "いるんです",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3032,
+   "kind": "texto",
+   "ja": "唇を噛みしめたユキの姿がいじらしい。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3033,
+   "kind": "texto",
+   "ja": "{1A}扉の影に、身を隠していると、誰かが入って来る………。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3034,
+   "kind": "texto",
+   "ja": "小柄な女性のようだ………？",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3036,
+   "kind": "texto",
+   "ja": "相手はボクに気付かずに、辺りをキョロキョロしている………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3037,
+   "kind": "texto",
+   "ja": "ストーキングで背後を取る。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3038,
+   "kind": "texto",
+   "ja": "口元を押さえて、こめかみに４５口径を突きつける。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3040,
+   "kind": "texto",
+   "ja": "？？？　「※○☆＊※※◎！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "？？？",
+   "embedded_speaker_es": "???"
+  },
+  {
+   "id": 3042,
+   "kind": "texto",
+   "ja": "ムラクモ「は！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3043,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ「ユ、ユキ！！何でキミが？！」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3045,
+   "kind": "texto",
+   "ja": "彼女は、ボクの腕を口からむしり取り、堰を切ったように喋り出す。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3047,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 3048,
+   "kind": "texto",
+   "ja": "だって！私だって今回の捜査の打ち切りは、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 3049,
+   "kind": "texto",
+   "ja": "納得行かないんですもの。絶対、この病院に、今回の事件を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3050,
+   "kind": "texto",
+   "ja": "解く鍵があると、確信してるんです！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3052,
+   "kind": "texto",
+   "ja": "ムラクモ「これは、命令違反だよ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3054,
+   "kind": "texto",
+   "ja": "ユキ　　「ムラクモさん、私にも協力させて下さい。お願いです」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3055,
+   "kind": "texto",
+   "ja": "{1A}真剣な顔になってユキを見つめる。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3057,
+   "kind": "texto",
+   "ja": "ムラクモ「ユキ！良いかい。ここはボクに任せてくれないか」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3059,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 3060,
+   "kind": "texto",
+   "ja": "そんな、ムラクモさんなら私の気持ち判ってくれますよね。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 3061,
+   "kind": "texto",
+   "ja": "許せないんです！女を、セックスの道具みたいに扱うの！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3063,
+   "kind": "texto",
+   "ja": "ユキの眉間の辺りに、怒りを示すものが認められた、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3064,
+   "kind": "texto",
+   "ja": "ボクは、彼女の肩を、しかと掴んだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3066,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 3067,
+   "kind": "texto",
+   "ja": "君は良くやってくれたよ、草薙病院が怪しいって事を",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 3068,
+   "kind": "texto",
+   "ja": "導き出せたのもユキのおかげだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3069,
+   "kind": "texto",
+   "ja": "ね、だからユキ…………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3071,
+   "kind": "texto",
+   "ja": "ユキ　　「でも！！………ゥン～～～」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3073,
+   "kind": "texto",
+   "ja": "言い返そうとしたユキの唇をボクの唇が乱暴に奪い取った。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3074,
+   "kind": "texto",
+   "ja": "いきなりの事にユキが抵抗してみせたが、おとなしくなるまで決して",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3075,
+   "kind": "texto",
+   "ja": "唇を放さなかった………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3077,
+   "kind": "texto",
+   "ja": "ユキ　　「ずるいです……こんなやり方……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3079,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 3080,
+   "kind": "texto",
+   "ja": "ずるくたっていい！君のためなら、卑怯と言われたっていい！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 3081,
+   "kind": "texto",
+   "ja": "君を１秒だってこんな危険な所において置けないんだ！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3083,
+   "kind": "texto",
+   "ja": "ユキ　　「…………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3085,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 3086,
+   "kind": "texto",
+   "ja": "必ず証拠は持ち帰るから、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 3087,
+   "kind": "texto",
+   "ja": "先に、都安に帰ってボクのために、甘いコーヒーを入れて",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3088,
+   "kind": "texto",
+   "ja": "待ってて☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3090,
+   "kind": "texto",
+   "ja": "『パチン』と軽くウインクをしてみせた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3091,
+   "kind": "texto",
+   "ja": "ユキは、少し寂しそうな顔つきになって小さく呟いた………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3093,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 3094,
+   "kind": "texto",
+   "ja": "ムラクモさん……気を付けて下さい………",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 3095,
+   "kind": "texto",
+   "ja": "コーヒーを入れて、待ってますから",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3096,
+   "kind": "texto",
+   "ja": "{1A}ボクは、ユキ置いて先に進むことにした。長い廊下を進み幾つかの、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3097,
+   "kind": "texto",
+   "ja": "放棄された空き部屋を過ぎると、他の扉より立派な部屋の扉が現れた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3099,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 3100,
+   "kind": "texto",
+   "ja": "おうおう、電子ロックとは厳重な事で、絶対見られたくない！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 3101,
+   "kind": "texto",
+   "ja": "って事ね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3103,
+   "kind": "texto",
+   "ja": "へん、昔取った杵柄さ。ストリート・ギャングの頃は、よく電子ロックを",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3104,
+   "kind": "texto",
+   "ja": "ショートさせたものさ☆",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3106,
+   "kind": "texto",
+   "ja": "『バリッ！！パチパチ……』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3108,
+   "kind": "texto",
+   "ja": "扉をそっと開けて、のぞき込むとファイルや薬瓶が棚に納められた、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3109,
+   "kind": "texto",
+   "ja": "資料室のような部屋だ。幸いにも人気は無い。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3110,
+   "kind": "texto",
+   "ja": "{1A}ボクは慎重に部屋に侵入した。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3111,
+   "kind": "texto",
+   "ja": "資料室のような部屋だ。白い結晶の粉とデータ・ファイルが棚に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3112,
+   "kind": "texto",
+   "ja": "納められている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3113,
+   "kind": "texto",
+   "ja": "{1A}白い結晶を手に取り嘗め取ってみる。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3114,
+   "kind": "texto",
+   "ja": "間違い無い、バージン・エンジェルの粉末だ。隣に置いてあるのは",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3115,
+   "kind": "texto",
+   "ja": "粘膜に塗り付ける軟膏タイプだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3116,
+   "kind": "texto",
+   "ja": "{1A}赤いデイター・ファイルのタイトルを見ると",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3117,
+   "kind": "texto",
+   "ja": "『ボディ・ドラッグ調整カルテ＝クサナギ・ケン』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3118,
+   "kind": "texto",
+   "ja": "となっている、何人かの女性の名前が並ぶ中、ミサキ・ミサの名前がある。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3120,
+   "kind": "texto",
+   "ja": "ムラクモ「ちぇ、パスワードだ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3122,
+   "kind": "texto",
+   "ja": "でも、人体改造手術をしたのはクサナギ院長に違いない！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3123,
+   "kind": "texto",
+   "ja": "{1A}黒いデータファイルのタイトルを見ると",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3124,
+   "kind": "texto",
+   "ja": "『機械への、脳移植後のストレス発散状況について』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3125,
+   "kind": "texto",
+   "ja": "と書かれていた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3126,
+   "kind": "texto",
+   "ja": "何等かの方法で、コンバット・ドールへの脳移植をしたようだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3128,
+   "kind": "texto",
+   "ja": "ムラクモ「まいったな……パスワードの解析が出来ないや」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3129,
+   "kind": "texto",
+   "ja": "{1A}壁に掛けられたボードを調べてみると、　　",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3130,
+   "kind": "texto",
+   "ja": "『ウロボロス計画　浦和国際会議　襲撃計画』と書いてある。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3132,
+   "kind": "texto",
+   "ja": "ムラクモ「何だこりゃ、会議時の警備配置が漏れているじゃないか」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3134,
+   "kind": "texto",
+   "ja": "……どうやら、４体のコンバット・ドールを２班に分け、一つを囮に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3135,
+   "kind": "texto",
+   "ja": "もう一つを湾の方から襲撃する計画らしい。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3137,
+   "kind": "texto",
+   "ja": "どうもクサナギは、『ＵＩＡ・氷翼』の幹部クラスのみたいだ、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3138,
+   "kind": "texto",
+   "ja": "こいつは、ちょっとした大物にブチ当たったようだナ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3139,
+   "kind": "texto",
+   "ja": "{1A}ここにあるファイルがクサナギ院長がクロだと言っている。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3140,
+   "kind": "texto",
+   "ja": "ついに尻尾を掴んだゼ！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3141,
+   "kind": "texto",
+   "ja": "ふと目を向けると、実験室と書かれた扉がある………。",
+   "closer": "none",
+   "controls": []
+  }
+ ],
+ "context_after": [
+  {
+   "id": 3142,
+   "kind": "salto",
+   "ja": "\n"
+  },
+  {
+   "id": 3143,
+   "kind": "texto",
+   "ja": "ユキ　　「キャアァァァ{23}{24}{24}{25}ッ！！！」"
+  },
+  {
+   "id": 3144,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ]
+}

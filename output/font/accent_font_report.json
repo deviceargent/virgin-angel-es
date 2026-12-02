@@ -1,0 +1,123 @@
+{
+ "source": "C:\\Users\\inmul\\Documents\\OpenCode Proyectos\\virgin-angel-es\\runtime\\dosbox-x\\bin\\x64\\Release\\FREECG98.BMP",
+ "source_sha256": "91D75314AC4F940AB13B3C33FB260EF1713865D025A94F09F6814A72E47DFA87",
+ "output": "C:\\Users\\inmul\\Documents\\OpenCode Proyectos\\virgin-angel-es\\output\\font\\FREECG98_ES.BMP",
+ "output_sha256": "A234034E936D2689767E1407561F274C1C5F366A095D6D92D84A2E73FC2B7032",
+ "ku": 85,
+ "changed_bytes": 335,
+ "glyphs": [
+  {
+   "char": "á",
+   "ten": 1,
+   "band": 33,
+   "col": 85,
+   "sjis": "EB40"
+  },
+  {
+   "char": "é",
+   "ten": 2,
+   "band": 34,
+   "col": 85,
+   "sjis": "EB41"
+  },
+  {
+   "char": "í",
+   "ten": 3,
+   "band": 35,
+   "col": 85,
+   "sjis": "EB42"
+  },
+  {
+   "char": "ó",
+   "ten": 4,
+   "band": 36,
+   "col": 85,
+   "sjis": "EB43"
+  },
+  {
+   "char": "ú",
+   "ten": 5,
+   "band": 37,
+   "col": 85,
+   "sjis": "EB44"
+  },
+  {
+   "char": "ñ",
+   "ten": 6,
+   "band": 38,
+   "col": 85,
+   "sjis": "EB45"
+  },
+  {
+   "char": "ü",
+   "ten": 7,
+   "band": 39,
+   "col": 85,
+   "sjis": "EB46"
+  },
+  {
+   "char": "Á",
+   "ten": 8,
+   "band": 40,
+   "col": 85,
+   "sjis": "EB47"
+  },
+  {
+   "char": "É",
+   "ten": 9,
+   "band": 41,
+   "col": 85,
+   "sjis": "EB48"
+  },
+  {
+   "char": "Í",
+   "ten": 10,
+   "band": 42,
+   "col": 85,
+   "sjis": "EB49"
+  },
+  {
+   "char": "Ó",
+   "ten": 11,
+   "band": 43,
+   "col": 85,
+   "sjis": "EB4A"
+  },
+  {
+   "char": "Ú",
+   "ten": 12,
+   "band": 44,
+   "col": 85,
+   "sjis": "EB4B"
+  },
+  {
+   "char": "Ñ",
+   "ten": 13,
+   "band": 45,
+   "col": 85,
+   "sjis": "EB4C"
+  },
+  {
+   "char": "Ü",
+   "ten": 14,
+   "band": 46,
+   "col": 85,
+   "sjis": "EB4D"
+  },
+  {
+   "char": "¿",
+   "ten": 15,
+   "band": 47,
+   "col": 85,
+   "sjis": "EB4E"
+  },
+  {
+   "char": "¡",
+   "ten": 16,
+   "band": 48,
+   "col": 85,
+   "sjis": "EB4F"
+  }
+ ],
+ "preview": "C:\\Users\\inmul\\Documents\\OpenCode Proyectos\\virgin-angel-es\\output\\font\\accent_preview.png"
+}

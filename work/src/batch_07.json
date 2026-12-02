@@ -1,0 +1,1702 @@
+{
+ "block": 10,
+ "output": "work/es_block10.json",
+ "ids": [
+  1774,
+  1776,
+  1778,
+  1780,
+  1782,
+  1783,
+  1785,
+  1786,
+  1787,
+  1789,
+  1791,
+  1792,
+  1793,
+  1794,
+  1796,
+  1797,
+  1799,
+  1800,
+  1801,
+  1803,
+  1804,
+  1805,
+  1806,
+  1808,
+  1810,
+  1811,
+  1812,
+  1813,
+  1815,
+  1817,
+  1819,
+  1820,
+  1821,
+  1823,
+  1824,
+  1826,
+  1827,
+  1828,
+  1830,
+  1831,
+  1832,
+  1834,
+  1835,
+  1837,
+  1838,
+  1839,
+  1841,
+  1843,
+  1844,
+  1846,
+  1847,
+  1848,
+  1850,
+  1852,
+  1854,
+  1855,
+  1856,
+  1857,
+  1859,
+  1860,
+  1861,
+  1863,
+  1864,
+  1865,
+  1867,
+  1868,
+  1869,
+  1870,
+  1872,
+  1873,
+  1874,
+  1875,
+  1876,
+  1877,
+  1879,
+  1881,
+  1882,
+  1883,
+  1885,
+  1887,
+  1888,
+  1889,
+  1890,
+  1892,
+  1894,
+  1895,
+  1896,
+  1897,
+  1899,
+  1900,
+  1901,
+  1903,
+  1905,
+  1906,
+  1907,
+  1908,
+  1909,
+  1911,
+  1912,
+  1913,
+  1915,
+  1917,
+  1919,
+  1920,
+  1922,
+  1923,
+  1924,
+  1926,
+  1927,
+  1928,
+  1929,
+  1930,
+  1932,
+  1933,
+  1934,
+  1936,
+  1938,
+  1939,
+  1941,
+  1942,
+  1944,
+  1945,
+  1946,
+  1948,
+  1949,
+  1950,
+  1951,
+  1953,
+  1954,
+  1956,
+  1957,
+  1958,
+  1960,
+  1961,
+  1962,
+  1964,
+  1966,
+  1968,
+  1969,
+  1970,
+  1971,
+  1973,
+  1974,
+  1975,
+  1977,
+  1978,
+  1979,
+  1981,
+  1982,
+  1983,
+  1984,
+  1986,
+  1987,
+  1988,
+  1990,
+  1991,
+  1992,
+  1994,
+  1995,
+  1996,
+  1997,
+  1998,
+  1999,
+  2001,
+  2003,
+  2004,
+  2005,
+  2007,
+  2009,
+  2010,
+  2012,
+  2014,
+  2015,
+  2017,
+  2018,
+  2020,
+  2022,
+  2024,
+  2026,
+  2028,
+  2030,
+  2031,
+  2032,
+  2034,
+  2036,
+  2038,
+  2040,
+  2041,
+  2043,
+  2045,
+  2046,
+  2047
+ ],
+ "count": 192,
+ "context_before": [
+  {
+   "id": 1771,
+   "kind": "salto",
+   "ja": "\n"
+  },
+  {
+   "id": 1772,
+   "kind": "texto",
+   "ja": "興奮するユキを小馬鹿にする様にレイコは、ニヤニヤしながら見ている。"
+  },
+  {
+   "id": 1773,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ],
+ "records": [
+  {
+   "id": 1774,
+   "kind": "texto",
+   "ja": "ムラクモ「まあまあ、ユキちゃん。そんなにムキにならないで」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1776,
+   "kind": "texto",
+   "ja": "ユキ　　「だってぇ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1778,
+   "kind": "texto",
+   "ja": "ムラクモ「ちょこっと、質問があるんですけど……いいです？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1780,
+   "kind": "texto",
+   "ja": "レイコ　「ふふっ……なにかしら」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 1782,
+   "kind": "texto",
+   "ja": "ムラクモ「たとえば、このカルテ、心臓の停止時刻はあるのに脳死の時刻が",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1783,
+   "kind": "texto",
+   "ja": "　　　　　記載されていない……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1785,
+   "kind": "texto",
+   "ja": "　　　　　今回の事件の犯人は、軍用コンバット・ドールだと思っていたん",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1786,
+   "kind": "texto",
+   "ja": "　　　　　ですけど、行動があまりにも人間的なんで",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1787,
+   "kind": "texto",
+   "ja": "　　　　　その線は外していたんですよ………」",
+   "closer": "bf",
+   "controls": []
+  },
+  {
+   "id": 1789,
+   "kind": "texto",
+   "ja": "目の前にいる美人秘書の顔から笑いが消えた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1791,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 1792,
+   "kind": "texto",
+   "ja": "これからは推理なんですけどネ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 1793,
+   "kind": "texto",
+   "ja": "脳死寸前の脳をコンバット・ドールに積み替えて生かしておいた",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1794,
+   "kind": "texto",
+   "ja": "そして、３カ月経った今イズモ・フブキが殺人を行う……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1796,
+   "kind": "texto",
+   "ja": "しばらく沈黙が続いた……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1797,
+   "kind": "texto",
+   "ja": "レイコの顔が、一瞬無機質な物に見えた。そして、唐突に話し出した。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1799,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 1800,
+   "kind": "texto",
+   "ja": "おっほほほ！　都安にも貴方のような愉快な方がいるんですね！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 1801,
+   "kind": "texto",
+   "ja": "お化け話の次は、ＳＦ小説ですか！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1803,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 1804,
+   "kind": "texto",
+   "ja": "第一に、脳に与えるストレスが原因で、コンバット・ドールへの",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 1805,
+   "kind": "texto",
+   "ja": "移植は不可能ですわ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1806,
+   "kind": "texto",
+   "ja": "その程度の事、子供にも判ってよ！！！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1808,
+   "kind": "texto",
+   "ja": "必要以上にムキになっている。この女何か知ってる、そう確信できる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1810,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 1811,
+   "kind": "texto",
+   "ja": "小説のネタ捜しは終わりました！！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 1812,
+   "kind": "texto",
+   "ja": "それから、もうこの病院をウロウロするのは止めて頂きますか。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1813,
+   "kind": "texto",
+   "ja": "見せる物は見せたんですし、出て行って下さい",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1815,
+   "kind": "texto",
+   "ja": "ムラクモ「あららら」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1817,
+   "kind": "texto",
+   "ja": "僕らは、レイコに摘み出されてしまった……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1819,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 1820,
+   "kind": "texto",
+   "ja": "まだウロウロしている様だったら、力ずくでも追い出しますので",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 1821,
+   "kind": "texto",
+   "ja": "その、つもりで……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1823,
+   "kind": "texto",
+   "ja": "『バタン！！』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1824,
+   "kind": "texto",
+   "ja": "{1A}美人秘書に追い出された僕らは、トボトボと中庭まで歩いてきた。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 1826,
+   "kind": "texto",
+   "ja": "草薙病院側の、余りの対応の悪さに頭にきながらも、ユキが隣にいる事を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1827,
+   "kind": "texto",
+   "ja": "意識して、努めて明るくした。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1828,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ「ねねねねぇ☆　さっきのクサナギの秘書の態度をどう思う？」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1830,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 1831,
+   "kind": "texto",
+   "ja": "あのレイコって人の態度って怪しいと思います。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 1832,
+   "kind": "texto",
+   "ja": "それから、ムラクモさんの推理、イイ線いってると思います",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1834,
+   "kind": "texto",
+   "ja": "ムラクモ「そう！？ほめてくれて嬉しいナ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1835,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「これからどうします？」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1837,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 1838,
+   "kind": "texto",
+   "ja": "じつは、ここの看護婦さんと、待ち合わせをしていてね",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 1839,
+   "kind": "texto",
+   "ja": "多分有効な情報が聞けると思うよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1841,
+   "kind": "texto",
+   "ja": "ユキ　　「さすがぁムラクモさんですね☆」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1843,
+   "kind": "texto",
+   "ja": "ムラクモ「イヤイヤ……あははははは………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1844,
+   "kind": "texto",
+   "ja": "{1A}マミ　　「あの……ムラクモさん」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "マミ",
+   "embedded_speaker_es": "MAMI"
+  },
+  {
+   "id": 1846,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 1847,
+   "kind": "texto",
+   "ja": "あはははぁ？",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 1848,
+   "kind": "texto",
+   "ja": "ああ、マミちゃん☆　この娘はボクのパートナーで……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1850,
+   "kind": "texto",
+   "ja": "ユキ　　「はじめまして。首都公安局情報課のヤサカ・ユキと申します」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1852,
+   "kind": "texto",
+   "ja": "とりあえず、二人は型通りの挨拶を済ませた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1854,
+   "kind": "nombre",
+   "ja": "マミ",
+   "name_es": "MAMI"
+  },
+  {
+   "id": 1855,
+   "kind": "texto",
+   "ja": "ムラクモさん、あの時はレイコさんがいたから言えなかったけど",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "マミ",
+   "after_name_es": "MAMI"
+  },
+  {
+   "id": 1856,
+   "kind": "texto",
+   "ja": "気になる事があるんです",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1857,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「これからどうします？」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1859,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 1860,
+   "kind": "texto",
+   "ja": "とりあえず局へ戻って、コンバット・ドールの線で",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 1861,
+   "kind": "texto",
+   "ja": "検討してみようよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1863,
+   "kind": "texto",
+   "ja": "マミ　　「あの……公安局のアマノさんですか？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "マミ",
+   "embedded_speaker_es": "MAMI"
+  },
+  {
+   "id": 1864,
+   "kind": "texto",
+   "ja": "{1A}振り向くと、被害者の友人イナバ・マミが立っていた。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 1865,
+   "kind": "texto",
+   "ja": "彼女は、周りを気にしながら近づき、おどおどした様子で、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1867,
+   "kind": "nombre",
+   "ja": "マミ",
+   "name_es": "MAMI"
+  },
+  {
+   "id": 1868,
+   "kind": "texto",
+   "ja": "あの……私、あの時はレイコさんがいたから",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "マミ",
+   "after_name_es": "MAMI"
+  },
+  {
+   "id": 1869,
+   "kind": "texto",
+   "ja": "話づらかったんですけど………ミサちゃんについて気になる事が",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1870,
+   "kind": "texto",
+   "ja": "あるんです",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1872,
+   "kind": "texto",
+   "ja": "ムラクモ「本当！聞かせて、聞かせて、聞かせてぇ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1873,
+   "kind": "nombre",
+   "ja": "マミ",
+   "name_es": "MAMI"
+  },
+  {
+   "id": 1874,
+   "kind": "texto",
+   "ja": "じつは、ミサちゃんが病院を辞める前の日の事です。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "マミ",
+   "after_name_es": "MAMI"
+  },
+  {
+   "id": 1875,
+   "kind": "texto",
+   "ja": "彼女、『あたし、旧病棟で、とんでもない物を見ちゃったの……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1876,
+   "kind": "texto",
+   "ja": "どうしようマミ、あたし、クサナギ先生が信じられない』って、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1877,
+   "kind": "texto",
+   "ja": "相談してきたんです",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1879,
+   "kind": "texto",
+   "ja": "ムラクモ「旧病棟？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1881,
+   "kind": "nombre",
+   "ja": "マミ",
+   "name_es": "MAMI"
+  },
+  {
+   "id": 1882,
+   "kind": "texto",
+   "ja": "はい、病院の北の棟に、今は使われていない廃墟があるんです。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "マミ",
+   "after_name_es": "MAMI"
+  },
+  {
+   "id": 1883,
+   "kind": "texto",
+   "ja": "立入禁止になっているんですけど",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1885,
+   "kind": "texto",
+   "ja": "ユキ　　「じゃあ、ミサさんは、旧病棟で何かを見たから病院を辞めた？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1887,
+   "kind": "nombre",
+   "ja": "マミ",
+   "name_es": "MAMI"
+  },
+  {
+   "id": 1888,
+   "kind": "texto",
+   "ja": "病院を辞めたのもおかしいんです。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "マミ",
+   "after_name_es": "MAMI"
+  },
+  {
+   "id": 1889,
+   "kind": "texto",
+   "ja": "だって、あと一週間で準看護婦から、正規の看護婦になれるはず",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1890,
+   "kind": "texto",
+   "ja": "だったんです",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1892,
+   "kind": "texto",
+   "ja": "ムラクモ「確かに突然辞めるのは、おかしいナ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1894,
+   "kind": "nombre",
+   "ja": "マミ",
+   "name_es": "MAMI"
+  },
+  {
+   "id": 1895,
+   "kind": "texto",
+   "ja": "それに、私が相談を受けている時、レイコさんの姿を見た途端",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "マミ",
+   "after_name_es": "MAMI"
+  },
+  {
+   "id": 1896,
+   "kind": "texto",
+   "ja": "ミサちゃん『病院じゃ話せないから、今日一緒に帰るときに』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1897,
+   "kind": "texto",
+   "ja": "って言ったんです………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1899,
+   "kind": "nombre",
+   "ja": "マミ",
+   "name_es": "MAMI"
+  },
+  {
+   "id": 1900,
+   "kind": "texto",
+   "ja": "……その日の夕方正門で、ずっと待って居たのに……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "マミ",
+   "after_name_es": "MAMI"
+  },
+  {
+   "id": 1901,
+   "kind": "texto",
+   "ja": "彼女、現れなかったんです",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1903,
+   "kind": "texto",
+   "ja": "ユキ　　「次の日、ミサさんは病院を辞めていたのね」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1905,
+   "kind": "nombre",
+   "ja": "マミ",
+   "name_es": "MAMI"
+  },
+  {
+   "id": 1906,
+   "kind": "texto",
+   "ja": "はい………。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "マミ",
+   "after_name_es": "MAMI"
+  },
+  {
+   "id": 1907,
+   "kind": "texto",
+   "ja": "…………あの私ミサちゃんかわいそうで、せっかく正式に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1908,
+   "kind": "texto",
+   "ja": "看護婦になれるって喜んでいたのに………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1909,
+   "kind": "texto",
+   "ja": "ボディ・ドラッグにされて、殺されるなんて………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1911,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 1912,
+   "kind": "texto",
+   "ja": "そんな酷い、せっかく自分の夢がかなうとこだったのに……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 1913,
+   "kind": "texto",
+   "ja": "………かわいそう過ぎます",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1915,
+   "kind": "texto",
+   "ja": "ムラクモ「マミちゃんありがとう、充分参考になったよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 1917,
+   "kind": "texto",
+   "ja": "ユキ　　「私たちが、必ず犯人を捕まえるから」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1919,
+   "kind": "texto",
+   "ja": "同僚を亡くした看護婦は、瞳を潤ませて僕らの前から姿を消した。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1920,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「ムラクモさん、どう思います？」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1922,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 1923,
+   "kind": "texto",
+   "ja": "……やっぱりその旧病棟が、怪しいよナ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 1924,
+   "kind": "texto",
+   "ja": "覗いてみようか？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1926,
+   "kind": "texto",
+   "ja": "ユキ　　「はい！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 1927,
+   "kind": "texto",
+   "ja": "{1A}中庭を抜けると、白く清潔そうな建物に隠される様に、コンクリートや",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 1928,
+   "kind": "texto",
+   "ja": "古い型の空調機が剥き出しになった灰色の建物が見えてきた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1929,
+   "kind": "texto",
+   "ja": "窓は内側からシャッターで塞がれ、鉄の扉には立ち入り禁止の立て札が",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1930,
+   "kind": "texto",
+   "ja": "掛けられている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1932,
+   "kind": "texto",
+   "ja": "隣のユキが思わず息を飲んだ。なかなかダークネスな建物だ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1933,
+   "kind": "texto",
+   "ja": "こいつが旧病棟……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1934,
+   "kind": "texto",
+   "ja": "もっと詳しく調べようと、近付くと……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1936,
+   "kind": "texto",
+   "ja": "レイコ　「貴方達、まだこの辺をウロウロしていたの！警告したはずよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 1938,
+   "kind": "texto",
+   "ja": "そう言うと、レイコの背後から４人の警備服を着た男達が現れた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1939,
+   "kind": "texto",
+   "ja": "警備員と言うより喧嘩屋って感じの奴らだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1941,
+   "kind": "texto",
+   "ja": "特に、２ｍを超すマッチョな奴と、ノッポでヒョロヒョロした手足の長い",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1942,
+   "kind": "texto",
+   "ja": "奴には、見覚えがある。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1944,
+   "kind": "texto",
+   "ja": "マッチョの方は『ゴリ』と言う名前で、マフィアの地下プロレスで",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1945,
+   "kind": "texto",
+   "ja": "３人も人間を殺している。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1946,
+   "kind": "texto",
+   "ja": "『脳味噌まで筋肉増強剤を注射している』って言われるほどの奴だ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1948,
+   "kind": "texto",
+   "ja": "もっと厄介なのはノッポの方で、マフィアの用心棒の間でも、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1949,
+   "kind": "texto",
+   "ja": "インケンなところから『スネーク』と呼ばれている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1950,
+   "kind": "texto",
+   "ja": "そして、『スネークより早く抜いても奴より早く撃てない』って",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1951,
+   "kind": "texto",
+   "ja": "言われる程、銃の早撃で有名な奴だ！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1953,
+   "kind": "texto",
+   "ja": "残りの二人も警備会社の人間と言うより、ストリート・ファイターか、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1954,
+   "kind": "texto",
+   "ja": "チンピラって感じだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1956,
+   "kind": "nombre",
+   "ja": "ゴリ",
+   "name_es": "GORI"
+  },
+  {
+   "id": 1957,
+   "kind": "texto",
+   "ja": "イヒヒヒヒ、お姉ちゃん達あんまりウロウロしていると",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ゴリ",
+   "after_name_es": "GORI"
+  },
+  {
+   "id": 1958,
+   "kind": "texto",
+   "ja": "ヒイヒイ言わしちゃうよぉ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1960,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 1961,
+   "kind": "texto",
+   "ja": "おまえら二人揃って堅気に転職かい？　それに、ボクたちは",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 1962,
+   "kind": "texto",
+   "ja": "この建物に興味があるんだ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1964,
+   "kind": "texto",
+   "ja": "スネーク「どうしてもと言うなら、捜査令状が必要じゃないのかぁ？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "スネーク",
+   "embedded_speaker_es": "SNAKE"
+  },
+  {
+   "id": 1966,
+   "kind": "texto",
+   "ja": "ボクは、チラッと首都公安局のバッチを見せる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1968,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 1969,
+   "kind": "texto",
+   "ja": "我々、首都公安局の捜査員には、緊急時や証拠の隠滅の可能性が",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 1970,
+   "kind": "texto",
+   "ja": "あると考えられる場合、その場の判断で強制的に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1971,
+   "kind": "texto",
+   "ja": "捜査する事が許可されているのさ☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1973,
+   "kind": "nombre",
+   "ja": "ゴリ",
+   "name_es": "GORI"
+  },
+  {
+   "id": 1974,
+   "kind": "texto",
+   "ja": "そんなこたぁしちゃいねぇいぜ！なあ～スネークの兄貴。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ゴリ",
+   "after_name_es": "GORI"
+  },
+  {
+   "id": 1975,
+   "kind": "texto",
+   "ja": "早く捕まえて、可愛娘ちゃん二人に、デカマラ突っ込みて～～",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1977,
+   "kind": "texto",
+   "ja": "………まともな警備員の台詞じゃ～ないね。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1978,
+   "kind": "texto",
+   "ja": "それに、この旧病棟には見せたくない物があるらしい……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1979,
+   "kind": "texto",
+   "ja": "おまけにボクを女だと思っている。哀れすぎる……御愁傷様………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1981,
+   "kind": "nombre",
+   "ja": "スネーク",
+   "name_es": "SNAKE"
+  },
+  {
+   "id": 1982,
+   "kind": "texto",
+   "ja": "ゴリ！調子に乗るな、都安の捜査員の方は男だ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "スネーク",
+   "after_name_es": "SNAKE"
+  },
+  {
+   "id": 1983,
+   "kind": "texto",
+   "ja": "恐らく格闘技か、射撃の、Ｂ級以上の殺人許可証を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1984,
+   "kind": "texto",
+   "ja": "持っているぞ！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1986,
+   "kind": "nombre",
+   "ja": "ゴリ",
+   "name_es": "GORI"
+  },
+  {
+   "id": 1987,
+   "kind": "texto",
+   "ja": "え～～じゃあ俺こっちの可愛い娘にしよう。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ゴリ",
+   "after_name_es": "GORI"
+  },
+  {
+   "id": 1988,
+   "kind": "texto",
+   "ja": "おまえら二人はそっちに行けや",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 1990,
+   "kind": "texto",
+   "ja": "一瞬でもユキちゃんの事を忘れてしまった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1991,
+   "kind": "texto",
+   "ja": "あの娘は逮捕術の訓練を受けてない！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1992,
+   "kind": "texto",
+   "ja": "ボクは、相手の注意を自分だけに仕向けるべきだった！！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1994,
+   "kind": "texto",
+   "ja": "ゴリが『ぐひひぃ』と、訳の判らない言葉を叫びながら、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1995,
+   "kind": "texto",
+   "ja": "ユキに襲いかかる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1996,
+   "kind": "texto",
+   "ja": "二人の警備員はボクにトンファーを振り上げ襲いかって来た。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1997,
+   "kind": "texto",
+   "ja": "{1A}二人の警備服の男が、トンファーを振りかざして迫って来る。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 1998,
+   "kind": "texto",
+   "ja": "とにかく、この二人を素早く処理することが、ユキちゃんを助ける",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 1999,
+   "kind": "texto",
+   "ja": "一番の方法だと判断した。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2001,
+   "kind": "texto",
+   "ja": "警備員Ａ「ウリァァァ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "警備員Ａ",
+   "embedded_speaker_es": "GUARDIA A"
+  },
+  {
+   "id": 2003,
+   "kind": "texto",
+   "ja": "『ヌルイ！！』振りが大きくスキだらけだ、右に身を避ける。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2004,
+   "kind": "texto",
+   "ja": "一人めは大きく体勢を崩す、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2005,
+   "kind": "texto",
+   "ja": "振り降ろそうとする二人目の手首を捕らえ、手首の関節を決め、捻り上げる",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2007,
+   "kind": "texto",
+   "ja": "警備員Ｂ「あっ！！あ痛たたたたた！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "警備員Ｂ",
+   "embedded_speaker_es": "GUARDIA B"
+  },
+  {
+   "id": 2009,
+   "kind": "texto",
+   "ja": "思わず放したトンファーを奪い取り、後頭部に強烈な一撃を突き加える",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2010,
+   "kind": "texto",
+   "ja": "うめき声と共に、こいつは地面に這つくばう。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2012,
+   "kind": "texto",
+   "ja": "警備員Ａ「てめぇぇぇぇぇ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "警備員Ａ",
+   "embedded_speaker_es": "GUARDIA A"
+  },
+  {
+   "id": 2014,
+   "kind": "texto",
+   "ja": "体勢を整えたもう一人の警備員は、恐怖の余り、がむしゃらにトンファーを",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2015,
+   "kind": "texto",
+   "ja": "振り回して突っ込んで来た。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2017,
+   "kind": "texto",
+   "ja": "奪ったトンファーで攻撃を受け止め、一呼吸動きが止まったところへ",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2018,
+   "kind": "texto",
+   "ja": "金的を蹴り込む！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2020,
+   "kind": "texto",
+   "ja": "警備員Ａ「うっ………！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "警備員Ａ",
+   "embedded_speaker_es": "GUARDIA A"
+  },
+  {
+   "id": 2022,
+   "kind": "texto",
+   "ja": "哀れな男はその場にうずくまる……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2024,
+   "kind": "texto",
+   "ja": "ムラクモ「男を辞めるなら良い医者、紹介するゼ☆」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2026,
+   "kind": "texto",
+   "ja": "ユキ　　「キャ{23}{24}{24}{24}{24}{24}{24}{25}ッ」",
+   "closer": "bf",
+   "controls": [
+    "{23}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{25}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2028,
+   "kind": "texto",
+   "ja": "ゴリ　　「へへへっ、御嬢ちゃん、ちっ乳首見せろや……うへへへ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ゴリ",
+   "embedded_speaker_es": "GORI"
+  },
+  {
+   "id": 2030,
+   "kind": "texto",
+   "ja": "ゴリが覆いかぶさり、ユキちゃんの制服の襟元を力いっぱい、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2031,
+   "kind": "texto",
+   "ja": "引っ張っていた。　今にも制服の胸もとが、引き裂かれそうだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2032,
+   "kind": "texto",
+   "ja": "まずいぞ、恐怖の余りユキは、半放心状態でまるで抵抗出来ずにいる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2034,
+   "kind": "texto",
+   "ja": "ムラクモ「このスケベ野郎がぁ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2036,
+   "kind": "texto",
+   "ja": "背後からゴリの巨体に渾身の力で、トンファーで一撃を加える！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2038,
+   "kind": "texto",
+   "ja": "『バキッ！！』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2040,
+   "kind": "texto",
+   "ja": "何だ！トンファーが、まるでアメ細工のように砕けて四散した。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2041,
+   "kind": "texto",
+   "ja": "ゴリはユキちゃんから手を放すと、ゆっくりとボクの方を向きながら……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2043,
+   "kind": "texto",
+   "ja": "ゴリ　　「テメエ～～～～痛えじゃねいか～～～～！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ゴリ",
+   "embedded_speaker_es": "GORI"
+  },
+  {
+   "id": 2045,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2046,
+   "kind": "texto",
+   "ja": "なんて頑丈な野郎だ！おまえの体、石か鉄で、出来てるんじゃ",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2047,
+   "kind": "texto",
+   "ja": "ないか！？",
+   "closer": "5c65",
+   "controls": []
+  }
+ ],
+ "context_after": [
+  {
+   "id": 2048,
+   "kind": "salto",
+   "ja": "\n"
+  },
+  {
+   "id": 2049,
+   "kind": "nombre",
+   "ja": "ゴリ　　"
+  },
+  {
+   "id": 2050,
+   "kind": "texto",
+   "ja": "その通ぉり！俺様の皮膚と筋肉の間には、シリコンと鉄板が"
+  }
+ ]
+}

@@ -1,0 +1,1688 @@
+{
+ "block": 13,
+ "output": "work/es_block13.json",
+ "ids": [
+  2610,
+  2611,
+  2612,
+  2613,
+  2615,
+  2616,
+  2617,
+  2618,
+  2619,
+  2620,
+  2622,
+  2624,
+  2625,
+  2626,
+  2627,
+  2629,
+  2630,
+  2631,
+  2632,
+  2634,
+  2635,
+  2636,
+  2638,
+  2639,
+  2640,
+  2642,
+  2644,
+  2646,
+  2648,
+  2649,
+  2651,
+  2652,
+  2653,
+  2654,
+  2655,
+  2657,
+  2658,
+  2660,
+  2662,
+  2664,
+  2665,
+  2666,
+  2668,
+  2670,
+  2671,
+  2672,
+  2673,
+  2675,
+  2676,
+  2677,
+  2679,
+  2681,
+  2682,
+  2683,
+  2684,
+  2685,
+  2687,
+  2689,
+  2690,
+  2691,
+  2693,
+  2695,
+  2696,
+  2697,
+  2699,
+  2700,
+  2701,
+  2703,
+  2704,
+  2705,
+  2706,
+  2708,
+  2709,
+  2710,
+  2711,
+  2712,
+  2713,
+  2715,
+  2716,
+  2717,
+  2719,
+  2721,
+  2723,
+  2725,
+  2727,
+  2728,
+  2729,
+  2730,
+  2732,
+  2733,
+  2734,
+  2735,
+  2737,
+  2739,
+  2740,
+  2741,
+  2743,
+  2744,
+  2745,
+  2747,
+  2749,
+  2750,
+  2751,
+  2753,
+  2754,
+  2755,
+  2756,
+  2758,
+  2760,
+  2761,
+  2762,
+  2764,
+  2765,
+  2767,
+  2769,
+  2770,
+  2771,
+  2773,
+  2775,
+  2776,
+  2777,
+  2778,
+  2780,
+  2782,
+  2783,
+  2784,
+  2786,
+  2787,
+  2788,
+  2790,
+  2791,
+  2792,
+  2794,
+  2796,
+  2797,
+  2798,
+  2800,
+  2802,
+  2803,
+  2805,
+  2807,
+  2808,
+  2809,
+  2810,
+  2811,
+  2813,
+  2815,
+  2817,
+  2818,
+  2819,
+  2821,
+  2823,
+  2824,
+  2825,
+  2827,
+  2829,
+  2831,
+  2832,
+  2834,
+  2836,
+  2837,
+  2838,
+  2839,
+  2841,
+  2842,
+  2843,
+  2845,
+  2846,
+  2847,
+  2848,
+  2849,
+  2851,
+  2853,
+  2855,
+  2857,
+  2859,
+  2860,
+  2861,
+  2863,
+  2865,
+  2866,
+  2867,
+  2868,
+  2870,
+  2871,
+  2872,
+  2873,
+  2875,
+  2876,
+  2878,
+  2879,
+  2880
+ ],
+ "count": 192,
+ "context_before": [
+  {
+   "id": 2607,
+   "kind": "texto",
+   "ja": "泣きやめばユキも落ち着いて、落込みもふっ飛ぶだろう。"
+  },
+  {
+   "id": 2608,
+   "kind": "texto",
+   "ja": "そうしたら、都安に戻ろう……、"
+  },
+  {
+   "id": 2609,
+   "kind": "vacio",
+   "ja": ""
+  }
+ ],
+ "records": [
+  {
+   "id": 2610,
+   "kind": "texto",
+   "ja": "…………そんな事を考えていた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2611,
+   "kind": "texto",
+   "ja": "{1A}都安に着くとユキと玄関で別れて、人権課に戻った。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2612,
+   "kind": "texto",
+   "ja": "車の中でのユキは塞ぎ込んでこそいなかったが、自分達のした行為の",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2613,
+   "kind": "texto",
+   "ja": "気恥ずかしさから、顔を赤らめ会話らしいものはなかった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2615,
+   "kind": "texto",
+   "ja": "人権課の扉を開けると、表情はいつものままなのに、深刻そうな顔をした",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2616,
+   "kind": "texto",
+   "ja": "局長がいた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2617,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2618,
+   "kind": "texto",
+   "ja": "まったく頭にきますよ。あの草薙病院ってところは！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2619,
+   "kind": "texto",
+   "ja": "資料を渡したら追い出すわ、ちょっと調べようとしただけで、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2620,
+   "kind": "texto",
+   "ja": "変なガードマンに襲わせるわ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2622,
+   "kind": "texto",
+   "ja": "ササメ　「そのまま戻って来るとは、君らしくないな」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 2624,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2625,
+   "kind": "texto",
+   "ja": "ユキを連れていましたからね。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2626,
+   "kind": "texto",
+   "ja": "それより、被害者のミサキ・ミサは、病院内で誘拐された可能性",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2627,
+   "kind": "texto",
+   "ja": "がありますね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2629,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 2630,
+   "kind": "texto",
+   "ja": "ケンゾウ君の方には『ＵＩＡ・氷翼』について捜査してもらった",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 2631,
+   "kind": "texto",
+   "ja": "が、どうも彼らはウロボロス計画の重要会議を、何等かの手段で",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2632,
+   "kind": "texto",
+   "ja": "妨害しようとしている動きがあるな",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2634,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2635,
+   "kind": "texto",
+   "ja": "まさかその妨害工作と今回のミサキ・ミサ殺害事件と",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2636,
+   "kind": "texto",
+   "ja": "関係があると！？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2638,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 2639,
+   "kind": "texto",
+   "ja": "犯人のＤＮＡナンバーが『ＵＩＡ・氷翼』のメンバーだと",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 2640,
+   "kind": "texto",
+   "ja": "すれば、あながち無関係ではあるまい",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2642,
+   "kind": "texto",
+   "ja": "資料のコピーを差し出し、ボクはちょっと意地悪く。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2644,
+   "kind": "texto",
+   "ja": "ムラクモ「でもその人物はすでに燃やされて、天国の住人ですよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2646,
+   "kind": "texto",
+   "ja": "ササメ　「確かに体はな」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 2648,
+   "kind": "texto",
+   "ja": "……まさか！？　能面局長め！最初っから犯人が、脳移植手術を受けた",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2649,
+   "kind": "texto",
+   "ja": "コンバット・ドールである可能性に気付いていたのかぁ！？",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2651,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 2652,
+   "kind": "texto",
+   "ja": "クサナギ院長と関係がありそうなテログループも",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 2653,
+   "kind": "texto",
+   "ja": "『ＵＩＡ・氷翼』らしい………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2654,
+   "kind": "texto",
+   "ja": "下手をすると、幹部クラスの人物かもしれないな。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2655,
+   "kind": "texto",
+   "ja": "まあ、君の働きに期待しているよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2657,
+   "kind": "texto",
+   "ja": "へっへんだ！！　あの能面顔に言われても嬉しかないね！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2658,
+   "kind": "texto",
+   "ja": "{1A}情報課に足を運ぶと、ユキとシノブさんが話をしていた。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2660,
+   "kind": "texto",
+   "ja": "シノブ　「………一般的には、成功例は報告されていないわ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シノブ",
+   "embedded_speaker_es": "SHINOBU"
+  },
+  {
+   "id": 2662,
+   "kind": "texto",
+   "ja": "ムラクモ「なぁんのハナシをしてるのかなぁ？？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2664,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2665,
+   "kind": "texto",
+   "ja": "あっ、ムラクモさん☆",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2666,
+   "kind": "texto",
+   "ja": "実は病院で話したコンバット・ドールの事について……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2668,
+   "kind": "texto",
+   "ja": "ムラクモ「脳移植が可能かって話しネ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2670,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 2671,
+   "kind": "texto",
+   "ja": "そう、確かに今までは成功例がないのも事実よ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 2672,
+   "kind": "texto",
+   "ja": "全身をメカニック化してしまうと、拒否反応とストレスが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2673,
+   "kind": "texto",
+   "ja": "原因で脳が駄目になっちゃうの",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2675,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 2676,
+   "kind": "texto",
+   "ja": "拒否反応の方は定期的に薬品を使えば、ある程度は",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 2677,
+   "kind": "texto",
+   "ja": "抑えられるけど………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2679,
+   "kind": "texto",
+   "ja": "ユキ　　「ストレスの方は駄目なんすか？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2681,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 2682,
+   "kind": "texto",
+   "ja": "友人で、有機コンピューターの研究をしている彼から、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 2683,
+   "kind": "texto",
+   "ja": "聞いた事があるけど………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2684,
+   "kind": "texto",
+   "ja": "極力、人間の本能に近い行為でストレスを発散しつづければ、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2685,
+   "kind": "texto",
+   "ja": "理論上は、何ヵ月かは脳も持ちこたえられるわ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2687,
+   "kind": "texto",
+   "ja": "ユキ　　「例えば食事とか？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2689,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 2690,
+   "kind": "texto",
+   "ja": "考え方は間違ってないわね……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 2691,
+   "kind": "texto",
+   "ja": "でも、その程度の刺激ではストレスを発散しきれないと思う",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2693,
+   "kind": "texto",
+   "ja": "ムラクモ「シノブ先生？　それならボディ・ドラッグとのセックスは？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2695,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 2696,
+   "kind": "texto",
+   "ja": "…………確かに可能かも知れないわ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 2697,
+   "kind": "texto",
+   "ja": "今回の事件に使われたバージン・エンジェルなら最高の相性ね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2699,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2700,
+   "kind": "texto",
+   "ja": "ありがとう、シノブ先生！　あとはユキと、もう一度草薙病院を",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2701,
+   "kind": "texto",
+   "ja": "洗ってみるよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2703,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 2704,
+   "kind": "texto",
+   "ja": "ユキ？……ムラクモ！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 2705,
+   "kind": "texto",
+   "ja": "いつから呼び捨てで呼びあう関係になったの？",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2706,
+   "kind": "texto",
+   "ja": "……まあ、いいわ。オジャマ虫は退散するから☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2708,
+   "kind": "texto",
+   "ja": "ユキが真っ赤になるのを見て、女医先生はケラケラと笑いながら部屋から出",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2709,
+   "kind": "texto",
+   "ja": "て行った。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2710,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2711,
+   "kind": "texto",
+   "ja": "シノブさ～～～ん！　ちょ～っと聞きたい事があるんだけど！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2712,
+   "kind": "texto",
+   "ja": "軍のコンバット・ドールに、人間の脳を移植する事って",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2713,
+   "kind": "texto",
+   "ja": "出来るのかな？？？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2715,
+   "kind": "texto",
+   "ja": "勢い良く、鑑識課の扉を開けて、シノブさんとヒナムラに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2716,
+   "kind": "texto",
+   "ja": "機関銃の様に質問をぶつけると、シノブさんは呆れ顔で面倒くさそうに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2717,
+   "kind": "texto",
+   "ja": "答えた……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2719,
+   "kind": "texto",
+   "ja": "シノブ　「うるさいな～～っ。ユキちゃんの次は、おまえもかい！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シノブ",
+   "embedded_speaker_es": "SHINOBU"
+  },
+  {
+   "id": 2721,
+   "kind": "texto",
+   "ja": "ムラクモ「えっ！　ユキも、ここへ来たの？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2723,
+   "kind": "texto",
+   "ja": "ヒナムラ「ああ、でも移植の方法は、殆どないって言っておきましたよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ヒナムラ",
+   "embedded_speaker_es": "HINAMURA"
+  },
+  {
+   "id": 2725,
+   "kind": "texto",
+   "ja": "ムラクモ「殆ど？？　じゃあ、まるで方法が無い訳じゃあないんだ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2727,
+   "kind": "nombre",
+   "ja": "ヒナムラ",
+   "name_es": "HINAMURA"
+  },
+  {
+   "id": 2728,
+   "kind": "texto",
+   "ja": "問題は、脳に与える拒否反応とストレスなんですよ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ヒナムラ",
+   "after_name_es": "HINAMURA"
+  },
+  {
+   "id": 2729,
+   "kind": "texto",
+   "ja": "拒否反応の方は、薬品投与でなんとかなるとしてもストレス",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2730,
+   "kind": "texto",
+   "ja": "の方は今の処、解決策は見あたらないんです",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2732,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 2733,
+   "kind": "texto",
+   "ja": "一応は極力、人間の本能に近い行為でストレスを",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 2734,
+   "kind": "texto",
+   "ja": "発散し続ければ、理論上は、何ヵ月かは脳も持ちこたえられる",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2735,
+   "kind": "texto",
+   "ja": "って言う人もいるわ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2737,
+   "kind": "texto",
+   "ja": "ムラクモ「…………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2739,
+   "kind": "nombre",
+   "ja": "ヒナムラ",
+   "name_es": "HINAMURA"
+  },
+  {
+   "id": 2740,
+   "kind": "texto",
+   "ja": "ムラクモさんは、女の子とエッチしてればストレス知らず",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ヒナムラ",
+   "after_name_es": "HINAMURA"
+  },
+  {
+   "id": 2741,
+   "kind": "texto",
+   "ja": "ですもんねぇ～～",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2743,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2744,
+   "kind": "texto",
+   "ja": "それだ！　エッチだ！　それでストレスによるダメージを抑え",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2745,
+   "kind": "texto",
+   "ja": "込んでいたんだ………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2747,
+   "kind": "texto",
+   "ja": "思わずヒナムラの襟元に掴み掛かってしまった………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2749,
+   "kind": "nombre",
+   "ja": "ヒナムラ",
+   "name_es": "HINAMURA"
+  },
+  {
+   "id": 2750,
+   "kind": "texto",
+   "ja": "わあ～っ、御免なさいぃぃ～～～僕が言いすぎましたぁ～～っ",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ヒナムラ",
+   "after_name_es": "HINAMURA"
+  },
+  {
+   "id": 2751,
+   "kind": "texto",
+   "ja": "もうムラクモさんのこと、馬鹿にしませ～～ん",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2753,
+   "kind": "nombre",
+   "ja": "シノブ",
+   "name_es": "SHINOBU"
+  },
+  {
+   "id": 2754,
+   "kind": "texto",
+   "ja": "そうね！なるはど、脳のストレスを発散する為に",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シノブ",
+   "after_name_es": "SHINOBU"
+  },
+  {
+   "id": 2755,
+   "kind": "texto",
+   "ja": "コンバット・ドールとボティ・ドラッグをセックスさせたら",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2756,
+   "kind": "texto",
+   "ja": "確かに可能かも知れない……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2758,
+   "kind": "texto",
+   "ja": "ヒナムラ「ム、ムラクモさん……ぐるじいです……」（※◎♂＃◎）",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ヒナムラ",
+   "embedded_speaker_es": "HINAMURA"
+  },
+  {
+   "id": 2760,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2761,
+   "kind": "texto",
+   "ja": "どうです！？　それだけの刺激があれば、移植も可能でしょう？",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2762,
+   "kind": "texto",
+   "ja": "ボク、早速ユキともう一度、草薙病院を調べてみますよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2764,
+   "kind": "texto",
+   "ja": "ボクは、慌てて情報課に駆けだした。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2765,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「えっ！？　本当ですか？　ムラクモさん」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2767,
+   "kind": "texto",
+   "ja": "捜査の糸口が見つかって、ユキの表情が、パァ～ッと明るくなった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2769,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2770,
+   "kind": "texto",
+   "ja": "じゃ、脳死寸前の脳をコンバット・ドールに移植する事で、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2771,
+   "kind": "texto",
+   "ja": "死んだ人間が人を、殺すことも出来るってことですよね！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2773,
+   "kind": "texto",
+   "ja": "ムラクモ「今に見ていろぉ～。あの薮医者どもめ、必ず尻尾を掴んでやる」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2775,
+   "kind": "texto",
+   "ja": "ユキ　　「ハイ、私も頑張ります！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2776,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2777,
+   "kind": "texto",
+   "ja": "さてと、捜査の方だけど、草薙病院の旧病棟で何が",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2778,
+   "kind": "texto",
+   "ja": "行われているかどうか、それから……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2780,
+   "kind": "texto",
+   "ja": "ユキ　　「コンバット・ドールの入手経路についてですね」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2782,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2783,
+   "kind": "texto",
+   "ja": "そっちはボクがやるよ。確か軍の物資を横流ししたシカクラと",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2784,
+   "kind": "texto",
+   "ja": "いう男が逮捕されているから、そっちを当たるよー",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2786,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2787,
+   "kind": "texto",
+   "ja": "それじゃあ、私は草薙病院の旧病棟で、何か行われていないか",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2788,
+   "kind": "texto",
+   "ja": "調査してみます！　あ、あの………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2790,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2791,
+   "kind": "texto",
+   "ja": "あのムラクモさん、こんな時に言うことじゃないんですけど……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2792,
+   "kind": "texto",
+   "ja": "さっきは、ありがとう……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2794,
+   "kind": "texto",
+   "ja": "ムラクモ「………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2796,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2797,
+   "kind": "texto",
+   "ja": "それに私、裸……余り……綺麗じゃ…ないから……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2798,
+   "kind": "texto",
+   "ja": "……がっかり…したんじゃ……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2800,
+   "kind": "texto",
+   "ja": "ムラクモ「綺麗だったよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2802,
+   "kind": "texto",
+   "ja": "と言って頬に軽くキスをすると、ユキは『カーッ』と真っ赤になって、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2803,
+   "kind": "texto",
+   "ja": "うなじまで薔薇色に染めた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2805,
+   "kind": "texto",
+   "ja": "ユキ　　「あの！　わ、私………捜査に入ります」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2807,
+   "kind": "texto",
+   "ja": "彼女は慌てて、草薙病院の電気消費量や患者のリストを洗い出しに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2808,
+   "kind": "texto",
+   "ja": "かかった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2809,
+   "kind": "texto",
+   "ja": "ボクは、刑務所にアクセスして、シカクラを呼び出す。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2810,
+   "kind": "texto",
+   "ja": "{1A}しばらくして画面に現れたのは中年の髭面の男だ。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2811,
+   "kind": "texto",
+   "ja": "悪知れた様子もなく堂々としている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2813,
+   "kind": "texto",
+   "ja": "ムラクモ「シカクラだな！？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2815,
+   "kind": "texto",
+   "ja": "シカクラ「そこに、転送された資料の通りだ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シカクラ",
+   "embedded_speaker_es": "SHIKAKURA"
+  },
+  {
+   "id": 2817,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2818,
+   "kind": "texto",
+   "ja": "知ってると思うけど、ボクと君の会話は録音されていて、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2819,
+   "kind": "texto",
+   "ja": "証拠として取り扱われれるからネ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2821,
+   "kind": "texto",
+   "ja": "シカクラ「ああ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シカクラ",
+   "embedded_speaker_es": "SHIKAKURA"
+  },
+  {
+   "id": 2823,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2824,
+   "kind": "texto",
+   "ja": "ここ最近で、大口のコンバット・ドールを扱う",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2825,
+   "kind": "texto",
+   "ja": "取引がなかったかい？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2827,
+   "kind": "texto",
+   "ja": "シカクラ「知らんな」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シカクラ",
+   "embedded_speaker_es": "SHIKAKURA"
+  },
+  {
+   "id": 2829,
+   "kind": "texto",
+   "ja": "ムラクモ「確か、累積で禁固８０年だったネ、シカクラ？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2831,
+   "kind": "texto",
+   "ja": "ボクは、モニターに向かって一枚のメモを見せる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2832,
+   "kind": "texto",
+   "ja": "いままで冷静だった顔に、やや驚きの色が刺す。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2834,
+   "kind": "texto",
+   "ja": "シカクラ「ほう。あんた、都安だろう？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シカクラ",
+   "embedded_speaker_es": "SHIKAKURA"
+  },
+  {
+   "id": 2836,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2837,
+   "kind": "texto",
+   "ja": "これはボク個人の事だけど、自由を都安に６５７００時間",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2838,
+   "kind": "texto",
+   "ja": "で買われた元犯罪者が首都公安局で捜査員をしているのが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2839,
+   "kind": "texto",
+   "ja": "このボクさ☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2841,
+   "kind": "texto",
+   "ja": "メモには………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2842,
+   "kind": "texto",
+   "ja": "『君の協力によっては、我々は、刑罰を２０年分買う準備がある』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2843,
+   "kind": "texto",
+   "ja": "と書いておいた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2845,
+   "kind": "nombre",
+   "ja": "シカクラ",
+   "name_es": "SHIKAKURA"
+  },
+  {
+   "id": 2846,
+   "kind": "texto",
+   "ja": "わははははは、あんた、気に入った。そういえば思い出したよ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "シカクラ",
+   "after_name_es": "SHIKAKURA"
+  },
+  {
+   "id": 2847,
+   "kind": "texto",
+   "ja": "『ＵＩＡ・氷翼』メンバーと名乗る男に半年前",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2848,
+   "kind": "texto",
+   "ja": "『スタチュウ２Ｈ』タイプのコンバット・ドールを４機",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2849,
+   "kind": "texto",
+   "ja": "売ったっけな",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2851,
+   "kind": "texto",
+   "ja": "ムラクモ「その男の、顔と名前は？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2853,
+   "kind": "texto",
+   "ja": "シカクラ「顔は、覆面をして名前はコードだったからな………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シカクラ",
+   "embedded_speaker_es": "SHIKAKURA"
+  },
+  {
+   "id": 2855,
+   "kind": "texto",
+   "ja": "ボクは、念のためクサナギの顔写真を転送する。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2857,
+   "kind": "texto",
+   "ja": "シカクラ「似ている。特にこの神経質そうな目が……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "シカクラ",
+   "embedded_speaker_es": "SHIKAKURA"
+  },
+  {
+   "id": 2859,
+   "kind": "texto",
+   "ja": "これ以上、有力な情報も取れそうもない。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2860,
+   "kind": "texto",
+   "ja": "シカクラは『後はよろしく頼むわ』とでも言いたげに画面から消えた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2861,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「ムラクモさん」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2863,
+   "kind": "texto",
+   "ja": "パートナーが、真剣な顔で、こちらを見ている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2865,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2866,
+   "kind": "texto",
+   "ja": "やっぱり、旧病棟が、怪しいようです。この半年定期的に、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2867,
+   "kind": "texto",
+   "ja": "大量の電力が供給されています。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2868,
+   "kind": "texto",
+   "ja": "それがイズモ・フブキの死亡後、しばらくが特にそうなんです",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2870,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2871,
+   "kind": "texto",
+   "ja": "他にも３回同じ様な電力の使われ方をしていたので、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2872,
+   "kind": "texto",
+   "ja": "調べたらＵＩＡ・氷翼のメンバーと思われる人物が３人",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2873,
+   "kind": "texto",
+   "ja": "草薙病院で、死亡しているんです",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2875,
+   "kind": "texto",
+   "ja": "名前を見ると、どいつもこいつも、ＵＩＡに狂信的に尽くしていることで",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2876,
+   "kind": "texto",
+   "ja": "有名な男達ばかりだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2878,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2879,
+   "kind": "texto",
+   "ja": "こいつら３人も、脳をコンバット・ドールに移植されてい",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2880,
+   "kind": "texto",
+   "ja": "るんだろうナ",
+   "closer": "5c65",
+   "controls": []
+  }
+ ],
+ "context_after": [
+  {
+   "id": 2881,
+   "kind": "salto",
+   "ja": "\n"
+  },
+  {
+   "id": 2882,
+   "kind": "texto",
+   "ja": "目の前のパートナーがコクリとうなずいた。"
+  },
+  {
+   "id": 2883,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ]
+}

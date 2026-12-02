@@ -1,0 +1,1691 @@
+{
+ "block": 18,
+ "output": "work/es_block18.json",
+ "ids": [
+  3962,
+  3963,
+  3965,
+  3967,
+  3969,
+  3971,
+  3972,
+  3973,
+  3975,
+  3977,
+  3979,
+  3981,
+  3983,
+  3984,
+  3985,
+  3987,
+  3989,
+  3991,
+  3992,
+  3993,
+  3994,
+  3996,
+  3998,
+  3999,
+  4000,
+  4001,
+  4003,
+  4004,
+  4005,
+  4007,
+  4009,
+  4010,
+  4012,
+  4014,
+  4015,
+  4017,
+  4019,
+  4021,
+  4023,
+  4025,
+  4027,
+  4029,
+  4031,
+  4033,
+  4035,
+  4037,
+  4038,
+  4039,
+  4041,
+  4043,
+  4045,
+  4046,
+  4047,
+  4048,
+  4050,
+  4052,
+  4053,
+  4054,
+  4055,
+  4057,
+  4058,
+  4060,
+  4062,
+  4064,
+  4065,
+  4067,
+  4069,
+  4070,
+  4071,
+  4073,
+  4075,
+  4076,
+  4077,
+  4078,
+  4080,
+  4081,
+  4083,
+  4085,
+  4087,
+  4088,
+  4089,
+  4091,
+  4093,
+  4094,
+  4096,
+  4097,
+  4099,
+  4101,
+  4102,
+  4103,
+  4105,
+  4107,
+  4108,
+  4109,
+  4111,
+  4112,
+  4114,
+  4116,
+  4117,
+  4118,
+  4119,
+  4121,
+  4122,
+  4124,
+  4126,
+  4127,
+  4128,
+  4129,
+  4131,
+  4133,
+  4134,
+  4136,
+  4137,
+  4139,
+  4140,
+  4141,
+  4142,
+  4144,
+  4145,
+  4146,
+  4148,
+  4149,
+  4150,
+  4152,
+  4153,
+  4154,
+  4156,
+  4158,
+  4159,
+  4161,
+  4163,
+  4164,
+  4166,
+  4167,
+  4168,
+  4169,
+  4171,
+  4173,
+  4174,
+  4175,
+  4176,
+  4177,
+  4179,
+  4181,
+  4183,
+  4185,
+  4186,
+  4188,
+  4189,
+  4190,
+  4192,
+  4194,
+  4195,
+  4197,
+  4198,
+  4200,
+  4202,
+  4204,
+  4206,
+  4208,
+  4210,
+  4211,
+  4212,
+  4213,
+  4215,
+  4216,
+  4217,
+  4219,
+  4221,
+  4222,
+  4223,
+  4224,
+  4226,
+  4227,
+  4228,
+  4229,
+  4230,
+  4231,
+  4232,
+  4234,
+  4236,
+  4238,
+  4240,
+  4241,
+  4242,
+  4243,
+  4245,
+  4246,
+  4247,
+  4248
+ ],
+ "count": 190,
+ "context_before": [
+  {
+   "id": 3959,
+   "kind": "salto",
+   "ja": "\n"
+  },
+  {
+   "id": 3960,
+   "kind": "texto",
+   "ja": "そう言い放つとレイコがボクの方に全速力で詰め寄って来る！！"
+  },
+  {
+   "id": 3961,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ],
+ "records": [
+  {
+   "id": 3962,
+   "kind": "texto",
+   "ja": "次に何をされるか判らないが、間違いなく次の一撃で、僕は死ねる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3963,
+   "kind": "texto",
+   "ja": "『このまま死んでたまるか！！』とっさに本能で、辺りを見回した。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3965,
+   "kind": "texto",
+   "ja": "ムラクモ「！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3967,
+   "kind": "texto",
+   "ja": "あった！　目の前のデスクの下に、ボクの銃が落ちている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3969,
+   "kind": "texto",
+   "ja": "ムラクモ「ダメだ！　狭くて手が入らない！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3971,
+   "kind": "texto",
+   "ja": "怒り狂ったメタル女が、もう目前まで迫っている。大きく振りかぶり、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3972,
+   "kind": "texto",
+   "ja": "殺意アリアリの喜々とした表情をしている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3973,
+   "kind": "texto",
+   "ja": "激痛に耐えながら、身体をひねってデスクの後ろに隠れた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3975,
+   "kind": "texto",
+   "ja": "レイコ　「あら！？その歳で隠れんぼ？往生際が悪いのも程があるわ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 3977,
+   "kind": "texto",
+   "ja": "『ガシャア{23}{24}{24}{24}{24}{25}ン！！』",
+   "closer": "none",
+   "controls": [
+    "{23}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{25}"
+   ]
+  },
+  {
+   "id": 3979,
+   "kind": "texto",
+   "ja": "レイコは煩わしそうに、ボクとの間を隔てたデスクを蹴り上げた！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3981,
+   "kind": "texto",
+   "ja": "ムラクモ「チャンスッ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3983,
+   "kind": "texto",
+   "ja": "ボクは身体を支配する激痛を忘れて、床に転がる銃を拾い上げ、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3984,
+   "kind": "texto",
+   "ja": "腹ばいのまま構える。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3985,
+   "kind": "texto",
+   "ja": "隣で、デスクが床に叩きつけられる音が響いた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3987,
+   "kind": "texto",
+   "ja": "レイコ　「！？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 3989,
+   "kind": "texto",
+   "ja": "メタル女は、一瞬目を剥いて驚くが……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3991,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3992,
+   "kind": "texto",
+   "ja": "はは～ん、わざわざデスクの後ろに隠れたのは、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3993,
+   "kind": "texto",
+   "ja": "そのオモチャを拾う為ね☆",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3994,
+   "kind": "texto",
+   "ja": "でも、それが一体どうしたっていうの？？？？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3996,
+   "kind": "texto",
+   "ja": "ムラクモ「試してみるかい？」（ニヤリ）",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3998,
+   "kind": "texto",
+   "ja": "レイコが、離別と哀れみを混ぜ合わせた冷笑を浮かべ、床に転がるボクに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3999,
+   "kind": "texto",
+   "ja": "トドメの一撃を振り降ろす。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4000,
+   "kind": "texto",
+   "ja": "と同時にボクは、愛用の４５口径の引金を引く！！。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4001,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ「テメェら！　ブチ殺す！　死んでも飲むかっ！」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4003,
+   "kind": "texto",
+   "ja": "ユキをこんな目に合わせて、死んだってコイツらの言うことなんて",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4004,
+   "kind": "texto",
+   "ja": "従えない！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4005,
+   "kind": "texto",
+   "ja": "{1A}レイコ　「ドクターに対して失礼な！　もう交渉の余地はありませんわ！」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 4007,
+   "kind": "texto",
+   "ja": "そう言い放つとレイコがボクの方に全速力で詰め寄って来る！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4009,
+   "kind": "texto",
+   "ja": "次に何をされるか判らないが、間違いなく次の一撃で僕は死ねる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4010,
+   "kind": "texto",
+   "ja": "『このまま死んでたまるか！！』とっさに本能で、辺りを見回した。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4012,
+   "kind": "texto",
+   "ja": "ムラクモ「！！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4014,
+   "kind": "texto",
+   "ja": "あった！　ボクとレイコの間に置かれたデスクの下に、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4015,
+   "kind": "texto",
+   "ja": "ボクの銃が落ちている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4017,
+   "kind": "texto",
+   "ja": "ダメだ！　あれじゃ、狭くて手が入らない！それに距離もある。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4019,
+   "kind": "texto",
+   "ja": "怒り狂ったメタル女が、もう目の前まで迫っている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4021,
+   "kind": "texto",
+   "ja": "折れた脚の激痛に耐えながら、レイコに向かって飛び込む。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4023,
+   "kind": "texto",
+   "ja": "レイコ　「はん！無謀ね。でも貴方は素手で挑むしかないものね☆」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 4025,
+   "kind": "texto",
+   "ja": "大きく振りかぶり、殺意アリアリの喜々とした表情をしている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4027,
+   "kind": "texto",
+   "ja": "と見せかけて、身体をひねって転がるように、デスクの後ろに隠れた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4029,
+   "kind": "texto",
+   "ja": "レイコ　「あら！？その歳で隠れんぼ？往生際が悪いのも程があるわ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 4031,
+   "kind": "texto",
+   "ja": "『ガシャア{23}{24}{24}{24}{24}{25}ン！！』",
+   "closer": "none",
+   "controls": [
+    "{23}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{25}"
+   ]
+  },
+  {
+   "id": 4033,
+   "kind": "texto",
+   "ja": "レイコは、煩わしそうに、ボクとの間を隔てたデスクを、蹴り上げた！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4035,
+   "kind": "texto",
+   "ja": "ムラクモ「チャンスッ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4037,
+   "kind": "texto",
+   "ja": "ボクは、身体を支配する激痛を忘れて、床に転がる銃を拾い上げ、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4038,
+   "kind": "texto",
+   "ja": "腹ばいのまま構える。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4039,
+   "kind": "texto",
+   "ja": "隣で、デスクが床に叩きつけられる音が響いた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4041,
+   "kind": "texto",
+   "ja": "レイコ　「！？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 4043,
+   "kind": "texto",
+   "ja": "メタル女は、一瞬目を剥いて、驚くが……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4045,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 4046,
+   "kind": "texto",
+   "ja": "はは～ん、わざわざデスクの後ろに隠れたのは、そのオモチャを",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 4047,
+   "kind": "texto",
+   "ja": "拾う為ね☆",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4048,
+   "kind": "texto",
+   "ja": "でも、それが一体どうしたの？？？？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4050,
+   "kind": "texto",
+   "ja": "ムラクモ「試してみるかい？」（ニヤリ）",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4052,
+   "kind": "texto",
+   "ja": "レイコが離別と哀れみを混ぜ合わせた冷笑を浮かべ、床に転がるボクに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4053,
+   "kind": "texto",
+   "ja": "トドメの一撃を振り降ろす。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4054,
+   "kind": "texto",
+   "ja": "と同時にボクは、愛用の４５口径の引金を引く！！。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4055,
+   "kind": "texto",
+   "ja": "{1A}『ガン！！』",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4057,
+   "kind": "texto",
+   "ja": "銃口が閃きベアリングの粒が、吐き出される。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4058,
+   "kind": "texto",
+   "ja": "メタル女の一撃はすでにボクの眼前にも接近していた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4060,
+   "kind": "texto",
+   "ja": "レイコ　「ウギャーァァァ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 4062,
+   "kind": "texto",
+   "ja": "『ガッシャ～ン』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4064,
+   "kind": "texto",
+   "ja": "散弾の圧力でレイコは、後方の実験器材の置かれたスチール棚まで",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4065,
+   "kind": "texto",
+   "ja": "吹き飛ばされ、硝煙の臭いが周囲にたちこめる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4067,
+   "kind": "texto",
+   "ja": "ムラクモ「ヤッタゼ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4069,
+   "kind": "texto",
+   "ja": "しかし、棚の残害の中から、ゆっくりとコンダット・ドールのレイコが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4070,
+   "kind": "texto",
+   "ja": "起き上がる……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4071,
+   "kind": "texto",
+   "ja": "人工皮膚の一部が剥げ落ち、軽チタン装甲が剥き出しになっている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4073,
+   "kind": "texto",
+   "ja": "レイコ　「………ヤッテクレタワネ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 4075,
+   "kind": "texto",
+   "ja": "ゆっくり近づくコンバット・ドールに散弾を連射で、浴びせかけるが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4076,
+   "kind": "texto",
+   "ja": "その歩みは止まらなかった……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4077,
+   "kind": "texto",
+   "ja": "{1A}『ドゴッ………！』",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4078,
+   "kind": "texto",
+   "ja": "{1A}『ゴン！ゴン！ゴン！ゴン！』",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4080,
+   "kind": "texto",
+   "ja": "４５口径の銃口から、軽チタンも打ち抜く徹甲弾を連射する。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4081,
+   "kind": "texto",
+   "ja": "反動が大きいため、ほとんど盲打ちになる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4083,
+   "kind": "texto",
+   "ja": "『ドシュ、ドシュ、ドシュ、ドシュ』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4085,
+   "kind": "texto",
+   "ja": "レイコ　「ん！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 4087,
+   "kind": "texto",
+   "ja": "さすがの軽チタン装甲にも、風穴が開く。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4088,
+   "kind": "texto",
+   "ja": "しかし貫通力の高さが災いして、コンバット・ドールの勢いが止まらない",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4089,
+   "kind": "texto",
+   "ja": "眼前まで、青白く発光したナックルが迫る……！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4091,
+   "kind": "texto",
+   "ja": "『ピチ…ピチ、ピチ……』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4093,
+   "kind": "texto",
+   "ja": "ボクが、しまった！　と思った瞬間……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4094,
+   "kind": "texto",
+   "ja": "レイコの身体がデタラメな踊りをするかのように動きだした。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4096,
+   "kind": "texto",
+   "ja": "『パチン！……パリパリ……』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4097,
+   "kind": "texto",
+   "ja": "レイコの関節部から小さな火花がはしる。オーバーロードだ！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4099,
+   "kind": "texto",
+   "ja": "レイコ　「うあああああっ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 4101,
+   "kind": "texto",
+   "ja": "どうやら、ヒットした一発が、関節の制御ＡＩを破壊したようだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4102,
+   "kind": "texto",
+   "ja": "人間で言うなら痙攣をする様に、ボクの隣に倒れてきた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4103,
+   "kind": "texto",
+   "ja": "レイコの半開きの口腔の中に、４５口径を突っ込む。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4105,
+   "kind": "texto",
+   "ja": "ムラクモ「まるで、フェラチオをしている様だゼ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4107,
+   "kind": "texto",
+   "ja": "引金を引き絞りレイコの脳めがけて徹甲弾を射精する………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4108,
+   "kind": "texto",
+   "ja": "プリンのような脳が四散する。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4109,
+   "kind": "texto",
+   "ja": "{1A}『キッシャォーッ！！』",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4111,
+   "kind": "texto",
+   "ja": "空気を切り裂いて、ビーム粒子が射出される……レイコの身体に閃光が",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4112,
+   "kind": "texto",
+   "ja": "触れると、光の粒子が四散して、まるで光の女神のようにも見える。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4114,
+   "kind": "texto",
+   "ja": "対光学用コーティングによって、僕の反撃の糸口は断たれた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4116,
+   "kind": "texto",
+   "ja": "ムラクモ「……ああ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4117,
+   "kind": "texto",
+   "ja": "{1A}次の瞬間、余りの美しさに見とれるボクに、光の女神から容赦の無い一撃が",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4118,
+   "kind": "texto",
+   "ja": "突き加えられた……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4119,
+   "kind": "texto",
+   "ja": "{1A}『シュボ』",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4121,
+   "kind": "texto",
+   "ja": "殴りかかろうと覆いかぶさるレイコに、液体窒素の詰まったカプセルが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4122,
+   "kind": "texto",
+   "ja": "射出され、肩口に、ヒットする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4124,
+   "kind": "texto",
+   "ja": "レイコ　「あっ………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 4126,
+   "kind": "texto",
+   "ja": "『プシュルルルル～～～』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4127,
+   "kind": "texto",
+   "ja": "冷気が漂って来る。関節から染み込んだ液体が右腕と首のジョイントを",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4128,
+   "kind": "texto",
+   "ja": "凍結させた………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4129,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ「さて、今までのお礼をさせてもらおうか……」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4131,
+   "kind": "texto",
+   "ja": "『ゴン！ゴン！ゴン！ゴン！』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4133,
+   "kind": "texto",
+   "ja": "４５口径から、立て続けに火花が散る、柔軟性を欠いた関節が、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4134,
+   "kind": "texto",
+   "ja": "鉛弾の圧力に負けて腕、肩、そして、首と千切れてゆく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4136,
+   "kind": "texto",
+   "ja": "ボクの目の前にレイコの首が転がる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4137,
+   "kind": "texto",
+   "ja": "レイコの半開きの口腔の中に、４５口径を突っ込む。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4139,
+   "kind": "texto",
+   "ja": "ムラクモ「まるで、フェラチオをしている様だゼ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4140,
+   "kind": "texto",
+   "ja": "{1A}引金を引き絞りレイコの脳めがけて鉛弾を射精する………。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4141,
+   "kind": "texto",
+   "ja": "プリンのような脳が四散する。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4142,
+   "kind": "texto",
+   "ja": "{1A}身体の痛みに耐えながら、ゆっくりと身体を起こし膝を付く……。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4144,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 4145,
+   "kind": "texto",
+   "ja": "さて、Ｄｒクサナギ自慢のオモチャは、スクラップだ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 4146,
+   "kind": "texto",
+   "ja": "えへへへへ……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4148,
+   "kind": "nombre",
+   "ja": "クサナギ",
+   "name_es": "KUSANAGI"
+  },
+  {
+   "id": 4149,
+   "kind": "texto",
+   "ja": "クククク………",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "クサナギ",
+   "after_name_es": "KUSANAGI"
+  },
+  {
+   "id": 4150,
+   "kind": "texto",
+   "ja": "いやあ、感心しました。まさかレイコ君が倒されるとは……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4152,
+   "kind": "texto",
+   "ja": "クサナギが、白衣のポケット中に手を差入れるのが見えた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4153,
+   "kind": "texto",
+   "ja": "反応しようとした瞬間、痛みのために動きが遅れた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4154,
+   "kind": "texto",
+   "ja": "ポケットの中で握り込まれた小さなハンドガンが『シュパ』と火を吹く。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4156,
+   "kind": "texto",
+   "ja": "ムラクモ「ウギャアァ{23}{24}{24}{24}{24}{25}」",
+   "closer": "bf",
+   "controls": [
+    "{23}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{25}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4158,
+   "kind": "texto",
+   "ja": "銃口から、シャワー状に吐き出された無数の針が、ボクの、右腕に刺さって",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4159,
+   "kind": "texto",
+   "ja": "いく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4161,
+   "kind": "texto",
+   "ja": "クサナギ「ニードルガンって奴ですよ。これなら素人の私でも当たる」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "クサナギ",
+   "embedded_speaker_es": "KUSANAGI"
+  },
+  {
+   "id": 4163,
+   "kind": "texto",
+   "ja": "皮膚が裂けて、真っ赤な血がポタポタと垂れ、握力を失った手から、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4164,
+   "kind": "texto",
+   "ja": "４５口径がこぼれ落ちそうになる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4166,
+   "kind": "nombre",
+   "ja": "クサナギ",
+   "name_es": "KUSANAGI"
+  },
+  {
+   "id": 4167,
+   "kind": "texto",
+   "ja": "レイコ君を失ったのは確かに損失だがね。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "クサナギ",
+   "after_name_es": "KUSANAGI"
+  },
+  {
+   "id": 4168,
+   "kind": "texto",
+   "ja": "私には、調整中のコンバット・ドールが三体あって、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4169,
+   "kind": "texto",
+   "ja": "計画そのものに影響は無いのだよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4171,
+   "kind": "texto",
+   "ja": "ムラクモ「計画？……『ウロボロス計画　浦和国際会議　襲撃計画』……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4173,
+   "kind": "nombre",
+   "ja": "クサナギ",
+   "name_es": "KUSANAGI"
+  },
+  {
+   "id": 4174,
+   "kind": "texto",
+   "ja": "参りましたね。さすが首都公安局だ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "クサナギ",
+   "after_name_es": "KUSANAGI"
+  },
+  {
+   "id": 4175,
+   "kind": "texto",
+   "ja": "しかし、そこまでですな。私のバックにいる、企業や政治家から",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4176,
+   "kind": "texto",
+   "ja": "圧力が掛かり、『明日の昼』には……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4177,
+   "kind": "texto",
+   "ja": "捜査は打ち切りになりますからね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4179,
+   "kind": "texto",
+   "ja": "ムラクモ「明日の昼！？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4181,
+   "kind": "texto",
+   "ja": "ボクの頭に一瞬、世界一嫌いな能面顔が浮かんだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4183,
+   "kind": "texto",
+   "ja": "クサナギ「銃を放さないのは立派だな、指一本も動かせないのに……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "クサナギ",
+   "embedded_speaker_es": "KUSANAGI"
+  },
+  {
+   "id": 4185,
+   "kind": "texto",
+   "ja": "ケイレンする右腕で銃口をクサナギに向けようとする………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4186,
+   "kind": "texto",
+   "ja": "腕が重い、目が霞む、意識が途切れそうになる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4188,
+   "kind": "nombre",
+   "ja": "クサナギ",
+   "name_es": "KUSANAGI"
+  },
+  {
+   "id": 4189,
+   "kind": "texto",
+   "ja": "諦めたまえ……君には、引金を引くだけの力もないはずだ、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "クサナギ",
+   "after_name_es": "KUSANAGI"
+  },
+  {
+   "id": 4190,
+   "kind": "texto",
+   "ja": "あっははははは……君の敗北だ。",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4192,
+   "kind": "texto",
+   "ja": "ムラクモ「うおおおおお！　このまま終ってたまるかあっ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4194,
+   "kind": "texto",
+   "ja": "『ゴン！！』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4195,
+   "kind": "texto",
+   "ja": "シビレて動かなかった指が奇跡的にトリガーを引いた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4197,
+   "kind": "texto",
+   "ja": "反動で、腕が千切れる程の痛みが走り、手元を離れた銃は後ろへ飛んだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4198,
+   "kind": "texto",
+   "ja": "凶弾がクサナギの顔にヒットする！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4200,
+   "kind": "texto",
+   "ja": "クサナギ「ウッギャアアアアア………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "クサナギ",
+   "embedded_speaker_es": "KUSANAGI"
+  },
+  {
+   "id": 4202,
+   "kind": "texto",
+   "ja": "殺った！クサナギの身体が、のけぞり床に倒れ込むのが見えた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4204,
+   "kind": "texto",
+   "ja": "ムラクモ「思い知ったかこのヤブ医者め！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4206,
+   "kind": "texto",
+   "ja": "しかし……世の中が、そんなに甘くないことを、次の瞬間思い知った。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4208,
+   "kind": "texto",
+   "ja": "クサナギ「うおおおおお！　顔が！　おおおお私の顔が！　ゆっゆるさん！",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "クサナギ",
+   "embedded_speaker_es": "KUSANAGI"
+  },
+  {
+   "id": 4210,
+   "kind": "texto",
+   "ja": "頬を押さえ、クサナギが立ち上がり、怒り狂っている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4211,
+   "kind": "texto",
+   "ja": "顔に、ヒットしたボクの凶弾はクサナギの頬の肉をえぐり歯茎を剥き出しに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4212,
+   "kind": "texto",
+   "ja": "させる事しか出来なかった……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4213,
+   "kind": "texto",
+   "ja": "ケッ！　映画ならボクの放った一撃はクサナギ命を奪っていたのに……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4215,
+   "kind": "nombre",
+   "ja": "クサナギ",
+   "name_es": "KUSANAGI"
+  },
+  {
+   "id": 4216,
+   "kind": "texto",
+   "ja": "貴様！この天才名医の私の顔に、こんな傷を付けるとは！！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "クサナギ",
+   "after_name_es": "KUSANAGI"
+  },
+  {
+   "id": 4217,
+   "kind": "texto",
+   "ja": "今すぐ殺してやるぅぅぅぅぅ！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4219,
+   "kind": "texto",
+   "ja": "ムラクモ「歯医者でも開業したらどうだ、その顔が標本に使えるゼ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4221,
+   "kind": "texto",
+   "ja": "もうそんな虚勢しか張れなかった……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4222,
+   "kind": "texto",
+   "ja": "クサナギが、怒りの視線を向けながらボクの頭に狙いを付ける。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4223,
+   "kind": "texto",
+   "ja": "肋骨を痛め、脚を折られ、右腕には銃を握る握力もない……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4224,
+   "kind": "texto",
+   "ja": "そして、その銃すら無い。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4226,
+   "kind": "texto",
+   "ja": "ユキに目を向けると、ベッドの上に気を失って倒れている……、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4227,
+   "kind": "texto",
+   "ja": "ボクの死んだ後の事を考えると、後悔に駆られた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4228,
+   "kind": "texto",
+   "ja": "床に広がる血の海の中で、思わず目をつむり、心の中で呟いた………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4229,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ（ユキ、ごめんね……。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4230,
+   "kind": "texto",
+   "ja": "　　　　　結局ボクは君を助けることは、出来ないみたいだ、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4231,
+   "kind": "texto",
+   "ja": "　　　　　もし次があるなら、ユキのためにボクの全て使うよ………）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4232,
+   "kind": "texto",
+   "ja": "{1A}『タタタタン……タタタタタ……タカタン……』",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4234,
+   "kind": "texto",
+   "ja": "『コツリ、コツリ、コツリ』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4236,
+   "kind": "texto",
+   "ja": "ボクの背後で、足音が近づく。そして、世界で一番嫌いな男の声がする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4238,
+   "kind": "texto",
+   "ja": "ササメ　「ご苦労、ムラクモ君」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 4240,
+   "kind": "texto",
+   "ja": "その声に反応して、瞼を開く…………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4241,
+   "kind": "texto",
+   "ja": "{1A}Ｄｒクサナギは、身体中に銃弾を浴びて、ハチの巣になっている。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4242,
+   "kind": "texto",
+   "ja": "背後を見ると、警視庁ご自慢の『特殊突撃部隊』のまん中に、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4243,
+   "kind": "texto",
+   "ja": "ササメ局長が立っている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4245,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 4246,
+   "kind": "texto",
+   "ja": "ご苦労だぁあ！？　局長！寝ぼけた事言ってるんじゃ",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 4247,
+   "kind": "texto",
+   "ja": "ありませんよ！　この惨状を見て、吐くセリフがそれですか？",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4248,
+   "kind": "texto",
+   "ja": "ボクやユキは…………",
+   "closer": "5c65",
+   "controls": []
+  }
+ ],
+ "context_after": [
+  {
+   "id": 4249,
+   "kind": "salto",
+   "ja": "\n"
+  },
+  {
+   "id": 4250,
+   "kind": "nombre",
+   "ja": "クサナギ"
+  },
+  {
+   "id": 4251,
+   "kind": "texto",
+   "ja": "そんな事はない。"
+  }
+ ]
+}

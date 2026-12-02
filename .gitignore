@@ -1,0 +1,20 @@
+﻿# Large binaries / reproducible artifacts
+runtime/
+work/src/dosbox-x-src.zip
+work/src/srcroot/
+work/src/tree.json
+work/extract/
+work/run/*.hdi
+work/run/dosbox*.log
+work/run/out2.txt
+work/run/stderr.txt
+work/run/stdout.txt
+output/test/
+output/captures/
+work/M_es.exe
+work/M_es_unpacked.bin
+work/M_unpacked.bin
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

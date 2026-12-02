@@ -1,0 +1,1677 @@
+{
+ "block": 4,
+ "output": "work/es_block4.json",
+ "ids": [
+  75,
+  77,
+  79,
+  81,
+  82,
+  84,
+  85,
+  86,
+  87,
+  89,
+  90,
+  92,
+  93,
+  94,
+  95,
+  96,
+  98,
+  99,
+  101,
+  103,
+  104,
+  105,
+  107,
+  109,
+  110,
+  111,
+  113,
+  114,
+  115,
+  117,
+  118,
+  120,
+  121,
+  122,
+  124,
+  125,
+  126,
+  128,
+  129,
+  130,
+  132,
+  134,
+  135,
+  136,
+  138,
+  139,
+  140,
+  142,
+  143,
+  144,
+  146,
+  147,
+  148,
+  150,
+  152,
+  153,
+  154,
+  156,
+  157,
+  158,
+  159,
+  161,
+  162,
+  164,
+  166,
+  167,
+  169,
+  170,
+  171,
+  173,
+  174,
+  175,
+  176,
+  178,
+  179,
+  180,
+  181,
+  183,
+  185,
+  186,
+  187,
+  188,
+  190,
+  191,
+  193,
+  195,
+  196,
+  197,
+  199,
+  200,
+  202,
+  203,
+  205,
+  206,
+  207,
+  208,
+  210,
+  212,
+  213,
+  214,
+  216,
+  217,
+  218,
+  220,
+  221,
+  222,
+  223,
+  225,
+  227,
+  229,
+  230,
+  232,
+  234,
+  236,
+  238,
+  239,
+  240,
+  242,
+  243,
+  244,
+  245,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252,
+  253,
+  255,
+  257,
+  259,
+  260,
+  261,
+  263,
+  264,
+  265,
+  266,
+  267,
+  269,
+  271,
+  272,
+  273,
+  274,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  284,
+  285,
+  287,
+  289,
+  290,
+  291,
+  292,
+  293,
+  295,
+  297,
+  298,
+  299,
+  301,
+  302,
+  303,
+  304,
+  305,
+  307,
+  309,
+  310,
+  312,
+  314,
+  316,
+  318,
+  320,
+  322,
+  324,
+  326,
+  328,
+  329,
+  331,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  339,
+  340,
+  342,
+  343,
+  344
+ ],
+ "count": 192,
+ "context_before": [
+  {
+   "id": 72,
+   "kind": "vacio",
+   "ja": ""
+  },
+  {
+   "id": 73,
+   "kind": "texto",
+   "ja": "あれが殺人現場か？"
+  },
+  {
+   "id": 74,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ],
+ "records": [
+  {
+   "id": 75,
+   "kind": "texto",
+   "ja": "ムラクモ「警官の皆さん、どーもゴクロウさん☆」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 77,
+   "kind": "texto",
+   "ja": "警官　　「…………………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "警官",
+   "embedded_speaker_es": "AGENTE"
+  },
+  {
+   "id": 79,
+   "kind": "texto",
+   "ja": "せっかく労働を労ってやったのに無視された………（しょぼん）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 81,
+   "kind": "texto",
+   "ja": "まあ、警視庁が都案を快く思ってない事ぐらい、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 82,
+   "kind": "texto",
+   "ja": "よぉぉぉくわかってますよ！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 84,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 85,
+   "kind": "texto",
+   "ja": "あらら、あのタクシー、後部座席のドアは無いは、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 86,
+   "kind": "texto",
+   "ja": "ボンネットに大きな凹みはあるは、ボロボロじゃないか……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 87,
+   "kind": "texto",
+   "ja": "おまけに血まみれぇ～　あ～ぁバッチイ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 89,
+   "kind": "texto",
+   "ja": "遠くから見ていると警官達の中に、背広にネクタイ、能面顔の男がいる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 90,
+   "kind": "texto",
+   "ja": "奴がボクに気が付いたらしい！『ス～ッ』とその手を挙げるのが見える。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 92,
+   "kind": "texto",
+   "ja": "ムラクモ「ああ、局長そこに居らしたんですネ！今行きまーす」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 93,
+   "kind": "texto",
+   "ja": "　　　　 （ああぁ　めっかちまったよ……………。）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 94,
+   "kind": "texto",
+   "ja": "{1A}ボクは、ふらふら～と現場の方へ歩き出した。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 95,
+   "kind": "texto",
+   "ja": "この付近はビックバードと人工工業島郡の間にある『１３号地スラム』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 96,
+   "kind": "texto",
+   "ja": "と呼ばれるルート３５７号線の路上だ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 98,
+   "kind": "texto",
+   "ja": "交通整理をしている警官達をかき分けて、殺人現場のタクシーの",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 99,
+   "kind": "texto",
+   "ja": "所まできた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 101,
+   "kind": "texto",
+   "ja": "ムラクモ「おやおや…………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 103,
+   "kind": "texto",
+   "ja": "タクシーはビックバード方面に向いていた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 104,
+   "kind": "texto",
+   "ja": "後部座席は、むしり取られていた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 105,
+   "kind": "texto",
+   "ja": "ボンネットは大きくへこみがあり、そこには赤黒いものが溜っている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 107,
+   "kind": "texto",
+   "ja": "ムラクモ「あ、ちょっと失礼、都安の者デース」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 109,
+   "kind": "texto",
+   "ja": "強引に通り抜けようとすると警官が、ジロリと睨んだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 110,
+   "kind": "texto",
+   "ja": " ……どうせ都安は警視庁に快くは思われていないよ～だ☆",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 111,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ「あっ、局長。ただ今ムラクモ到着いったしやした！」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 113,
+   "kind": "texto",
+   "ja": "背広にネクタイ、能面顔の局長がボクの方をチラリと見る、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 114,
+   "kind": "texto",
+   "ja": "近くにある２４時間空港から飛び立った無音ジェットが上空を通過する。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 115,
+   "kind": "texto",
+   "ja": "{1A}ササメ　「遅かったな、ムラクモ」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 117,
+   "kind": "texto",
+   "ja": "今のが、ササメ・ジョウセツ　首都公安局設立の発案者であり",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 118,
+   "kind": "texto",
+   "ja": "この悪名高き寄せ集め集団『都安』の局長をしている男だ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 120,
+   "kind": "texto",
+   "ja": "警視庁の一部では、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 121,
+   "kind": "texto",
+   "ja": "都安をササメ局長の私設組織と陰口を叩く輩も多い。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 122,
+   "kind": "texto",
+   "ja": "………まあ当たらずとも、遠からずって処だけど………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 124,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 125,
+   "kind": "texto",
+   "ja": "遅かったじゃないですよ！怒っているのはボクの方ですよ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 126,
+   "kind": "texto",
+   "ja": "謹慎が解けてたった３秒後の深夜に呼び出すことないでしょ！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 128,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 129,
+   "kind": "texto",
+   "ja": "本日０時００分をもって君の謹慎が解けることは、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 130,
+   "kind": "texto",
+   "ja": "すでに通知済みのはずだが",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 132,
+   "kind": "texto",
+   "ja": "ムラクモ「……………うっ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 134,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 135,
+   "kind": "texto",
+   "ja": "また、キミが部下として６５７００時間無条件で勤務する事は、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 136,
+   "kind": "texto",
+   "ja": "自由を得るため私と交わした契約書に記載済みのはずだ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 138,
+   "kind": "texto",
+   "ja": "舌を出してやろうと思ったが、あっさりと諦めた。 ",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 139,
+   "kind": "texto",
+   "ja": "だぁいたい、電話一本で警視庁御自慢の『特殊突撃部隊』を召集して動かす",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 140,
+   "kind": "texto",
+   "ja": "男と喧嘩をするつもりはないさぁ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 142,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 143,
+   "kind": "texto",
+   "ja": "へん！　ボクが遅れたのは穴堀工事が３件もあってそれに",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 144,
+   "kind": "texto",
+   "ja": "ひっかかっちゃったんですよ（エッヘン）",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 146,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 147,
+   "kind": "texto",
+   "ja": "君がここへ来るルートの中に、工事の予定はない。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 148,
+   "kind": "texto",
+   "ja": "それに穴堀りの相手は赤毛の娘が一人だけだろう、ムラクモ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 150,
+   "kind": "texto",
+   "ja": "何でそんな事、知ってるんだ！能面局長め～！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 152,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 153,
+   "kind": "texto",
+   "ja": "へっへぇ、そんな事より今回の事件も、ボディ・ドラッグ絡み",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 154,
+   "kind": "texto",
+   "ja": "ですか？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 156,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 157,
+   "kind": "texto",
+   "ja": "殺害された女性はボディ・ドラックだと私は考えている。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 158,
+   "kind": "texto",
+   "ja": "従って、我々『首都公安局・人権課』が捜査を担当する事に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 159,
+   "kind": "texto",
+   "ja": "なったのだよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 161,
+   "kind": "texto",
+   "ja": "…………担当だぁ。なに澄まして言ってるんだ！？　どうせ強引に捜査権を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 162,
+   "kind": "texto",
+   "ja": "奪ったのだろう。　………だから警視庁に嫌われる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 164,
+   "kind": "texto",
+   "ja": "ムラクモ「それじゃあ、その娘さんと御対面しましょう☆」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 166,
+   "kind": "texto",
+   "ja": "局長が、制服警官に命令してタンカのシートをめくって見せる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 167,
+   "kind": "texto",
+   "ja": "警官は思わず顔青くして、背けた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 169,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 170,
+   "kind": "texto",
+   "ja": "あらあら、大した美人だ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 171,
+   "kind": "texto",
+   "ja": "ただし夜のデートは遠慮したいタイプだな～",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 173,
+   "kind": "texto",
+   "ja": "被害者は派手なガードルとストッキングしか着けていないナイスボディー",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 174,
+   "kind": "texto",
+   "ja": "だが、顔は鈍器で叩き潰されザクロの様にバックリと割れていた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 175,
+   "kind": "texto",
+   "ja": "それに異臭を放つ赤黒い液体に混じって、白いものが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 176,
+   "kind": "texto",
+   "ja": "こびり付いている………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 178,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 179,
+   "kind": "texto",
+   "ja": "被害者は、女性、２３歳前後。身元を示す物はない。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 180,
+   "kind": "texto",
+   "ja": "死亡推定時刻は２３時２０分頃、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 181,
+   "kind": "texto",
+   "ja": "死因は、側頭部への打撲だ。",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 183,
+   "kind": "texto",
+   "ja": "ムラクモ「打撲と言うより粉砕て感じですよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 185,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 186,
+   "kind": "texto",
+   "ja": "被害者の乗るタクシーが、信号待ちをしている時に犯人に襲われ",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 187,
+   "kind": "texto",
+   "ja": "タクシーのボンネットの上で強姦された後、撲殺された",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 188,
+   "kind": "texto",
+   "ja": "と言うのが、目撃者達の話だ……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 190,
+   "kind": "texto",
+   "ja": "局長が指し示す方を見ると４～５人のホームレス達がケンゾウに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 191,
+   "kind": "texto",
+   "ja": "事情聴取を受けている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 193,
+   "kind": "texto",
+   "ja": "ムラクモ「それじゃ～、あいつら公開強姦を眺めていたんですか～？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 195,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 196,
+   "kind": "texto",
+   "ja": "死体を犯すような真似をしなかっかただけでも良かったと思う",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 197,
+   "kind": "texto",
+   "ja": "べきだな",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 199,
+   "kind": "texto",
+   "ja": "確かにそうだ。最近死体を犯して喜ぶ、死体フェチなる輩も",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 200,
+   "kind": "texto",
+   "ja": "多い御時世だからなぁ。ただ眺めているだけなら罪はないか。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 202,
+   "kind": "texto",
+   "ja": "ムラクモ「目撃者がいたってことは、犯人を見たって事ですか！？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 203,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ「すると奴らは犯人がどんな男か知っているんですね」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 205,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 206,
+   "kind": "texto",
+   "ja": "それが犯人は女のようだ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 207,
+   "kind": "texto",
+   "ja": "年齢は２７～２８歳 身長１８０ｃｍくらいの大女。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 208,
+   "kind": "texto",
+   "ja": "髪はブロンドでロングだそうだ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 210,
+   "kind": "texto",
+   "ja": "ムラクモ「おっ、女ぁ！？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 212,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 213,
+   "kind": "texto",
+   "ja": "まあ君のような例もあるから、見た目では判断できないが……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 214,
+   "kind": "texto",
+   "ja": "それから、顔はサングラスで隠されていたようだ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 216,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 217,
+   "kind": "texto",
+   "ja": "女が女を犯す？　それはゴッツイ眺めだったでしょうね。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 218,
+   "kind": "texto",
+   "ja": "ああ、ところでタクシードライバーは何処に行ったんです？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 220,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 221,
+   "kind": "texto",
+   "ja": "どうやら襲われた直後に逃げてしまったらしい。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 222,
+   "kind": "texto",
+   "ja": "ドライバーとホームレスの件についてはケンゾウから細かい",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 223,
+   "kind": "texto",
+   "ja": "報告があるだろう",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 225,
+   "kind": "texto",
+   "ja": "ササメ　「それより、この致命傷を見て何か思わないかね、」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 227,
+   "kind": "texto",
+   "ja": "ムラクモ「…………こ、これは！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 229,
+   "kind": "texto",
+   "ja": "女の側頭部に直径５～６ｃｍのへこみができていて、それはまるで拳の跡の",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 230,
+   "kind": "texto",
+   "ja": "様にも見えた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 232,
+   "kind": "texto",
+   "ja": "ムラクモ「ホームレス達の証言だと、犯人は被害者を殴り殺したそうだ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 234,
+   "kind": "texto",
+   "ja": "ムラクモ「筋肉強化剤を使ったって、こんな漫画みたいな事できませんよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 236,
+   "kind": "texto",
+   "ja": "ササメ　「驚くべき腕力だな」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 238,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 239,
+   "kind": "texto",
+   "ja": "局長、前にもこんな風に殴り殺された事件がありましたね。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 240,
+   "kind": "texto",
+   "ja": "確か、軍のコンバット・ドールが暴走した事件でしたよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 242,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 243,
+   "kind": "texto",
+   "ja": "確かにコンバット・ドールなら腕力的には可能だろう、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 244,
+   "kind": "texto",
+   "ja": "しかし、現状のタイプでは一定のプログラムを繰り返すか",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 245,
+   "kind": "texto",
+   "ja": "自動射撃をする事ぐらいしかできんよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 247,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 248,
+   "kind": "texto",
+   "ja": "確かにコンバット・ドールなら、わざわざ公開強姦なんてしない",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 249,
+   "kind": "texto",
+   "ja": "よナ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 250,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 251,
+   "kind": "texto",
+   "ja": "局長、人の顔を粘土の様にグズグズにして、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 252,
+   "kind": "texto",
+   "ja": "こんなピカソもビックリって感じにするのに、どんな凶器を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 253,
+   "kind": "texto",
+   "ja": "使ったんでしょうね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 255,
+   "kind": "texto",
+   "ja": "ササメ　「ムラクモ、この側頭部を見てみろ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 257,
+   "kind": "texto",
+   "ja": "致命傷と言われる傷は直径５～６ｃｍの拳のようなへこみ跡がある。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 259,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 260,
+   "kind": "texto",
+   "ja": "はあ～？こんな漫画みたいな事をしたのは、何処のゴリラ野郎",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 261,
+   "kind": "texto",
+   "ja": "です？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 263,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 264,
+   "kind": "texto",
+   "ja": "ホームレス達の話ではゴリラ野郎ではなく２７～２８の女性で",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 265,
+   "kind": "texto",
+   "ja": "身長１８０ｃｍの大女。髪の毛はブロンドのロングで、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 266,
+   "kind": "texto",
+   "ja": "顔はサングラスで隠していたそうだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 267,
+   "kind": "texto",
+   "ja": "もっとも君のような例もあるがね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 269,
+   "kind": "texto",
+   "ja": "ムラクモ「以前にもこんな乱暴な殺しがありましたね………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 271,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 272,
+   "kind": "texto",
+   "ja": "コンバット・ドールが、暴走した事件を言っているのかね？",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 273,
+   "kind": "texto",
+   "ja": "……確かにパワー的には可能かも知れない、しかし、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 274,
+   "kind": "texto",
+   "ja": "今、積まれているＡＩが、わざわざ公開強姦をするかね？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 276,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 277,
+   "kind": "texto",
+   "ja": "まあ～確かに、今のコンバット・ドールのＡＩでじゃあ",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 278,
+   "kind": "texto",
+   "ja": "一定のプログラムを繰り返すか自動射撃をする事ぐらいしか、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 279,
+   "kind": "texto",
+   "ja": "できないもんなぁ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 280,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 281,
+   "kind": "texto",
+   "ja": "いづれにしても、殺害方法については君達捜査員達に解明して",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 282,
+   "kind": "texto",
+   "ja": "いただきたい点ではあるな",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 284,
+   "kind": "texto",
+   "ja": "チッ、こんな言い方をする時は、何かに気付いているに決まっている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 285,
+   "kind": "texto",
+   "ja": "局長とはそういう男なのだ！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 287,
+   "kind": "texto",
+   "ja": "局長が制服警官に指示を出し、被害者をタンカで運び出させる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 289,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 290,
+   "kind": "texto",
+   "ja": "いずれにせよ、ボディ・ドラッグと思われる女性が強姦殺害され",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 291,
+   "kind": "texto",
+   "ja": "犯人はバイクで、旧荒川湾岸地区方面へ逃走した…………、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 292,
+   "kind": "texto",
+   "ja": "…………ムラクモ",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 293,
+   "kind": "texto",
+   "ja": "首輪を持たない野犬は狩らねばならない",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 295,
+   "kind": "texto",
+   "ja": "ムラクモ「…………………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 297,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 298,
+   "kind": "texto",
+   "ja": "鑑識のシノブ君には、ボディ・ドラッグの検査と顔の復元を",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 299,
+   "kind": "texto",
+   "ja": "頼んである",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 301,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 302,
+   "kind": "texto",
+   "ja": "……局長、やはりボディ・ドラッグを公開強姦をする様な奴らは",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 303,
+   "kind": "texto",
+   "ja": "きっとマフィアに違いないですよ！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 304,
+   "kind": "texto",
+   "ja": "多分この付近にあるフリーセックス・ゾーンから逃げた",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 305,
+   "kind": "texto",
+   "ja": "コールガールへの見せしめですよ、きっと",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 307,
+   "kind": "texto",
+   "ja": "ササメ　「君も、ケンゾウやカンドリ君と同じ事を言うね」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 309,
+   "kind": "texto",
+   "ja": "局長は、遠くに見える『浦和国際ホテル』の上に浮かぶ月を見上げながら",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 310,
+   "kind": "texto",
+   "ja": "呟いた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 312,
+   "kind": "texto",
+   "ja": "ムラクモ「マフィアのチンピラを絞め上げれば、殺人方法も判りますよ☆」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 314,
+   "kind": "texto",
+   "ja": "ササメ　「……私としては、君達捜査員に期待したいところだな……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 316,
+   "kind": "texto",
+   "ja": "局長、なんか奥歯に物の詰まった言い方だなぁ",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 318,
+   "kind": "texto",
+   "ja": "ササメ　「細かい事情聴取は明日行う予定だ。他に何か質問はあるかね？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 320,
+   "kind": "texto",
+   "ja": "ムラクモ「いいえ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 322,
+   "kind": "texto",
+   "ja": "向こうの方から、都安人権課の同僚、カンドリ女史が近づいて来る。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 324,
+   "kind": "texto",
+   "ja": "カンドリ「局長、レッカー車が到着いたしました」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "カンドリ",
+   "embedded_speaker_es": "KANDORI"
+  },
+  {
+   "id": 326,
+   "kind": "texto",
+   "ja": "ササメ　「あぁ、そうかね」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 328,
+   "kind": "texto",
+   "ja": "局長がカンドリの方を向いた、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 329,
+   "kind": "texto",
+   "ja": "チャーァンス！　局長が気を取られているうちに、抜け出したれ！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 331,
+   "kind": "texto",
+   "ja": "音も立てずにスーッと殺人現場を抜け出した…………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 333,
+   "kind": "texto",
+   "ja": "ボクは、別のドラッグ・バーで女の子をナンパすべく、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 334,
+   "kind": "texto",
+   "ja": "この血生臭いところを離れることにしたのだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 335,
+   "kind": "texto",
+   "ja": "{1A}結局、局長の無線がケチの付き始めで朝方までドラッグ・バーで",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 336,
+   "kind": "texto",
+   "ja": "粘っていたが、めぼしい女は引っ掛からなかった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 337,
+   "kind": "texto",
+   "ja": "しぶしぶ、ボクは明治通りに面した新宿都庁ビルが見える、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 338,
+   "kind": "texto",
+   "ja": "首都公安局本局ビルへと向かった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 339,
+   "kind": "texto",
+   "ja": "{1A}都安人権課の扉を開けると、局長以外誰もいなかった。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 340,
+   "kind": "texto",
+   "ja": "とはいえこの人権課には捜査員はボクを含めても４人しかいないのだが。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 342,
+   "kind": "texto",
+   "ja": "それもケンゾウやカンドリのように暴力沙汰や問題を起こして、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 343,
+   "kind": "texto",
+   "ja": "警察や軍隊にいれなくなった者や、ボクのように元々終身刑の",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 344,
+   "kind": "texto",
+   "ja": "犯罪者を局長の権限で訓練してメンバーに加える例もある。",
+   "closer": "none",
+   "controls": []
+  }
+ ],
+ "context_after": [
+  {
+   "id": 345,
+   "kind": "salto",
+   "ja": "\n"
+  },
+  {
+   "id": 346,
+   "kind": "texto",
+   "ja": "警視庁に言わせればササメ・ジョウセツ氏による、よせ集め私設組織。"
+  },
+  {
+   "id": 347,
+   "kind": "texto",
+   "ja": "…………という事になる。"
+  }
+ ]
+}

@@ -1,0 +1,1681 @@
+{
+ "block": 12,
+ "output": "work/es_block12.json",
+ "ids": [
+  2328,
+  2330,
+  2331,
+  2332,
+  2334,
+  2335,
+  2336,
+  2337,
+  2339,
+  2340,
+  2341,
+  2342,
+  2344,
+  2345,
+  2346,
+  2348,
+  2350,
+  2352,
+  2353,
+  2354,
+  2355,
+  2357,
+  2359,
+  2360,
+  2362,
+  2364,
+  2365,
+  2366,
+  2368,
+  2369,
+  2370,
+  2372,
+  2374,
+  2376,
+  2378,
+  2379,
+  2380,
+  2382,
+  2384,
+  2386,
+  2387,
+  2388,
+  2390,
+  2392,
+  2394,
+  2396,
+  2398,
+  2400,
+  2401,
+  2403,
+  2404,
+  2405,
+  2406,
+  2407,
+  2408,
+  2410,
+  2412,
+  2414,
+  2415,
+  2416,
+  2417,
+  2419,
+  2421,
+  2423,
+  2425,
+  2426,
+  2427,
+  2428,
+  2430,
+  2432,
+  2433,
+  2435,
+  2437,
+  2438,
+  2439,
+  2440,
+  2442,
+  2444,
+  2445,
+  2446,
+  2448,
+  2450,
+  2451,
+  2452,
+  2454,
+  2455,
+  2456,
+  2458,
+  2459,
+  2460,
+  2461,
+  2463,
+  2465,
+  2466,
+  2467,
+  2469,
+  2470,
+  2471,
+  2473,
+  2475,
+  2476,
+  2477,
+  2479,
+  2480,
+  2481,
+  2482,
+  2484,
+  2486,
+  2488,
+  2489,
+  2491,
+  2493,
+  2494,
+  2495,
+  2496,
+  2497,
+  2499,
+  2500,
+  2501,
+  2503,
+  2505,
+  2507,
+  2509,
+  2511,
+  2513,
+  2514,
+  2515,
+  2517,
+  2518,
+  2520,
+  2521,
+  2522,
+  2524,
+  2525,
+  2527,
+  2528,
+  2530,
+  2532,
+  2534,
+  2536,
+  2537,
+  2538,
+  2539,
+  2541,
+  2543,
+  2544,
+  2546,
+  2547,
+  2548,
+  2549,
+  2550,
+  2552,
+  2553,
+  2554,
+  2556,
+  2557,
+  2558,
+  2560,
+  2561,
+  2562,
+  2564,
+  2566,
+  2567,
+  2569,
+  2570,
+  2571,
+  2573,
+  2574,
+  2575,
+  2576,
+  2577,
+  2578,
+  2580,
+  2581,
+  2583,
+  2585,
+  2587,
+  2588,
+  2589,
+  2590,
+  2591,
+  2593,
+  2595,
+  2597,
+  2599,
+  2601,
+  2602,
+  2603,
+  2605,
+  2607,
+  2608
+ ],
+ "count": 191,
+ "context_before": [
+  {
+   "id": 2325,
+   "kind": "texto",
+   "ja": "保護された時には、廃人にされていたんです。"
+  },
+  {
+   "id": 2326,
+   "kind": "texto",
+   "ja": "そんな姉さんも、去年死にました………"
+  },
+  {
+   "id": 2327,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ],
+ "records": [
+  {
+   "id": 2328,
+   "kind": "texto",
+   "ja": "ユキ　　「だから、私！！都安に志願したんです！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2330,
+   "kind": "texto",
+   "ja": "ボクの服の胸元をギュッと握りしめ、ユキちゃんは顔を上げた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2331,
+   "kind": "texto",
+   "ja": "小さな唇を噛みしめながら",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2332,
+   "kind": "texto",
+   "ja": "瞳からは今にも真珠の粒が溢れ返りそうだった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2334,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2335,
+   "kind": "texto",
+   "ja": "私…情報課の仕事も上手じゃないし。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2336,
+   "kind": "texto",
+   "ja": "さっきだって、ムラクモさんの足手まといになっちゃうし",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2337,
+   "kind": "texto",
+   "ja": "……わたし、……わたし、……わたし！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2339,
+   "kind": "texto",
+   "ja": "背筋の辺りが『ビリッ』っと震えた……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2340,
+   "kind": "texto",
+   "ja": "ユキが壊れる、そう想った瞬間……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2341,
+   "kind": "texto",
+   "ja": "{1A}彼女を強く抱きよせ、ワナワナと震える唇を強引に奪っていた。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2342,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「あ！」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2344,
+   "kind": "texto",
+   "ja": "時間が止まった……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2345,
+   "kind": "texto",
+   "ja": "木々のざわめきも、頬を撫でる風も………ユキだけが、僕の腕の中で",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2346,
+   "kind": "texto",
+   "ja": "震えていた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2348,
+   "kind": "texto",
+   "ja": "やがて、その震えも治まりユキは、身体をボクに預けてきた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2350,
+   "kind": "texto",
+   "ja": "…………静かに唇を外す。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2352,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 2353,
+   "kind": "texto",
+   "ja": "ユキ、そんな風に自分ばかりを責めちゃいけない。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 2354,
+   "kind": "texto",
+   "ja": "ユキは、ボクのパートナーだ！ボクにはキミが必要なんだ！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2355,
+   "kind": "texto",
+   "ja": "この事件、二人で解決しよう？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2357,
+   "kind": "texto",
+   "ja": "ユキ　　（………ありがとう………）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2359,
+   "kind": "texto",
+   "ja": "腕の中のユキが何かを、呟いたが、僕の耳には届かなかった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2360,
+   "kind": "texto",
+   "ja": "ゆっくりと、彼女が顔をボクの胸に、埋めた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2362,
+   "kind": "texto",
+   "ja": "ユキ　　「ムラクモさん？もう少しだけ、こうしていても、いいですか？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2364,
+   "kind": "texto",
+   "ja": "触れる感じで、ユキの髪の毛を撫でる、風に乗って、石鹸の香りがする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2365,
+   "kind": "texto",
+   "ja": "ユキの呼吸に合わせて、肩が小さく揺れている",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2366,
+   "kind": "texto",
+   "ja": "強く抱いたら、壊れてしまいそうだ………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2368,
+   "kind": "texto",
+   "ja": "ユキの顎を、人差指でしゃくり上げると、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2369,
+   "kind": "texto",
+   "ja": "薄く瞼を閉じ、わずかに開かれた唇から甘い吐息を漏らしながら、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2370,
+   "kind": "texto",
+   "ja": "うっとりとしている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2372,
+   "kind": "texto",
+   "ja": "一瞬にして、愛しさの余りに我を忘れた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2374,
+   "kind": "texto",
+   "ja": "どちらともなく唇が触れ合う。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2376,
+   "kind": "texto",
+   "ja": "ユキ　　「うっ……ん」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2378,
+   "kind": "texto",
+   "ja": "静かに、優しく、吸い取り、求め合いながら、口付けを交わし静かに",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2379,
+   "kind": "texto",
+   "ja": "包み込むようにユキの舌を絡め取る。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2380,
+   "kind": "texto",
+   "ja": "そして、体を寄せ合って行く二人。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2382,
+   "kind": "texto",
+   "ja": "唇を外すと、顔は熱を帯びたように真っ赤になって目線を逸した。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2384,
+   "kind": "texto",
+   "ja": "ユキ「は……恥ずかしい」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2386,
+   "kind": "texto",
+   "ja": "ユキの白い首筋を、優しく吸い取って行きながら",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2387,
+   "kind": "texto",
+   "ja": "都安の黒い制服の胸のボタンを、ひとつ、ひとつ、外してゆく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2388,
+   "kind": "texto",
+   "ja": "慌てて両腕で胸を押さえる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2390,
+   "kind": "texto",
+   "ja": "ユキ「あぁっムラクモさん、ダメです………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2392,
+   "kind": "texto",
+   "ja": "ユキの瞳をのぞき込み、視線で彼女を、縛り付けた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2394,
+   "kind": "texto",
+   "ja": "ムラクモ「好きだ……。",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2396,
+   "kind": "texto",
+   "ja": "　　　　　ユキの全てが知りたい………全てだ！！」",
+   "closer": "bf",
+   "controls": []
+  },
+  {
+   "id": 2398,
+   "kind": "texto",
+   "ja": "ユキ　　「………………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2400,
+   "kind": "texto",
+   "ja": "押えこんだ両腕をゆっくりと、胸から外しながらユキがそっと、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2401,
+   "kind": "texto",
+   "ja": "その、瞳を閉じる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2403,
+   "kind": "texto",
+   "ja": "芝生の上にユキの体を横たえる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2404,
+   "kind": "texto",
+   "ja": "みずみずしい乳房を覆い隠した、ブラジャーに手を掛けそっとたくし上げて",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2405,
+   "kind": "texto",
+   "ja": "いく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2406,
+   "kind": "texto",
+   "ja": "{1A}ユキの手が芝を握り身体が硬直する。張りのある胸がプルンと揺れる。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2407,
+   "kind": "texto",
+   "ja": "ツンと上を向いたピンクの先端は少女のような清潔さを保っている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2408,
+   "kind": "texto",
+   "ja": "『見られている！』その恥ずかしさに、ユキは思わず顔を横に背ける。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2410,
+   "kind": "texto",
+   "ja": "ユキ　　「………はっ、恥ずかしい……そんなに見ないで……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2412,
+   "kind": "texto",
+   "ja": "ムラクモ「素敵だ。綺麗だ。ボクにとって一番、可愛い女の子だよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2414,
+   "kind": "texto",
+   "ja": "ユキ　　「ああっ、ムラクモさん………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2415,
+   "kind": "texto",
+   "ja": "{1A}ボクはミルクを溶かしたように、ユキの白い膨らみに唇を近づけ",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2416,
+   "kind": "texto",
+   "ja": "ピンクの乳首にキスをした。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2417,
+   "kind": "texto",
+   "ja": "『ピクン！！』とユキの身体が反応する。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2419,
+   "kind": "texto",
+   "ja": "ユキ　　「あっ……ん」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2421,
+   "kind": "texto",
+   "ja": "口の中で、まだ芯のある、愛くるしいピンクの粒を舌で転がす。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2423,
+   "kind": "texto",
+   "ja": "ユキ　　「んっ……うんんっ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2425,
+   "kind": "texto",
+   "ja": "身体を襲う快感と気恥ずかしさの溶けあったうめきを漏らす。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2426,
+   "kind": "texto",
+   "ja": "『チュパッ』と吸い上げると、健気にも未熟な乳首は勃起してきた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2427,
+   "kind": "texto",
+   "ja": "{1A}ボクは両腕で、下から包み込むようにユキの鳩胸を撫で上げた。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2428,
+   "kind": "texto",
+   "ja": "柔らかなで弾力のある乳房には、まだ芯があり少女のようだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2430,
+   "kind": "texto",
+   "ja": "ユキ　　「んっ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2432,
+   "kind": "texto",
+   "ja": "そのふくらみの形を確かめるように、脇の下から胸の谷間までをさする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2433,
+   "kind": "texto",
+   "ja": "指先がピンクの突起を捕らえる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2435,
+   "kind": "texto",
+   "ja": "ユキ　　「あああっ……そ……そんな…」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2437,
+   "kind": "texto",
+   "ja": "身体を襲う快感と、気恥ずかしさの溶け合ったような呻きを漏らす。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2438,
+   "kind": "texto",
+   "ja": "『コリコリ』と指先で爪弾くと、ピンクの乳首は勃起していった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2439,
+   "kind": "texto",
+   "ja": "{1A}淡く桜色に上気した、胸の膨らみに手を添える様に、乳房を吸いながら舌を",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2440,
+   "kind": "texto",
+   "ja": "這わしていく………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2442,
+   "kind": "texto",
+   "ja": "『チュッ、チュッ、チュッ』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2444,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2445,
+   "kind": "texto",
+   "ja": "はあぁ……んっ…く、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2446,
+   "kind": "texto",
+   "ja": "そんなにしたら………ユキ、こまりますぅ………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2448,
+   "kind": "texto",
+   "ja": "ユキの柔らかな肉の感触が、舌先から伝わってくる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2450,
+   "kind": "texto",
+   "ja": "ユキ　　「あぁ～～んっ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2451,
+   "kind": "texto",
+   "ja": "{1A}『チュッ、チュッ、チュッ』とユキの胸を嘗め上げ吸い取りながら、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2452,
+   "kind": "texto",
+   "ja": "揉み上げる………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2454,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2455,
+   "kind": "texto",
+   "ja": "あっ……あっ……ん、あん、あ～ん、ムラクモさぁん",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2456,
+   "kind": "texto",
+   "ja": "ユッ、ユキ……な、何か…ヘンになっちゃうぅ～～～",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2458,
+   "kind": "texto",
+   "ja": "ユキのピンクの乳首は、「ズキンズキン」と痛々しいほど尖り、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2459,
+   "kind": "texto",
+   "ja": "勃起していった…………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2460,
+   "kind": "texto",
+   "ja": "{1A}ユキのスカートをめくる様に手を差入れようと、太股をなで上げると、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2461,
+   "kind": "texto",
+   "ja": "少女のあどけなさが残った身体を「ビックン」と反応させる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2463,
+   "kind": "texto",
+   "ja": "ユキ　　「あっ！ダメ！駄目です！恥ずかしすぎますぅ………あん」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2465,
+   "kind": "texto",
+   "ja": "ユキのその口を唇で塞ぎこむ。スルリとスカートをたくしあげると",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2466,
+   "kind": "texto",
+   "ja": "薄青色のショーツが露になり、甘酸っぱい香りが漂う『処女だ！！』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2467,
+   "kind": "texto",
+   "ja": "この甘酸っぱい香りは、男を知らない香りだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2469,
+   "kind": "texto",
+   "ja": "パンティの上からワレメに触れると、そこは固く、閉じ合わされている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2470,
+   "kind": "texto",
+   "ja": "薄布の上から、中指で押し開くと",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2471,
+   "kind": "texto",
+   "ja": "せき止められた愛液が溢れ出し「ジワ～ッ」と染みが広がる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2473,
+   "kind": "texto",
+   "ja": "ユキ　　「ンッ…ぁあ……ん、ンんんっ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2475,
+   "kind": "texto",
+   "ja": "最初のうちは身をこわばらせていたが、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2476,
+   "kind": "texto",
+   "ja": "中指で撫で上げる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2477,
+   "kind": "texto",
+   "ja": "そのうちに、塞がれたままの口から甘いくぐもった声を漏らす。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2479,
+   "kind": "texto",
+   "ja": "ユキ　　「ううン……んっ……くっ、んくっ、ンんんんっ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2480,
+   "kind": "texto",
+   "ja": "{1A}ショーツ上から、まだ幼さの残る割れ目とクリ○リスを中指の腹で",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2481,
+   "kind": "texto",
+   "ja": "優しく撫でると、さっきまで固く閉じ合わされていたワレメも、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2482,
+   "kind": "texto",
+   "ja": "今では、ヌルヌルになっていた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2484,
+   "kind": "texto",
+   "ja": "ユキ　　「はぁはぁ、ムラクモさん…ダメェ…こ、こんな…ぁああんっ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2486,
+   "kind": "texto",
+   "ja": "続けて、親指の腹で円を描くように、包茎のクリ○リスを撫で廻す。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2488,
+   "kind": "texto",
+   "ja": "ユキは未知の感覚に翻弄されるかのようにのけぞり、荒い息づかいで",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2489,
+   "kind": "texto",
+   "ja": "喘いでいる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2491,
+   "kind": "texto",
+   "ja": "ユキ　　「はああんっ…なんかっ…何か……すごいのぉ…ムラクモさん…」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2493,
+   "kind": "texto",
+   "ja": "イヤイヤをするようにユキは首を左右に振り、汗ばむ白い身体を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2494,
+   "kind": "texto",
+   "ja": "突っ張らせた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2495,
+   "kind": "texto",
+   "ja": "{1A}ユキの首筋から乳房へ、下腹からおへそに、キスの雨を降らす。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2496,
+   "kind": "texto",
+   "ja": "桜色の花びらの様なキスマークがミルクを溶かしこんだ白い肌に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2497,
+   "kind": "texto",
+   "ja": "浮き上がっていく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2499,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2500,
+   "kind": "texto",
+   "ja": "ウッ……んんっ、ああっ……あっ……あぁっ",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2501,
+   "kind": "texto",
+   "ja": "あっ…あの、ムラクモさん……お願いが……あるの",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2503,
+   "kind": "texto",
+   "ja": "ムラクモ「どう…したの？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2505,
+   "kind": "texto",
+   "ja": "ユキ　　「もう一度……もう一度だけ『好きだ』って言って……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2507,
+   "kind": "texto",
+   "ja": "ボクはユキの潤んだ瞳を見つめて………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2509,
+   "kind": "texto",
+   "ja": "ムラクモ「ユキ、好きだよ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2511,
+   "kind": "texto",
+   "ja": "ユキ　　「あああ………嬉しい……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2513,
+   "kind": "texto",
+   "ja": "ユキが歓喜に声を震わせながら、ボクの胸にしがみついてきた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2514,
+   "kind": "texto",
+   "ja": "{1A}ボクはユキの、白くてほっそりとした首筋や、耳の後ろに、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2515,
+   "kind": "texto",
+   "ja": "キスのスコールを降らすと、うわずった声で………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2517,
+   "kind": "texto",
+   "ja": "ユキ　　「うっ、ムラクモさん、ああんっ、そ…んなに激しくキスされたら",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2518,
+   "kind": "texto",
+   "ja": "　　　　　わたし、わたしっ………ぁああ～んっ」",
+   "closer": "bf",
+   "controls": []
+  },
+  {
+   "id": 2520,
+   "kind": "texto",
+   "ja": "ボクの愛撫一つ一つに反応するユキが、可愛い。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2521,
+   "kind": "texto",
+   "ja": "{1A}愛らしいユキの唇に口付けを交わし、舌を絡めてゆく。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2522,
+   "kind": "texto",
+   "ja": "されるがままだったユキの舌先が、ためらいがちに動き出し始めた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2524,
+   "kind": "texto",
+   "ja": "薄青色もユキのパンティの薄布を横にどけると肉付きの良い恥丘が現れる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2525,
+   "kind": "texto",
+   "ja": "薄めの恥毛は、ユキの愛液で湿り気を帯びている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2527,
+   "kind": "texto",
+   "ja": "ユキの女性自身を指先で弄ぶ。思わず小さい呻きをあげると彼女の腰が",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2528,
+   "kind": "texto",
+   "ja": "持ち上がる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2530,
+   "kind": "texto",
+   "ja": "『クチュ、クチュ、クチュ』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2532,
+   "kind": "texto",
+   "ja": "ユキ　　「ンっ…………！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2534,
+   "kind": "texto",
+   "ja": "口から、首筋、乳房、下腹へと、嘗め下げて行く。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2536,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2537,
+   "kind": "texto",
+   "ja": "ムラクモさぁん………お、お願い……もおっ、やめて……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2538,
+   "kind": "texto",
+   "ja": "でないと………ユキは、ユキは………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2539,
+   "kind": "texto",
+   "ja": "……エっ…エッチな娘になっちゃうぅ……！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2541,
+   "kind": "texto",
+   "ja": "　　　　「ああっ…んくっ！　んあああっ！」",
+   "closer": "bf",
+   "controls": []
+  },
+  {
+   "id": 2543,
+   "kind": "texto",
+   "ja": "ボクは、下の唇にキスをして、甘酸っぱい香りの液体を吸い取る。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2544,
+   "kind": "texto",
+   "ja": "男を誘惑する味がする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2546,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2547,
+   "kind": "texto",
+   "ja": "ああっ、ムラクモォ、恥ずかしいよぉ……。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2548,
+   "kind": "texto",
+   "ja": "あ～ん……ムラクモォ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2549,
+   "kind": "texto",
+   "ja": "ムラクモォ～ムラクモォ～ムラクモォ～ムラクモォ～",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2550,
+   "kind": "texto",
+   "ja": "あああああああああん！！………ムラクモォ！！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2552,
+   "kind": "texto",
+   "ja": "まだピンク色のラビアや包茎のクリ○リスを嘗め上げ吸い取ると、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2553,
+   "kind": "texto",
+   "ja": "次から、次から、愛液が溢れ出しアヌ○までベタベタにする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2554,
+   "kind": "texto",
+   "ja": "ユキの処女は、未知の刺激にラビアやアヌ○をヒクヒクさせている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2556,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2557,
+   "kind": "texto",
+   "ja": "はぁはぁはぁ…、もぉ…だめぇ…ユキ、おかしくなっちゃうぅ！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2558,
+   "kind": "texto",
+   "ja": "んああっ！ダメえっ！　どっ…どっかに……いっちゃうよぉ！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2560,
+   "kind": "texto",
+   "ja": "ユキは激しく首を左右に振る。押さえ付けるようにボクの頭に手を廻し",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2561,
+   "kind": "texto",
+   "ja": "強く太腿で挟みこんだ。彼女の意志と関係なく、括約筋がビクッビクッと",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2562,
+   "kind": "texto",
+   "ja": "痙攣し、溢れだした愛液が飛び散る。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2564,
+   "kind": "texto",
+   "ja": "ユキ　　「ああッ！　ああああッ！　かっ、身体が！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2566,
+   "kind": "texto",
+   "ja": "興奮して息を乱したユキの下腹部が上下する。幼く包茎のクリ○リスが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2567,
+   "kind": "texto",
+   "ja": "紅色に充血して、勃起している。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2569,
+   "kind": "texto",
+   "ja": "ヴァギナの中にトドメに舌を侵入させるとざらざらした襞の感触が伝わる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2570,
+   "kind": "texto",
+   "ja": "ビクンッ！とユキの汗まみれの身体が反応し、彼女は生まれて初めて",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2571,
+   "kind": "texto",
+   "ja": "絶頂を迎えようとしていた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2573,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2574,
+   "kind": "texto",
+   "ja": "はぁはぁはぁはぁはぁはぁはぁ………",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2575,
+   "kind": "texto",
+   "ja": "ダメっ、ダメっ！　ユキ！いやらしい女の子になちゃうよお！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2576,
+   "kind": "texto",
+   "ja": "あっ！　あああっ！　あああん！！　ムラクモォォォォ！！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2577,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　（ああ、私はムラクモのことが好きな女の子です………）",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2578,
+   "kind": "texto",
+   "ja": "{1A}ユキの身体が陸上げられた魚のように跳ね、ぐったりする………。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 2580,
+   "kind": "texto",
+   "ja": "ムラクモ「感じやすいんだね………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2581,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「ぐすっ……ぐすっ……んくっ……お姉さん……」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2583,
+   "kind": "texto",
+   "ja": "愛らしい少女のように、小鼻を鳴らしてユキが泣き出した。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2585,
+   "kind": "texto",
+   "ja": "ムラクモ「ユキ、どうしたの？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2587,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 2588,
+   "kind": "texto",
+   "ja": "私、今まで男の人って恐くて……。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 2589,
+   "kind": "texto",
+   "ja": "でも、ムラクモさんに優しくしてもらって、こんな私でも",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2590,
+   "kind": "texto",
+   "ja": "男の人に幸せにしてもらえるのかなって……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2591,
+   "kind": "texto",
+   "ja": "そう考えたら……涙が……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 2593,
+   "kind": "texto",
+   "ja": "ムラクモ「……………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2595,
+   "kind": "texto",
+   "ja": "ボクは、ユキの身体を、抱き寄せ耳元で囁く。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2597,
+   "kind": "texto",
+   "ja": "モラクモ「幸せになってもいいんだ、ユキ。ボクが幸せにしてあげる……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "モラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 2599,
+   "kind": "texto",
+   "ja": "ユキ　　「わあぁぁ～～ん！ムラクモさぁん、ああああ～～ん！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2601,
+   "kind": "texto",
+   "ja": "突然、ユキがボクにしがみついてきたかと思うと大泣きをする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2602,
+   "kind": "texto",
+   "ja": "しばらくボクの胸で、泣かしてあげよう……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2603,
+   "kind": "texto",
+   "ja": "ユキの中で、吹き溜っていた物が涙で洗い流されてゆくのなら……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2605,
+   "kind": "texto",
+   "ja": "ユキ　　「わぁああ～～ん、わぁあああ～～ん、わぁ～～～ん」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 2607,
+   "kind": "texto",
+   "ja": "泣きやめばユキも落ち着いて、落込みもふっ飛ぶだろう。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 2608,
+   "kind": "texto",
+   "ja": "そうしたら、都安に戻ろう……、",
+   "closer": "none",
+   "controls": []
+  }
+ ],
+ "context_after": [
+  {
+   "id": 2609,
+   "kind": "vacio",
+   "ja": ""
+  },
+  {
+   "id": 2610,
+   "kind": "texto",
+   "ja": "…………そんな事を考えていた。"
+  },
+  {
+   "id": 2611,
+   "kind": "texto",
+   "ja": "{1A}都安に着くとユキと玄関で別れて、人権課に戻った。"
+  }
+ ]
+}

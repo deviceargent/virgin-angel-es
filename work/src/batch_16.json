@@ -1,0 +1,1669 @@
+{
+ "block": 19,
+ "output": "work/es_block19.json",
+ "ids": [
+  4250,
+  4251,
+  4252,
+  4253,
+  4254,
+  4256,
+  4258,
+  4259,
+  4260,
+  4261,
+  4262,
+  4264,
+  4266,
+  4267,
+  4268,
+  4269,
+  4270,
+  4272,
+  4274,
+  4275,
+  4276,
+  4278,
+  4279,
+  4280,
+  4282,
+  4284,
+  4286,
+  4287,
+  4288,
+  4289,
+  4290,
+  4292,
+  4293,
+  4294,
+  4296,
+  4298,
+  4299,
+  4300,
+  4302,
+  4304,
+  4305,
+  4306,
+  4308,
+  4310,
+  4311,
+  4313,
+  4315,
+  4317,
+  4318,
+  4320,
+  4322,
+  4323,
+  4324,
+  4326,
+  4328,
+  4329,
+  4330,
+  4331,
+  4333,
+  4335,
+  4336,
+  4337,
+  4338,
+  4340,
+  4342,
+  4344,
+  4346,
+  4348,
+  4349,
+  4350,
+  4351,
+  4353,
+  4355,
+  4356,
+  4358,
+  4359,
+  4361,
+  4363,
+  4365,
+  4366,
+  4367,
+  4369,
+  4371,
+  4373,
+  4375,
+  4377,
+  4379,
+  4380,
+  4382,
+  4384,
+  4386,
+  4387,
+  4388,
+  4390,
+  4391,
+  4392,
+  4393,
+  4395,
+  4396,
+  4397,
+  4399,
+  4401,
+  4402,
+  4403,
+  4404,
+  4406,
+  4407,
+  4408,
+  4410,
+  4411,
+  4412,
+  4413,
+  4415,
+  4417,
+  4418,
+  4419,
+  4421,
+  4422,
+  4423,
+  4424,
+  4426,
+  4428,
+  4429,
+  4430,
+  4431,
+  4433,
+  4434,
+  4436,
+  4438,
+  4439,
+  4441,
+  4443,
+  4444,
+  4445,
+  4447,
+  4448,
+  4450,
+  4452,
+  4454,
+  4455,
+  4456,
+  4458,
+  4459,
+  4461,
+  4462,
+  4463,
+  4464,
+  4466,
+  4467,
+  4468,
+  4470,
+  4472,
+  4473,
+  4474,
+  4475,
+  4477,
+  4478,
+  4479,
+  4480,
+  4481,
+  4483,
+  4485,
+  4486,
+  4488,
+  4489,
+  4491,
+  4493,
+  4494,
+  4496,
+  4498,
+  4499,
+  4500,
+  4501,
+  4503,
+  4505,
+  4507,
+  4508,
+  4509,
+  4511,
+  4513,
+  4515,
+  4517,
+  4518,
+  4519,
+  4521,
+  4523,
+  4525,
+  4527,
+  4529,
+  4530,
+  4531
+ ],
+ "count": 191,
+ "context_before": [
+  {
+   "id": 4247,
+   "kind": "texto",
+   "ja": "ありませんよ！　この惨状を見て、吐くセリフがそれですか？"
+  },
+  {
+   "id": 4248,
+   "kind": "texto",
+   "ja": "ボクやユキは…………"
+  },
+  {
+   "id": 4249,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ],
+ "records": [
+  {
+   "id": 4250,
+   "kind": "nombre",
+   "ja": "クサナギ",
+   "name_es": "KUSANAGI"
+  },
+  {
+   "id": 4251,
+   "kind": "texto",
+   "ja": "そんな事はない。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "クサナギ",
+   "after_name_es": "KUSANAGI"
+  },
+  {
+   "id": 4252,
+   "kind": "texto",
+   "ja": "ここに来るまで、三体のコンバット・ドールと交戦して",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4253,
+   "kind": "texto",
+   "ja": "二個中隊、失った。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4254,
+   "kind": "texto",
+   "ja": "よく、生きていてくれたと喜んでいるよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4256,
+   "kind": "texto",
+   "ja": "と言ってボクに手を差し伸べる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4258,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 4259,
+   "kind": "texto",
+   "ja": "チィッ、これだぁ……。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 4260,
+   "kind": "texto",
+   "ja": "結局、アンタにハメられた訳だ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4261,
+   "kind": "texto",
+   "ja": "クサナギが『明日の昼捜査が打ち切りになる』と言ったとき",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4262,
+   "kind": "texto",
+   "ja": "嫌な気分になったんだ。",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4264,
+   "kind": "texto",
+   "ja": "ムラクモ「嘘を言って、強引にこの病院の秘密を、暴かせたな！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4266,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 4267,
+   "kind": "texto",
+   "ja": "さすが、私の見込んだ男だ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 4268,
+   "kind": "texto",
+   "ja": "捜査が打ち切りとなれば、君の事だから、単身のりこむと",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4269,
+   "kind": "texto",
+   "ja": "思ってね。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4270,
+   "kind": "texto",
+   "ja": "静止衛星で、トレースさせてもらっていたんだよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4272,
+   "kind": "texto",
+   "ja": "パチンと差し伸べられた手を払いのけ、ノロノロと自力で立ち上がる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4274,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 4275,
+   "kind": "texto",
+   "ja": "局長！いまボクの利き腕が効かないことを、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 4276,
+   "kind": "texto",
+   "ja": "神様に感謝するんですね！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4278,
+   "kind": "texto",
+   "ja": "特殊突撃部隊のスタッフが、証拠品の押収を始めているなか、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4279,
+   "kind": "texto",
+   "ja": "ユキの横たえた、ベッドへと片足を引きずって歩を進めて行った。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4280,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ「ユキ？……起きているかい？」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4282,
+   "kind": "texto",
+   "ja": "ユキ　　「……………ム、ムラクモさ…ん？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 4284,
+   "kind": "texto",
+   "ja": "ムラクモ「………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4286,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 4287,
+   "kind": "texto",
+   "ja": "ううっ、ムラクモさん……御免なさい…私、私……あっ……ん",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 4288,
+   "kind": "texto",
+   "ja": "あぁ～ん　あぁ～ん　あぁ～ん………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4289,
+   "kind": "texto",
+   "ja": "{1A}ユキの肩が小刻みに震えて瞳からは、大粒の涙がこぼれ出し、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4290,
+   "kind": "texto",
+   "ja": "ボクにしがみついて来る。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4292,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 4293,
+   "kind": "texto",
+   "ja": "わあぁ～ん　あぁ～んっ　あぁ～んっ………",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 4294,
+   "kind": "texto",
+   "ja": "わたし、わたし……こんな…事に………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4296,
+   "kind": "texto",
+   "ja": "ムラクモ「ユキ。もう、何も言わなくていいから」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4298,
+   "kind": "texto",
+   "ja": "自由の利く左腕で、ユキの小刻みに震える小さな身体を抱き寄せる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4299,
+   "kind": "texto",
+   "ja": "ボクの服にしがみついて、全ての嫌な思いを滝のような涙で洗い流している",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4300,
+   "kind": "texto",
+   "ja": "ようだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4302,
+   "kind": "texto",
+   "ja": "ムラクモ「…………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4304,
+   "kind": "texto",
+   "ja": "薬のせいとはいえ、ボクの目の前で無惨に犯された。それに悶えた自分を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4305,
+   "kind": "texto",
+   "ja": "呪っているに違いない。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4306,
+   "kind": "texto",
+   "ja": "その悲しさが、ボクの胸にとけ込んで、心を優しく静かに締めつけてゆく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4308,
+   "kind": "texto",
+   "ja": "ユキ　　「……ムラクモさん、その腕の傷、……酷い……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 4310,
+   "kind": "texto",
+   "ja": "ニードルガンで皮膚が裂け、血塗れになった右腕に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4311,
+   "kind": "texto",
+   "ja": "ユキが気付いて驚く。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4313,
+   "kind": "texto",
+   "ja": "ムラクモ「たいした事はないさ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4315,
+   "kind": "texto",
+   "ja": "ユキ　　「そんな事ありませんっ。私の所為でこんな目に……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 4317,
+   "kind": "texto",
+   "ja": "ユキは、腕に突き刺さった針を抜き取り、奥まで食い込んだ針を、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4318,
+   "kind": "texto",
+   "ja": "口で吸い出そうとする。　鋭い痛みが神経を刺激する。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4320,
+   "kind": "texto",
+   "ja": "ムラクモ「ダメだよ、そんな事をしたら。口を切っちゃうよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4322,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 4323,
+   "kind": "texto",
+   "ja": "ムラクモさんだって、こんなに私のために傷ついたんですもの。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 4324,
+   "kind": "texto",
+   "ja": "せめて、私に、この位の事はさせて……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4326,
+   "kind": "texto",
+   "ja": "言葉にしがたい程の愛情で、胸が苦しくなる。　そして……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4328,
+   "kind": "texto",
+   "ja": "………ただ、ユキを抱きしめた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4329,
+   "kind": "texto",
+   "ja": "ユキの心をえぐり取った惨劇が、早く過去の物となるように願いながら。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4330,
+   "kind": "texto",
+   "ja": "{1A}恐らくこの事件は局長の手によりマスコミに報道される事は無いだろう。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4331,
+   "kind": "texto",
+   "ja": "しかし、ボクの中でこの事件は、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4333,
+   "kind": "texto",
+   "ja": "生涯かかっても消えない何かを心に穿った……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4335,
+   "kind": "texto",
+   "ja": "深く………そして、ボクの胸の中に抱かれた彼女には、もっと深く………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4336,
+   "kind": "texto",
+   "ja": "{1A}全治四週間の入院の末、一ヶ月半ぶりに、あの能面局長に会うために、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4337,
+   "kind": "texto",
+   "ja": "人権課の扉をくぐった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4338,
+   "kind": "texto",
+   "ja": "幸い、局長以外誰もいない……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4340,
+   "kind": "texto",
+   "ja": "ササメ　「ムラクモ君退院おめでとう」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 4342,
+   "kind": "texto",
+   "ja": "ムラクモ「局長、お話があります」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4344,
+   "kind": "texto",
+   "ja": "ササメ　「…………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 4346,
+   "kind": "texto",
+   "ja": "ムラクモ「本日限りで、首都公安局の捜査員を辞めさせて頂きます」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4348,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 4349,
+   "kind": "texto",
+   "ja": "君と私との契約はまだ終了していないはずだが？",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 4350,
+   "kind": "texto",
+   "ja": "もし、首都公安局の捜査員を辞めるのであれば、刑務所に戻ると",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4351,
+   "kind": "texto",
+   "ja": "言うのかね？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4353,
+   "kind": "texto",
+   "ja": "ボクは、ホルスターから銃を抜くと局長の能面顔に向ける。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4355,
+   "kind": "texto",
+   "ja": "ムラクモ「今回の事で、ある一人の女性の為に………",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4356,
+   "kind": "texto",
+   "ja": "　　　　　残りの人生を使ってみたいんです。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4358,
+   "kind": "texto",
+   "ja": "　　　　　たとえ、ここで局長を殺しでも自由を手にする！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4359,
+   "kind": "texto",
+   "ja": "　　　　　………と言う為だけに、ここに来ました」",
+   "closer": "bf",
+   "controls": []
+  },
+  {
+   "id": 4361,
+   "kind": "texto",
+   "ja": "ササメ　「元情報課のヤサカ・ユキ君の事だね」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 4363,
+   "kind": "texto",
+   "ja": "ムラクモ「はい」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4365,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 4366,
+   "kind": "texto",
+   "ja": "生きてこの部屋を出れたとしても、君はその瞬間から",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 4367,
+   "kind": "texto",
+   "ja": "指名手配犯だ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4369,
+   "kind": "texto",
+   "ja": "ムラクモ「判ってます……それでは失礼いたします、局長」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4371,
+   "kind": "texto",
+   "ja": "立ち去ろうと、背中を向けたボクに局長が声を掛けてきた……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4373,
+   "kind": "texto",
+   "ja": "ササメ　「ムラクモ君、私からの餞別だ。持って行きたまえ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 4375,
+   "kind": "texto",
+   "ja": "ササメ局長はそう言うと、一通の封筒をデスクの上に置いた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4377,
+   "kind": "texto",
+   "ja": "ササメ　「君のような優秀なスタッフを失うことは、大きな損失だな」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ササメ",
+   "embedded_speaker_es": "SASAME"
+  },
+  {
+   "id": 4379,
+   "kind": "texto",
+   "ja": "落胆の声を漏らした主が椅子から立ち上がり、ボクに背を向けて、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4380,
+   "kind": "texto",
+   "ja": "ブラインドに隙間を開けトーキョウの夜景を眺める。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4382,
+   "kind": "texto",
+   "ja": "ボクは、味気ない茶色の封筒を手に取り開けてみた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4384,
+   "kind": "texto",
+   "ja": "ムラクモ「こっ、これは！？",
+   "closer": "none",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4386,
+   "kind": "texto",
+   "ja": "　　　　　アマノ・ムラクモの死亡届と、新しい戸籍！それに……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4387,
+   "kind": "texto",
+   "ja": "　　　　　新しい運転免許に森林管理官の第二種免許。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4388,
+   "kind": "texto",
+   "ja": "　　　　　………あの局長…………」",
+   "closer": "bf",
+   "controls": []
+  },
+  {
+   "id": 4390,
+   "kind": "nombre",
+   "ja": "ササメ",
+   "name_es": "SASAME"
+  },
+  {
+   "id": 4391,
+   "kind": "texto",
+   "ja": "行きなさい。君にとって私は局長でも上司でもない。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ササメ",
+   "after_name_es": "SASAME"
+  },
+  {
+   "id": 4392,
+   "kind": "texto",
+   "ja": "見ず知らずの人間だ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4393,
+   "kind": "texto",
+   "ja": "{1A}………そして、数カ月。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 4395,
+   "kind": "texto",
+   "ja": "ボクとユキは、北海道の静かなロッジで、新しい生活を始めていた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4396,
+   "kind": "texto",
+   "ja": "まだ、ユキの心の中の傷は、癒え切ってはいない。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4397,
+   "kind": "texto",
+   "ja": "『自分が汚された』という事がまだわだかまりを、残している。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4399,
+   "kind": "texto",
+   "ja": "だからこそ、ボクは半ば強引でもユキと結婚する事にしたのだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4401,
+   "kind": "texto",
+   "ja": "クサナギ植え付けられた、オゾマシイ物は、シノブさんの紹介してもらった",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4402,
+   "kind": "texto",
+   "ja": "整形医に切除して貰うことは出来たが……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4403,
+   "kind": "texto",
+   "ja": "惨劇の爪痕は深く、悪夢にうなさたユキが眠れない夜を過ごすことが",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4404,
+   "kind": "texto",
+   "ja": "ときどきある……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4406,
+   "kind": "texto",
+   "ja": "そんな夜は、ユキが疲れて眠るまで、肩を抱くことにしている。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4407,
+   "kind": "texto",
+   "ja": "当然のように、ユキは、あれ以来ボクとの身体のつながりを、無意識的に",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4408,
+   "kind": "texto",
+   "ja": "拒み続けている……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4410,
+   "kind": "texto",
+   "ja": "ボクの森林管理官の仕事もなれた頃、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4411,
+   "kind": "texto",
+   "ja": "僕達はほんのわずかな隣人に見守られ、結婚式を上げた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4412,
+   "kind": "texto",
+   "ja": "籍こそ入れていないが、これで、ユキも少しは、落ち着くだろう。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4413,
+   "kind": "texto",
+   "ja": "その結婚式から今、二人は戻ったところだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4415,
+   "kind": "texto",
+   "ja": "ボクが暖炉の火を灯しながら……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4417,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 4418,
+   "kind": "texto",
+   "ja": "ユキ、家に戻っても、何で、ウェディングドレスを着たまま",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 4419,
+   "kind": "texto",
+   "ja": "なんだい？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4421,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 4422,
+   "kind": "texto",
+   "ja": "だって……嬉しいんだもん、私……。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 4423,
+   "kind": "texto",
+   "ja": "こんなに綺麗なドレスを着て、私の事を守ってくれた人と",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4424,
+   "kind": "texto",
+   "ja": "一緒になれるなんて………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4426,
+   "kind": "texto",
+   "ja": "ボクは、そっと、ユキの肩を抱く。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4428,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 4429,
+   "kind": "texto",
+   "ja": "ねえ………ムラクモさん本当に私でいいの？",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 4430,
+   "kind": "texto",
+   "ja": "だって……だって私……",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4431,
+   "kind": "texto",
+   "ja": "……私、普通の女の子じゃあな…………ゥン",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4433,
+   "kind": "texto",
+   "ja": "ユキが言い切らない内に唇を重ねて、そこから先の言葉を奪い取った。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4434,
+   "kind": "texto",
+   "ja": "そのままユキのチェリーのような舌を絡め取っていく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4436,
+   "kind": "texto",
+   "ja": "ユキ　　「はっ、恥ずかしい……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 4438,
+   "kind": "texto",
+   "ja": "ピンクの突起は、ツンと立っていて、上気した少女の香りが、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4439,
+   "kind": "texto",
+   "ja": "心地よく鼻腔をくすぐる。ボクの胸の中が、熱くなってくる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4441,
+   "kind": "texto",
+   "ja": "ムラクモ「素敵だよ、ユキ……キミはとっても綺麗だ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4443,
+   "kind": "texto",
+   "ja": "イヤイヤをして、もがくユキを強く抱き寄せ、ウェディングドレスの裾を",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4444,
+   "kind": "texto",
+   "ja": "まくり上げ、右手を差入れ、しっとりとした内股を撫でる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4445,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「あっ……やっぱり…ダメ………許して、ムラクモ」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 4447,
+   "kind": "texto",
+   "ja": "腕の中のユキがもがいて、哀願してきた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4448,
+   "kind": "texto",
+   "ja": "ボクは、おびえる瞳を見つめて、視線で捕らえた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4450,
+   "kind": "texto",
+   "ja": "ムラクモ「許さない、ユキ……もう待てない！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4452,
+   "kind": "texto",
+   "ja": "ユキ　　「あぁ～～～ん、でも……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 4454,
+   "kind": "texto",
+   "ja": "女性自身を覆ったしなやかな感触のシルクのパンティの布底に触れる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4455,
+   "kind": "texto",
+   "ja": "差入れたボクの手が、湿り気を帯び染みを作っていった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4456,
+   "kind": "texto",
+   "ja": "その僅か上に残る、抜糸の跡に指先が触れる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4458,
+   "kind": "texto",
+   "ja": "ユキの柔らかな陰毛に隠れた傷跡をボクに悟られまいと、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4459,
+   "kind": "texto",
+   "ja": "腰を引いて慌てて逃げる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4461,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 4462,
+   "kind": "texto",
+   "ja": "ヤッパリ駄目です！お願い、もう止めて！　私に触らないで！！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 4463,
+   "kind": "texto",
+   "ja": "……だって、私、普通の女の子じゃあないんですもの！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4464,
+   "kind": "texto",
+   "ja": "あんな汚い身体にされて……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4466,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 4467,
+   "kind": "texto",
+   "ja": "ムラクモさんだって！　本当は私の事なんか、私の事なんか！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 4468,
+   "kind": "texto",
+   "ja": "…女なのにあんな風に射精させられて、犯されて感じてた……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4470,
+   "kind": "texto",
+   "ja": "醜い、奇形の女だって思ってるんでしょ！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4472,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 4473,
+   "kind": "texto",
+   "ja": "ユキ！　いい加減に自分を責めるのをやめないか！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 4474,
+   "kind": "texto",
+   "ja": "お前の事が好きなんだ！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4475,
+   "kind": "texto",
+   "ja": "一回で足りなければ、百回でも、千回でも言い続けたっていい！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4477,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 4478,
+   "kind": "texto",
+   "ja": "最初にユキと会った頃からボクは胸もあったし、女みたいな",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 4479,
+   "kind": "texto",
+   "ja": "格好をしてたけど。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4480,
+   "kind": "texto",
+   "ja": "それでもユキは、ボクの事を好きになってくれたじゃないか。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4481,
+   "kind": "texto",
+   "ja": "姿や格好じゃ……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4483,
+   "kind": "texto",
+   "ja": "ユキ　　「………言葉なら何とでも言えるわ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 4485,
+   "kind": "texto",
+   "ja": "怒りにも似た表情で、今まで一度も見た事のない瞳の奥は潤んでいた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4486,
+   "kind": "texto",
+   "ja": "ボクの顔を見れずにユキは、思わず背中を向いてしまう。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4488,
+   "kind": "texto",
+   "ja": "今、ユキを放してしまうと、二度とボクのもとに戻ってこない気がした。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4489,
+   "kind": "texto",
+   "ja": "思わず彼女の肩に手を掛けた……しかし、言葉が喉から、でてこない。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4491,
+   "kind": "texto",
+   "ja": "ムラクモ「……………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4493,
+   "kind": "texto",
+   "ja": "溢れかえる涙は、まるで滝のように頬を流れ落ちてボクの腕を濡らす。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4494,
+   "kind": "texto",
+   "ja": "突然、彼女は廻したボクの腕を見つめて、思わずハッと息を飲んだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4496,
+   "kind": "texto",
+   "ja": "ユキ　　「！！　ムラクモさん、その腕は！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 4498,
+   "kind": "texto",
+   "ja": "ユキが驚いたのは、ボクの右腕に鮮やかなイバラが絡み付いたような",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4499,
+   "kind": "texto",
+   "ja": "アザが浮かび上がっているのを見つけたからだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4500,
+   "kind": "texto",
+   "ja": "ニードルガンに撃たれた傷の治療跡で、興奮したり身体が火照ると、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4501,
+   "kind": "texto",
+   "ja": "時々、合成皮膚が反応して、浮き上がるのだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4503,
+   "kind": "texto",
+   "ja": "ムラクモ「こんな物は、ただのアザさ。そんな事より、君の事だ！ユキ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4505,
+   "kind": "texto",
+   "ja": "ユキ　　（ただのアザなんかじゃない……）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4507,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 4508,
+   "kind": "texto",
+   "ja": "ボクはね、クサナギに殺されそうになった時、感じたんだ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 4509,
+   "kind": "texto",
+   "ja": "あの極限状態の中、間違いなく……ユキの事だけを考えていた",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4511,
+   "kind": "texto",
+   "ja": "ユキ　　（私も……陵辱されながらでもムラクモさん事だけ考えてた）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4513,
+   "kind": "texto",
+   "ja": "ムラクモ「ユキの受けた傷の千分の一でも、ボクのモノにしたいよ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4515,
+   "kind": "texto",
+   "ja": "ユキ　　（そんな事ない！ムラクモさんだって私の為に傷だらけに……）",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4517,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 4518,
+   "kind": "texto",
+   "ja": "……ごめん、焦ってた……もう、無理に抱こうとはしないよ…",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 4519,
+   "kind": "texto",
+   "ja": "だから……もう少しだけユキの温もりを、こうして感じさせて",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 4521,
+   "kind": "texto",
+   "ja": "ユキ　　「私……私だって、ムラクモを愛しているって証明したい……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 4523,
+   "kind": "texto",
+   "ja": "背中を向けたユキが何か呟いた……余りに小さいささやきだった……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4525,
+   "kind": "texto",
+   "ja": "ムラクモ「……？？？　どうしたの、ユキ？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 4527,
+   "kind": "texto",
+   "ja": "ボクの腕の中のユキの肩が、ヒクッヒクッと動きすすり泣く声がする……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 4529,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 4530,
+   "kind": "texto",
+   "ja": "ゴメンなさい。ムラクモ……ゴメンなさい……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 4531,
+   "kind": "texto",
+   "ja": "………わぁ～～～ん、わぁ～～～ん、わぁ～～～ん",
+   "closer": "5c65",
+   "controls": []
+  }
+ ],
+ "context_after": [
+  {
+   "id": 4532,
+   "kind": "vacio",
+   "ja": ""
+  },
+  {
+   "id": 4533,
+   "kind": "texto",
+   "ja": "ユキが、ボクの胸に飛び込んで、号泣する。そっと背中に手を廻した。"
+  },
+  {
+   "id": 4534,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ]
+}

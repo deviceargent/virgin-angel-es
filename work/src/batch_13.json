@@ -1,0 +1,1666 @@
+{
+ "block": 16,
+ "output": "work/es_block16.json",
+ "ids": [
+  3425,
+  3427,
+  3428,
+  3430,
+  3432,
+  3434,
+  3435,
+  3436,
+  3437,
+  3438,
+  3439,
+  3440,
+  3442,
+  3444,
+  3445,
+  3446,
+  3448,
+  3449,
+  3451,
+  3453,
+  3454,
+  3455,
+  3457,
+  3458,
+  3459,
+  3460,
+  3461,
+  3462,
+  3463,
+  3464,
+  3466,
+  3468,
+  3469,
+  3470,
+  3472,
+  3473,
+  3475,
+  3476,
+  3478,
+  3479,
+  3480,
+  3481,
+  3483,
+  3484,
+  3485,
+  3487,
+  3488,
+  3489,
+  3490,
+  3491,
+  3492,
+  3494,
+  3496,
+  3497,
+  3498,
+  3499,
+  3500,
+  3501,
+  3503,
+  3505,
+  3507,
+  3508,
+  3509,
+  3511,
+  3513,
+  3515,
+  3517,
+  3518,
+  3519,
+  3520,
+  3522,
+  3524,
+  3525,
+  3526,
+  3527,
+  3528,
+  3530,
+  3531,
+  3532,
+  3534,
+  3536,
+  3538,
+  3540,
+  3542,
+  3543,
+  3544,
+  3546,
+  3548,
+  3549,
+  3551,
+  3553,
+  3555,
+  3556,
+  3557,
+  3558,
+  3559,
+  3561,
+  3562,
+  3564,
+  3565,
+  3566,
+  3568,
+  3569,
+  3570,
+  3572,
+  3574,
+  3575,
+  3577,
+  3579,
+  3580,
+  3581,
+  3583,
+  3584,
+  3585,
+  3587,
+  3589,
+  3590,
+  3591,
+  3593,
+  3594,
+  3595,
+  3597,
+  3598,
+  3600,
+  3601,
+  3602,
+  3603,
+  3604,
+  3606,
+  3608,
+  3609,
+  3610,
+  3612,
+  3614,
+  3616,
+  3617,
+  3619,
+  3620,
+  3621,
+  3622,
+  3624,
+  3625,
+  3626,
+  3628,
+  3630,
+  3631,
+  3632,
+  3634,
+  3635,
+  3636,
+  3637,
+  3639,
+  3640,
+  3641,
+  3643,
+  3645,
+  3646,
+  3648,
+  3649,
+  3651,
+  3652,
+  3653,
+  3655,
+  3656,
+  3657,
+  3659,
+  3660,
+  3661,
+  3663,
+  3664,
+  3666,
+  3667,
+  3668,
+  3670,
+  3671,
+  3672,
+  3673,
+  3675,
+  3677,
+  3678,
+  3679,
+  3680,
+  3681,
+  3682,
+  3684,
+  3685,
+  3686,
+  3688,
+  3689,
+  3690
+ ],
+ "count": 190,
+ "context_before": [
+  {
+   "id": 3422,
+   "kind": "texto",
+   "ja": "そう☆　イイことを教えてあげるわ。貴方のパートナーは、"
+  },
+  {
+   "id": 3423,
+   "kind": "texto",
+   "ja": "Ｄｒクサナギに頼んで私専用のボディ・ドラッグにしてもらうの"
+  },
+  {
+   "id": 3424,
+   "kind": "salto",
+   "ja": "\n"
+  }
+ ],
+ "records": [
+  {
+   "id": 3425,
+   "kind": "texto",
+   "ja": "レイコ　「きっと可愛いセックス奴隷になるわ……おほほほほ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 3427,
+   "kind": "texto",
+   "ja": "……ボクの薄れ行く意識には、もうレイコの冷笑は届いていなかった……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3428,
+   "kind": "texto",
+   "ja": "{1A}……ン……ンッ……。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3430,
+   "kind": "texto",
+   "ja": "……ウッ……痛つッ！！。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3432,
+   "kind": "texto",
+   "ja": "ムラクモ「………チッ……チクショ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3434,
+   "kind": "texto",
+   "ja": "わき腹の激痛が、僕を現実世界へ引き戻した。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3435,
+   "kind": "texto",
+   "ja": "息苦しい……肋骨が折れて、内臓を圧迫しているようだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3436,
+   "kind": "texto",
+   "ja": "絶縁スーツのおかげで、スタンガンの影響は最少限度に抑えられた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3437,
+   "kind": "texto",
+   "ja": "さもなければ、あの電圧で心臓マヒを起こしていたところだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3438,
+   "kind": "texto",
+   "ja": "{1A}いったい何時間、気絶していたのだろう………？",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3439,
+   "kind": "texto",
+   "ja": "レイコの奴は、ボクが死んだと思ったのだろうか。辺りにはそれらしい",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3440,
+   "kind": "texto",
+   "ja": "人影はなかった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3442,
+   "kind": "texto",
+   "ja": "ムラクモ「……ユキ！？」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3444,
+   "kind": "texto",
+   "ja": "ユキがいない……胸が暗い予感に覆われる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3445,
+   "kind": "texto",
+   "ja": "『私専用の、ボディ・ドラッグにしてもらうの………』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3446,
+   "kind": "texto",
+   "ja": "メタル女の最後の台詞が頭をよぎる……………まさか『実験室！？』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3448,
+   "kind": "texto",
+   "ja": "奴らユキに人体改造手術をする気じゃないだろうな！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3449,
+   "kind": "texto",
+   "ja": "ボクは、フラフラと壁伝いに身体を起こそうとする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3451,
+   "kind": "texto",
+   "ja": "ムラクモ「くッ！！　痛ッッ！！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3453,
+   "kind": "texto",
+   "ja": "余りの激痛に思わず叫び声を上げてしまう……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3454,
+   "kind": "texto",
+   "ja": "歯をくいしばり壁づたいにヨタヨタと歩みを進める。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3455,
+   "kind": "texto",
+   "ja": "多少手足がシビレているが、なんとか感覚はあるのがせめてもの救いだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3457,
+   "kind": "texto",
+   "ja": "ムラクモ「ユキ！頼むから、無事でいてくれ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3458,
+   "kind": "texto",
+   "ja": "{1A}ボクは、意識を失いながらコンクリートの床に倒れていった。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3459,
+   "kind": "texto",
+   "ja": "恐らく肋骨は折れているだろう。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3460,
+   "kind": "texto",
+   "ja": "全身が痺れて痛みは感じないが、その分指一本も動かせない。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3461,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3462,
+   "kind": "texto",
+   "ja": "あらあら、あっけない最期ね。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3463,
+   "kind": "texto",
+   "ja": "そう☆　イイことを教えてあげるわ。貴方のパートナーは、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3464,
+   "kind": "texto",
+   "ja": "Ｄｒクサナギに頼んで私専用のボディ・ドラッグにしてもらうの",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3466,
+   "kind": "texto",
+   "ja": "レイコ　「きっと可愛いセックス奴隷になるわ……おほほほほ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 3468,
+   "kind": "texto",
+   "ja": "……ボクの薄れ行く意識には、もうレイコの冷笑は届いていなかった……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3469,
+   "kind": "texto",
+   "ja": "{1A}肩で息をしながら、脇腹の辺りを押さえて、壁にもたれるように、",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3470,
+   "kind": "texto",
+   "ja": "ヨロヨロと歩きながら実験室の前まで来ることができた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3472,
+   "kind": "texto",
+   "ja": "レイコや、クサナギ、敵のコンバット・ドールに会う事なく、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3473,
+   "kind": "texto",
+   "ja": "ここまで来れたのはラッキーだったとしか言い様がない。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3475,
+   "kind": "texto",
+   "ja": "荒い呼吸を落ち着かせるため。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3476,
+   "kind": "texto",
+   "ja": "実験室の扉にもたれて、一息着いた……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3478,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 3479,
+   "kind": "texto",
+   "ja": "はぁはぁはぁ……しっかし、まいったな。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 3480,
+   "kind": "texto",
+   "ja": "素手で勝てる相手でもないだろうし、鉛弾は潰れるだけで、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3481,
+   "kind": "texto",
+   "ja": "突進すら止めることが出来なかったゼ………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3483,
+   "kind": "texto",
+   "ja": "ポケットを探り、特殊弾丸を手の平に乗せてみる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3484,
+   "kind": "texto",
+   "ja": "確か、スタチュウ２Ｈの装甲は軽チタン合と対光学兵器用コーティング",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3485,
+   "kind": "texto",
+   "ja": "だったよな………",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3487,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 3488,
+   "kind": "texto",
+   "ja": "みていろ！！ゼンマイ仕掛の、メタル女め！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 3489,
+   "kind": "texto",
+   "ja": "こいつをぶちこんでやる……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3490,
+   "kind": "texto",
+   "ja": "{1A}『ガチャ』",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3491,
+   "kind": "texto",
+   "ja": "特殊弾を装填し銃を構え直す。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3492,
+   "kind": "texto",
+   "ja": "一瞬、身体中に痛みが刺す。思わず……うめき声を上げてしまった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3494,
+   "kind": "texto",
+   "ja": "『ガシャア～ン』",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3496,
+   "kind": "texto",
+   "ja": "実験室の扉が突き壊されて、美女の腕が現れる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3497,
+   "kind": "texto",
+   "ja": "突然の事に対応しきれずにいるボクの首根っこを、扉ごしに掴んだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3498,
+   "kind": "texto",
+   "ja": "そのまま扉をぶち抜くように実験室に引きずり込まれてしまった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3499,
+   "kind": "texto",
+   "ja": "{1A}扉を突き抜ける時のダメージもそのままに、首を掴まえたボクを",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3500,
+   "kind": "texto",
+   "ja": "高々と差し上げ息が詰まる様をレイコが下から見上げている………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3501,
+   "kind": "texto",
+   "ja": "メタル女の目が『ニヤリ』と笑う。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3503,
+   "kind": "texto",
+   "ja": "レイコは、ボクの首を掴んだまま、まっさかさまに床へ叩き付けた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3505,
+   "kind": "texto",
+   "ja": "ムラクモ「ぐはぁ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3507,
+   "kind": "texto",
+   "ja": "全身の骨が、一斉に、悲鳴を上げる",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3508,
+   "kind": "texto",
+   "ja": "ダメージが脳天へと抜けて、頭がクラクラする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3509,
+   "kind": "texto",
+   "ja": "思わず銃が、手から離れる！床をカラカラと転がりデスクの下に入り込む！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3511,
+   "kind": "texto",
+   "ja": "レイコ　「ニヤリ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 3513,
+   "kind": "texto",
+   "ja": "レイコはうつ伏せに倒れているボクの太股を全身の力で、踏みつける。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3515,
+   "kind": "texto",
+   "ja": "『グシャ……』と嫌な音がする……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3517,
+   "kind": "texto",
+   "ja": "ムラクモ「ウギャーァ！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3518,
+   "kind": "nombre",
+   "ja": "クサナギ",
+   "name_es": "KUSANAGI"
+  },
+  {
+   "id": 3519,
+   "kind": "texto",
+   "ja": "外側広筋・半腱様筋、損傷。大腿動脈、破裂。大腿骨、骨折。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "クサナギ",
+   "after_name_es": "KUSANAGI"
+  },
+  {
+   "id": 3520,
+   "kind": "texto",
+   "ja": "全治４週間といったところかな………",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3522,
+   "kind": "texto",
+   "ja": "ムラクモ「チ……ッ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3524,
+   "kind": "texto",
+   "ja": "部屋の奥に陣取ったクサナギが、のたうちまわるボクを見てわざわざ",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3525,
+   "kind": "texto",
+   "ja": "診察してくれた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3526,
+   "kind": "texto",
+   "ja": "そして、その隣には………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3527,
+   "kind": "texto",
+   "ja": "{1A}……ベッドに座らせられた、制服姿のユキがいる。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3528,
+   "kind": "texto",
+   "ja": "目が虚ろだ、薬か何か、飲まされているに違いない！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3530,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 3531,
+   "kind": "texto",
+   "ja": "……ムラ……ムラクモ",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 3532,
+   "kind": "texto",
+   "ja": "ムラクモさん？……ムラクモさん来てくれたの……？",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3534,
+   "kind": "texto",
+   "ja": "ムラクモ「おいっ！　ユキ！……しっかりしろ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3536,
+   "kind": "texto",
+   "ja": "駄目だ！　薬のせいで、ユキの意識がハッキリしていないみたいだ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3538,
+   "kind": "texto",
+   "ja": "レイコ　「あらら……てっきり、あの時で死んだと思ったのに」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 3540,
+   "kind": "texto",
+   "ja": "クサナギ「まったくだ。普通の人間と比較にならない異常な生命力だな」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "クサナギ",
+   "embedded_speaker_es": "KUSANAGI"
+  },
+  {
+   "id": 3542,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 3543,
+   "kind": "texto",
+   "ja": "痛ッ……ヘヘ……ボクは悪運が強いのさ！……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 3544,
+   "kind": "texto",
+   "ja": "ケッ………ヤブ医者め！！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3546,
+   "kind": "texto",
+   "ja": "レイコ　「ドクターに向かって、失礼な！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 3548,
+   "kind": "texto",
+   "ja": "メタル美人秘書が床に転がるボクに蹴りの雨を『ガコ、ガコ、ガコ』と",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3549,
+   "kind": "texto",
+   "ja": "容赦なく降らす。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3551,
+   "kind": "texto",
+   "ja": "ムラクモ「ウッ………！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3553,
+   "kind": "texto",
+   "ja": "クサナギ「その辺にしたまえ」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "クサナギ",
+   "embedded_speaker_es": "KUSANAGI"
+  },
+  {
+   "id": 3555,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3556,
+   "kind": "texto",
+   "ja": "ハイ、Ｄｒ．クサナギ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3557,
+   "kind": "texto",
+   "ja": "せっかくのショーの観客を殺すところでした。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3558,
+   "kind": "texto",
+   "ja": "ドクターがいかに素晴らしい医者でいらっしゃるのか",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3559,
+   "kind": "texto",
+   "ja": "お見せするのでしたね",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3561,
+   "kind": "texto",
+   "ja": "激痛にのたうつボクを後目に、ユキの元へ向かうレイコ。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3562,
+   "kind": "texto",
+   "ja": "白濁する意識の中でただ、それを眺める事しか出来なかった……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3564,
+   "kind": "nombre",
+   "ja": "クサナギ",
+   "name_es": "KUSANAGI"
+  },
+  {
+   "id": 3565,
+   "kind": "texto",
+   "ja": "そうだ、この娘をボディー・ドラッグにする前に、君にも",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "クサナギ",
+   "after_name_es": "KUSANAGI"
+  },
+  {
+   "id": 3566,
+   "kind": "texto",
+   "ja": "素敵なショーを見て貰おうと思ってね、ムラクモ君",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3568,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3569,
+   "kind": "texto",
+   "ja": "逃げようなんて思わない事ね、そんな事をしたら、この娘から、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3570,
+   "kind": "texto",
+   "ja": "殺しちゃうから☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3572,
+   "kind": "texto",
+   "ja": "レイコはそう言いながら、ユキの制服の胸元を掴んで、強引に引き裂いた！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3574,
+   "kind": "texto",
+   "ja": "ユキ　　「キャアァ{23}{24}{24}{24}{24}{25}ッ！」",
+   "closer": "bf",
+   "controls": [
+    "{23}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{24}",
+    "{25}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3575,
+   "kind": "texto",
+   "ja": "{1A}レイコ　「どう？　素敵でしょ。ドクターに付けて貰ったの☆」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "レイコ",
+   "embedded_speaker_es": "REIKO"
+  },
+  {
+   "id": 3577,
+   "kind": "texto",
+   "ja": "ムラクモ「ユキ！！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3579,
+   "kind": "texto",
+   "ja": "制服を引き裂かれたユキは、胸や秘部をくり抜かれたレザースーツを",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3580,
+   "kind": "texto",
+   "ja": "着せられていた。　しかし、ボクに怒りをもたらしたのは、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3581,
+   "kind": "texto",
+   "ja": "あの清らかな処女地の上に醜いペニスが付けられていたことだった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3583,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 3584,
+   "kind": "texto",
+   "ja": "ダメです……見ないで……おねがい……",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 3585,
+   "kind": "texto",
+   "ja": "ムラクモさん……見ないで…お願い…あああん見ないでぇ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3587,
+   "kind": "texto",
+   "ja": "身をよじって、乳房と恥丘を隠そうとするのを、レイコが押える。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3589,
+   "kind": "nombre",
+   "ja": "ムラクモ",
+   "name_es": "MURAKUMO"
+  },
+  {
+   "id": 3590,
+   "kind": "texto",
+   "ja": "貴様ら！…ぶち殺す！！……その娘はな、テメーらのような",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ムラクモ",
+   "after_name_es": "MURAKUMO"
+  },
+  {
+   "id": 3591,
+   "kind": "texto",
+   "ja": "ゲス野郎共にそんな事をされる女の子じゃないんだ！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3593,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3594,
+   "kind": "texto",
+   "ja": "うふふふ……所詮、負け犬の遠吠えね。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3595,
+   "kind": "texto",
+   "ja": "この娘の調教ショーをそこで眺めてらして☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3597,
+   "kind": "texto",
+   "ja": "激しく首を左右に振って抵抗するユキを、レイコは後ろから抱き寄せ、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3598,
+   "kind": "texto",
+   "ja": "クサナギから手渡された軟膏薬を指にすくい取る………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3600,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3601,
+   "kind": "texto",
+   "ja": "これが何だか判るわね……そうよ、バージン・エンジェルよ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3602,
+   "kind": "texto",
+   "ja": "これを、女の子の大事な処に塗ると、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3603,
+   "kind": "texto",
+   "ja": "処女の娘でもハイになって、セックスしたくて、したくて、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3604,
+   "kind": "texto",
+   "ja": "しょうがなくなるの",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3606,
+   "kind": "texto",
+   "ja": "ユキ　　「……イヤぁ………やめてぇ……」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3608,
+   "kind": "texto",
+   "ja": "白い太股を交差して抵抗しているユキの股を、無理やりこじ開け、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3609,
+   "kind": "texto",
+   "ja": "レイコのヌメった指が、ユキの閉じ合わさった女芯に触れようとする。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3610,
+   "kind": "texto",
+   "ja": "{1A}ムラクモ「やめろぉーっ！！！」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ムラクモ",
+   "embedded_speaker_es": "MURAKUMO"
+  },
+  {
+   "id": 3612,
+   "kind": "texto",
+   "ja": "思わずレイコに飛び掛かろうとした。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3614,
+   "kind": "texto",
+   "ja": "ユキ　　「ムラクモさん！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3616,
+   "kind": "texto",
+   "ja": "しかし、ボクは身体を起こす事がやっとで、すぐに脚をもつれさせ、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3617,
+   "kind": "texto",
+   "ja": "床に、ひれ伏してしまう。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3619,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3620,
+   "kind": "texto",
+   "ja": "よくその身体で立てたものね。でもね、貴方はそうやって、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3621,
+   "kind": "texto",
+   "ja": "床にウジムシの様に転がって見ているのがお似合いよ",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3622,
+   "kind": "texto",
+   "ja": "{1A}床にひれ伏すボクを見て、クサナギは口元にうっすらと冷笑を浮かべる。",
+   "closer": "none",
+   "controls": [
+    "{1A}"
+   ]
+  },
+  {
+   "id": 3624,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3625,
+   "kind": "texto",
+   "ja": "貴方はそうやって、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3626,
+   "kind": "texto",
+   "ja": "床にウジムシの様に転がって見ていなさい",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3628,
+   "kind": "texto",
+   "ja": "ユキ　　「ムラクモさん………」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3630,
+   "kind": "texto",
+   "ja": "弱々しく、ユキが、ボクの名を呼ぶ………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3631,
+   "kind": "texto",
+   "ja": "待っていろ、ユキ！　必ずチャンスを見つけて、必ず助けてやる！！",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3632,
+   "kind": "texto",
+   "ja": "{1A}ユキ　　「たっ……たすけて……おねがいです………」",
+   "closer": "bf",
+   "controls": [
+    "{1A}"
+   ],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3634,
+   "kind": "texto",
+   "ja": "元々、薬で自由を奪われていたユキは、ただうつむくだけだった。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3635,
+   "kind": "texto",
+   "ja": "バージン・エンジェルが女性の聖域の入口に塗り込まれていった………。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3636,
+   "kind": "texto",
+   "ja": "『クチュ、クチュ、クチュ……』という淫らな音を立て実験室を、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3637,
+   "kind": "texto",
+   "ja": "女性特有の甘酢っぱい臭いが満たしていく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3639,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3640,
+   "kind": "texto",
+   "ja": "この年で、こんな可愛い処女の娘がいるなんて素敵だわ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3641,
+   "kind": "texto",
+   "ja": "もっと、奥まで、塗って上げますからね～☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3643,
+   "kind": "texto",
+   "ja": "ユキ　　「……いっ…いやぁ…やめ…止めて…下さい…………あっん」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3645,
+   "kind": "texto",
+   "ja": "潤んだ蜜壷に指を差入れられていると、ピンクの乳首が、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3646,
+   "kind": "texto",
+   "ja": "ピーンと勃起し始めた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3648,
+   "kind": "texto",
+   "ja": "痛ましくも股間に植え込まれた、人工ペニスが、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3649,
+   "kind": "texto",
+   "ja": "むくむくと、その鎌首をもたげ始めた。レイコはそっと逸物を撫で廻す。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3651,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3652,
+   "kind": "texto",
+   "ja": "乳首が勃起しているわ。意外とイヤラシイのね、貴女？",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3653,
+   "kind": "texto",
+   "ja": "あらあら、可愛いオ○ンチンも、立ち出したわぁ☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3655,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 3656,
+   "kind": "texto",
+   "ja": "ぁああん……言わないで………お…お願い……です",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 3657,
+   "kind": "texto",
+   "ja": "ユキを、これ以上エッチにしないで……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3659,
+   "kind": "texto",
+   "ja": "クサナギが、レイコに目線で命令を下す。レイコがこくりと頷くと",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3660,
+   "kind": "texto",
+   "ja": "ラビアを姦っていた指が、キュッとつもぼまったアヌ○に目標を変え、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3661,
+   "kind": "texto",
+   "ja": "中指が埋め込まれていく。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3663,
+   "kind": "texto",
+   "ja": "ユキのもう一つの処女地であるアヌ○の奥にバージン・エンジェルが、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3664,
+   "kind": "texto",
+   "ja": "塗り付けられる。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3666,
+   "kind": "nombre",
+   "ja": "ユキ",
+   "name_es": "YUKI"
+  },
+  {
+   "id": 3667,
+   "kind": "texto",
+   "ja": "あっ……ダメっ……あぁんっ……そこは………",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "ユキ",
+   "after_name_es": "YUKI"
+  },
+  {
+   "id": 3668,
+   "kind": "texto",
+   "ja": "ああん……痛い……",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3670,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3671,
+   "kind": "texto",
+   "ja": "貴女はもう人間じゃないの。セックスする為の玩具になるのよ。",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3672,
+   "kind": "texto",
+   "ja": "お薬を塗られて、オマ○コやお尻の穴に、オチンチンを、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3673,
+   "kind": "texto",
+   "ja": "銜え込みたいんでしょ☆",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3675,
+   "kind": "texto",
+   "ja": "ユキ　　「そっ……そんな事……あ……ありません！」",
+   "closer": "bf",
+   "controls": [],
+   "embedded_speaker_ja": "ユキ",
+   "embedded_speaker_es": "YUKI"
+  },
+  {
+   "id": 3677,
+   "kind": "texto",
+   "ja": "しかし、しっとりと汗ばんだユキの身体は言葉と裏腹に、モゾモゾと",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3678,
+   "kind": "texto",
+   "ja": "腰が揺れだし、移植された、人工ペニスは血管が浮き上がるほど",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3679,
+   "kind": "texto",
+   "ja": "勃起していた……。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3680,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3681,
+   "kind": "texto",
+   "ja": "嘘おっしゃい！！",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3682,
+   "kind": "texto",
+   "ja": "これは何なの！いやらしくオ○ンチン勃起させて！！",
+   "closer": "5c65",
+   "controls": []
+  },
+  {
+   "id": 3684,
+   "kind": "texto",
+   "ja": "ユキの人工ペニスを握り、追い立てるように、強くしごき始めた。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3685,
+   "kind": "texto",
+   "ja": "亀頭はパンパンに腫れ上がり、緩みだした淫裂からは、",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3686,
+   "kind": "texto",
+   "ja": "タラタラと雫が垂れ始める。",
+   "closer": "none",
+   "controls": []
+  },
+  {
+   "id": 3688,
+   "kind": "nombre",
+   "ja": "レイコ",
+   "name_es": "REIKO"
+  },
+  {
+   "id": 3689,
+   "kind": "texto",
+   "ja": "さあ！意地を張らずに、オ○ンコと、アヌ○で、",
+   "closer": "none",
+   "controls": [],
+   "after_name_ja": "レイコ",
+   "after_name_es": "REIKO"
+  },
+  {
+   "id": 3690,
+   "kind": "texto",
+   "ja": "セックスさせて下さいと、哀願しなさい！！",
+   "closer": "5c65",
+   "controls": []
+  }
+ ],
+ "context_after": [
+  {
+   "id": 3691,
+   "kind": "salto",
+   "ja": "\n"
+  },
+  {
+   "id": 3692,
+   "kind": "nombre",
+   "ja": "ユキ　　"
+  },
+  {
+   "id": 3693,
+   "kind": "texto",
+   "ja": "ああっ！……ダメ！……そんな事しないで……うンンっ…"
+  }
+ ]
+}
